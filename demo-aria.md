@@ -1,6 +1,6 @@
 # Demo di valutazione di Aria
 
-La demo si prova nel browser. Si apre la chat Aria originale, si scrive una domanda libera e si segue il lavoro dalla risposta fino alle fonti, ai file o alla ricevuta. I flussi collaudati usano il motore effettivo, un provider reale e dati sintetici.
+La demo si prova nel browser. Si apre direttamente la chat Aria originale, si scrive una domanda libera e si segue il lavoro dalla risposta fino alle fonti, ai file o alla ricevuta. I flussi collaudati usano il motore effettivo, un provider reale e dati sintetici.
 
 ## Accesso alla chat reale
 

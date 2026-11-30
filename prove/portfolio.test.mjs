@@ -51,23 +51,3 @@ test("Aria: due host, riapertura con zero nuovi effetti e una sola scrittura con
   assert.equal(approval.afterReopenAndRetry, 1)
   assert.deepEqual(approval.rejection, { wrongSession: "approval_session_mismatch", changedDigest: "approval_not_pending" })
 })
-
-test("Veloce: firma richiesta, deduplicazione e contabilizzazione dell’acconto nei tre profili", async () => {
-  const evidence = await parse("./veloce.json")
-  readableSuite(evidence, "portfolio-veloce.v1")
-  assert.deepEqual(evidence.rejection, { unsignedStatus: 401, casesAfterWrongSender: 0 })
-  assert.deepEqual(evidence.outcomes.map(record => record.profile), ["prodotti", "servizi", "misto"])
-  for (const record of evidence.outcomes) {
-    assert.equal(record.acceptedDeliveries, 2)
-    assert.equal(record.savedRequests, 1)
-    assert.equal(record.savedQuotes, 1)
-    assert.match(record.quotationPdf.sha256, /^[a-f0-9]{64}$/u)
-    assert.ok(Number.isInteger(record.quotationPdf.bytes) && record.quotationPdf.bytes > 0)
-    assert.equal(record.checkoutsWithoutConsent, 0)
-    assert.equal(record.checkoutsAfterRepeatedConsent, 1)
-    assert.equal(record.capturesBeforeSettlement, 0)
-    assert.equal(record.capturesAfterSettlement, 1)
-    assert.ok(Number.isInteger(record.depositCents) && record.depositCents > 0)
-    assert.equal(record.totalCents - record.depositCents, record.remainingCents)
-  }
-})

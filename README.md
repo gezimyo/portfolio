@@ -1,8 +1,6 @@
-# Gezim Vrioni | Portfolio di sviluppo software
+# Aria Intelligence Core
 
-Sono Gezim Vrioni. Ho sviluppato Aria Intelligence Core, un motore AI per software aziendali, e Veloce, un gestionale collegato a WhatsApp Business. In queste schede mostro il problema affrontato, le scelte architetturali e le prove sui flussi completi. Sono disponibile per ruoli e collaborazioni da remoto.
-
-## Aria Intelligence Core
+Progetto di Gezim Vrioni. Qui presento il motore che ho sviluppato, le sue capacità, l’architettura e i risultati che ho verificato. Sono disponibile per ruoli e collaborazioni da remoto.
 
 **Aria porta un assistente AI dentro un ERP, un CRM o un altro software.** L’operatore gli assegna un obiettivo. Il Core gli consente di consultare dati e fonti autorizzati, coordinare specialisti, creare documenti modificabili e proporre operazioni sui sistemi collegati. Chi usa il software può seguire il lavoro, dare o negare una conferma e ritrovare il risultato in seguito.
 
@@ -14,20 +12,12 @@ Sono Gezim Vrioni. Ho sviluppato Aria Intelligence Core, un motore AI per softwa
 - [Proposta standalone per aziende e software house](aria-standalone.md)
 - [Demo di valutazione e scenari della chat](demo-aria.md)
 
-![Aria nel gestionale con un confronto da fonti pubbliche, due ricercatori e il Percorso del lavoro](assets/aria-research.png)
+## Una ricerca verificata nella chat
 
-*Schermata del collaudo Research. La chat mostra il confronto e le fonti. Il pannello a destra mostra il lavoro dei due ricercatori e i tempi osservati.*
+![Risposta Research di Aria con la tabella delle fonti e il risultato del confronto tra due schede](assets/aria-research.png)
 
-## Veloce
-
-Gestionale per piccole imprese che segue richieste, preventivi, ordini e prenotazioni. L’integrazione WhatsApp Business collega la conversazione con il cliente alla pratica del gestionale, al preventivo e all’eventuale acconto.
-
-Nel collaudo su prodotti, servizi e attività miste, due consegne dello stesso messaggio hanno prodotto una sola pratica e un solo preventivo PDF per profilo. La ripetizione della conferma ha aperto un solo acconto, contabilizzato dopo il riscontro del pagamento simulato.
-
-[Flusso cliente, integrazione WhatsApp e prove](veloce.md) · [Ricevuta del collaudo](prove/veloce.json)
+*Estratto della chat durante il collaudo Research. Aria confronta due schede tecniche, indica l’ipotesi di confronto e rende riapribili le due fonti usate.*
 
 ## Linguaggi e tecnologie
 
-**Aria** usa JavaScript su Node.js per il motore e i servizi, TypeScript e React per la chat, SQL per i dati e Python per build e verifiche. **Veloce** usa JavaScript su Node.js, TypeScript e React, SQL con SQLite e Vite per la build.
-
-Le schede riportano lo stack per componente e collegano i risultati ai casi di prova.
+JavaScript su Node.js per il motore e i servizi, TypeScript e React per la chat, SQL per i dati, Python per build e verifiche, HTML e CSS per le interfacce. La scheda tecnica riporta dove sono usati e comprende i formati di configurazione e gli strumenti infrastrutturali.
