@@ -4,7 +4,7 @@ Aria si può integrare in un gestionale aziendale o in un prodotto distribuito d
 
 Il Core dispone di un pacchetto installabile e di interfacce per collegare server e client. La demo mostra le funzioni esercitate con dati sintetici. Il piano comprende console operativa, licenze commerciali, distribuzione OEM e collaudo presso i singoli clienti.
 
-[Torna al portfolio](https://github.com/gezimyo/portfolio#readme) · [Dove si applica](#dove-si-applica) · [Funzioni](funzioni-aria.md) · [Architettura](aria-intelligence-core.md#architettura-del-sistema) · [Prove e download](risultati-aria.md) · [Demo](demo-aria.md)
+[Torna al portfolio](https://github.com/gezimyo/portfolio#readme) · [Aria Intelligence Core](README.md) · [Dove si applica](#dove-si-applica) · [Funzioni](funzioni.md) · [Architettura](architettura.md#architettura-del-sistema) · [Prove e download](risultati.md) · [Demo](demo.md)
 
 ## A chi serve
 
@@ -14,7 +14,7 @@ Il Core dispone di un pacchetto installabile e di interfacce per collegare serve
 
 ## Dove si applica
 
-Lo stesso Core si collega a fonti, strumenti e permessi diversi. Ogni integrazione sceglie quale attività deve arrivare a un’analisi, a un file o a un’operazione confermata. La demo esercita il percorso da ordine, preventivo e allegati fino alla proposta, alla posta e alla ricevuta CRM, con dati sintetici. [Caso collaudato dall’ordine alla ricevuta](aria-intelligence-core.md#da-un-ordine-alla-ricevuta)
+Lo stesso Core si collega a fonti, strumenti e permessi diversi. Ogni integrazione sceglie quale attività deve arrivare a un’analisi, a un file o a un’operazione confermata. La demo esercita il percorso da ordine, preventivo e allegati fino alla proposta, alla posta e alla ricevuta CRM, con dati sintetici. [Caso collaudato dall’ordine alla ricevuta](architettura.md#da-un-ordine-alla-ricevuta)
 
 - **Produzione, qualità e logistica.** Collegare ERP, MRP o WMS per incrociare commessa, fabbisogni, lotti e controlli. Aria può preparare un riepilogo dei materiali mancanti con i record da verificare e una proposta di ripianificazione da sottoporre al responsabile.
 - **Acquisti e valutazione dei fornitori.** Partire da offerte, listini e schede tecniche. Gli specialisti possono estrarre condizioni e specifiche, confrontarle a parità di quantità e consegnare un foglio con costi, tempi e dati mancanti.

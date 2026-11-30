@@ -4,7 +4,7 @@
 
 Schermate di Aria durante prove con dati sintetici. Ogni esempio racconta la richiesta, il risultato o il controllo che si vede nell’interfaccia. Su telefono, tocca una schermata per aprirla alle dimensioni originali.
 
-[Torna al portfolio](https://github.com/gezimyo/portfolio#readme) · [Catalogo delle funzioni](funzioni-aria.md) · [Risultati scaricabili](risultati-aria.md) · [Architettura](aria-intelligence-core.md#architettura-del-sistema) · [Apri la demo riservata](https://staging-aria.aria-software.com/aria/?pmi=emec)
+[Torna al portfolio](https://github.com/gezimyo/portfolio#readme) · [Aria Intelligence Core](README.md) · [Catalogo delle funzioni](funzioni.md) · [Risultati scaricabili](risultati.md) · [Architettura](architettura.md#architettura-del-sistema) · [Apri la demo riservata](https://staging-aria.aria-software.com/aria/?pmi=emec)
 
 - [Chat e chiarimenti](#chat-aria) · [Web Research e fonti](#web-research-e-fonti) · [Copilot](#copilot-nel-gestionale) · [Agent e specialisti](#agent-e-specialisti)
 - [Sessioni e cronologia](#sessioni-e-cronologia) · [Allegati e immagini](#lettura-di-documenti-e-immagini) · [Analisi dei dati](#analisi-e-visualizzazione-dei-dati) · [File e versioni](#creazione-e-revisione-di-file)
@@ -50,7 +50,7 @@ Un unico lavoro confronta le guide di WordPress, Shopify e W3C. Aria assegna un 
 
 ### Contributo di uno specialista
 
-In una seconda prova, lo specialista delle opzioni confronta due forniture sintetiche usando costo, tempi e vincoli. Il contributo è apribile accanto alla consegna del coordinatore. Il catalogo comprende dieci profili, con disponibilità stabilita dall’installazione. [Ruoli e contratto di delega](aria-intelligence-core.md#ricerca-con-fonti-e-specialisti)
+In una seconda prova, lo specialista delle opzioni confronta due forniture sintetiche usando costo, tempi e vincoli. Il contributo è apribile accanto alla consegna del coordinatore. Il catalogo comprende dieci profili, con disponibilità stabilita dall’installazione. [Ruoli e contratto di delega](architettura.md#ricerca-con-fonti-e-specialisti)
 
 [![Contributo dell’analista delle opzioni affiancato alla risposta del coordinatore](assets/capacita/specialista-opzioni.jpg)](assets/capacita/specialista-opzioni.jpg?raw=true)
 
@@ -64,7 +64,7 @@ La chat si consulta accanto al pannello di cronologia. La vista di ricerca inqua
 
 ### Riapertura di una consegna
 
-Dall’Archivio si torna al turno originale. Qui il Meeting Pack salvato riappare come ZIP con i suoi comandi. Memoria personale, contesto di workspace e cooperazione tra chat seguono l’ambito di visibilità del dato. [Dettaglio su memoria e collaborazione](aria-intelligence-core.md#contesto-memoria-e-collaborazione)
+Dall’Archivio si torna al turno originale. Qui il Meeting Pack salvato riappare come ZIP con i suoi comandi. Memoria personale, contesto di workspace e cooperazione tra chat seguono l’ambito di visibilità del dato. [Dettaglio su memoria e collaborazione](architettura.md#contesto-memoria-e-collaborazione)
 
 [![Turno riaperto dalla cronologia con il pacchetto ZIP ancora disponibile](assets/capacita/consegna-riaperta.jpg)](assets/capacita/consegna-riaperta.jpg?raw=true)
 
@@ -114,7 +114,7 @@ Il grafico Atlas rende confrontabili 42 campioni ricevuti, 36 verificati e 6 rim
 
 ### Word modificabile
 
-Dai dati del laboratorio Atlas, Aria genera un DOCX con una tabella nativa. Nell’editor si vede il testo strutturato della tabella. Un’altra prova Atlas mostra un piano acquisti modificabile con otto materiali, costi, tempi e priorità. [Apri il caso Atlas e scarica il Word](risultati-aria.md#analisi-atlas-con-word-e-sandbox)
+Dai dati del laboratorio Atlas, Aria genera un DOCX con una tabella nativa. Nell’editor si vede il testo strutturato della tabella. Un’altra prova Atlas mostra un piano acquisti modificabile con otto materiali, costi, tempi e priorità. [Apri il caso Atlas e scarica il Word](risultati.md#analisi-atlas-con-word-e-sandbox)
 
 [![Editor Aria con il testo strutturato della tabella nel documento Tracciamento Atlas](assets/capacita/word.jpg)](assets/capacita/word.jpg?raw=true)
 
@@ -140,7 +140,7 @@ La chat apre il brief PDF generato a partire dalla richiesta. I percorsi di prod
 
 ### ZIP, Meeting Pack e allegati originali
 
-L’utente apre lo ZIP del Meeting Pack dall’interno della chat. La vista elenca PDF, CSV e manifest del pacchetto. Le installazioni con il profilo previsto possono produrre anche dossier di opportunità con report e fonti. [Piano standalone e profili d’uso](aria-standalone.md)
+L’utente apre lo ZIP del Meeting Pack dall’interno della chat. La vista elenca PDF, CSV e manifest del pacchetto. Le installazioni con il profilo previsto possono produrre anche dossier di opportunità con report e fonti. [Piano standalone e profili d’uso](standalone.md)
 
 [![Meeting Pack aperto con i file PDF, CSV e manifest elencati nello ZIP](assets/capacita/meeting-pack.jpg)](assets/capacita/meeting-pack.jpg?raw=true)
 
@@ -148,7 +148,7 @@ L’utente apre lo ZIP del Meeting Pack dall’interno della chat. La vista elen
 
 ### Ascolto della risposta
 
-Aria apre il riproduttore della risposta selezionata. La voce è collegata al turno salvato. Lettura di audio e video e generazione di immagini o clip dipendono dai servizi attivi. [Capacità multimediali e risultati di collaudo](aria-intelligence-core.md#voce-e-media)
+Aria apre il riproduttore della risposta selezionata. La voce è collegata al turno salvato. Lettura di audio e video e generazione di immagini o clip dipendono dai servizi attivi. [Capacità multimediali e risultati di collaudo](architettura.md#voce-e-media)
 
 [![Riproduttore vocale di Aria aperto nella chat della demo](assets/capacita/voce.png)](assets/capacita/voce.png?raw=true)
 
@@ -166,13 +166,13 @@ Il lavoro registra l’esecuzione isolata e associa al risultato i file prodotti
 
 [![Percorso di un lavoro Agent con passaggio sandbox e file JS, JSON e CSV](assets/capacita/esecuzione-linux.jpg)](assets/capacita/esecuzione-linux.jpg?raw=true)
 
-[Come funziona l’isolamento Linux](funzioni-aria.md#codice-e-sandbox-linux)
+[Come funziona l’isolamento Linux](funzioni.md#codice-e-sandbox-linux)
 
 ## Azioni aziendali e automazioni
 
 ### Anteprima e conferma
 
-Aria prepara l’invio del PDF di un ordine sintetico e la registrazione nel CRM. L’anteprima mostra l’ordine, il destinatario di prova e l’allegato prima della decisione. [Riscontro del collaudo sulla conferma ripetuta](aria-intelligence-core.md#da-un-ordine-alla-ricevuta)
+Aria prepara l’invio del PDF di un ordine sintetico e la registrazione nel CRM. L’anteprima mostra l’ordine, il destinatario di prova e l’allegato prima della decisione. [Riscontro del collaudo sulla conferma ripetuta](architettura.md#da-un-ordine-alla-ricevuta)
 
 [![Proposta di invio del PDF dell’ordine e registrazione CRM accanto al record di prova](assets/capacita/conferma-ordine.png)](assets/capacita/conferma-ordine.png?raw=true)
 
@@ -206,8 +206,8 @@ Il pannello registra fonti, strumenti, contributi e file. Nella prova del piano 
 
 ### Stop del lavoro
 
-Nel test di lettura del fascicolo Atlas, l’utente ferma l’incarico. Aria mostra «Stop volontario» e conserva nel Percorso del lavoro l’operazione già registrata. [Pausa, ripresa, autorizzazioni e conferme](aria-intelligence-core.md#architettura-del-sistema)
+Nel test di lettura del fascicolo Atlas, l’utente ferma l’incarico. Aria mostra «Stop volontario» e conserva nel Percorso del lavoro l’operazione già registrata. [Pausa, ripresa, autorizzazioni e conferme](architettura.md#architettura-del-sistema)
 
 [![Chat con esito Stop volontario e operazione conservata nel Percorso del lavoro](assets/capacita/stop.jpg)](assets/capacita/stop.jpg?raw=true)
 
-[Torna al portfolio](https://github.com/gezimyo/portfolio#readme) · [Scenari da provare nella demo](demo-aria.md#casi-da-provare) · [Leggi il piano d’integrazione](aria-standalone.md)
+[Torna al portfolio](https://github.com/gezimyo/portfolio#readme) · [Scenari da provare nella demo](demo.md#casi-da-provare) · [Leggi il piano d’integrazione](standalone.md)

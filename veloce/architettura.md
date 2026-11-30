@@ -2,7 +2,7 @@
 
 Veloce condivide le regole del gestionale tra il pannello riservato, la vetrina e i canali cliente. Il server coordina i comandi e conserva lo stato.
 
-[Torna al portfolio](https://github.com/gezimyo/portfolio#readme) · [Veloce](veloce.md) · [Funzioni](veloce-funzioni.md) · [Schermate](veloce-schermate.md) · [Prove e download](veloce-risultati.md)
+[Torna al portfolio](https://github.com/gezimyo/portfolio#readme) · [Veloce](README.md) · [Funzioni](funzioni.md) · [Schermate](schermate.md) · [Prove e download](risultati.md)
 
 ## Componenti e responsabilità
 
@@ -47,7 +47,7 @@ Nel canale di prova il ricevitore controlla la firma del corpo e i riferimenti d
 
 Nel pannello la chat mantiene storico, non letti e collegamenti alla pratica. Quando il personale prende in carico la conversazione, l’automazione cede il turno. Alla riattivazione può riusare il contesto salvato nel profilo collaudato. Archiviazione e riapertura conservano la cronologia.
 
-[Casella operatore e presa in carico](veloce-funzioni.md#presa-in-carico-e-assistenza) · [Menù e consegna di prova](veloce-risultati.md#menù-e-presa-in-carico)
+[Casella operatore e presa in carico](funzioni.md#presa-in-carico-e-assistenza) · [Menù e consegna di prova](risultati.md#menù-e-presa-in-carico)
 
 ## Come si confermano tavoli, ordini e incassi
 
@@ -56,7 +56,7 @@ Nel pannello la chat mantiene storico, non letti e collegamenti alla pratica. Qu
 - **Preventivi.** Il calcolo usa le voci di listino e le regole del profilo. Il PDF tiene l’istantanea emessa. La stessa richiesta collega documento, accettazione e incassi. Un assenso a un preventivo diverso non apre il Checkout.
 - **Pagamenti.** Veloce registra gli importi in centesimi e associa al record la sessione Stripe. Nel percorso di prova, prima di registrare l’incasso verifica sessione, modalità, importo, valuta e riferimento. I ritentativi riusano l’operazione. Caparra, acconto, saldo e rimborso restano movimenti collegati alla pratica.
 
-[Concorrenza sull’ultimo tavolo](veloce-risultati.md#ultimo-tavolo-e-avvisi) · [Ritrasmissione, preventivo e acconto](veloce-risultati.md#preventivi-e-acconti)
+[Concorrenza sull’ultimo tavolo](risultati.md#ultimo-tavolo-e-avvisi) · [Ritrasmissione, preventivo e acconto](risultati.md#preventivi-e-acconti)
 
 Quando il personale conferma un’operazione proposta, il server verifica di nuovo ruolo, stato della pratica e disponibilità. Il contesto dell’assistente segue l’attività e i dati accessibili dalla sessione.
 
@@ -74,6 +74,6 @@ Il progetto prevede un’installazione standard per azienda. Il cliente mantiene
 
 Il banco locale e lo staging sintetico sono i target di verifica del progetto. I collegamenti con il numero Meta del cliente, con gli incassi del suo account e con la cassa o il servizio fiscale si qualificano sulla singola installazione. I risultati qui mostrati si riferiscono ai casi e agli ambienti indicati nella ricevuta.
 
-[Perimetro delle prove](veloce-risultati.md#come-leggere-le-prove)
+[Perimetro delle prove](risultati.md#come-leggere-le-prove)
 
 [Torna al portfolio](https://github.com/gezimyo/portfolio#readme)

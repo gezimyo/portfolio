@@ -4,7 +4,7 @@ Aria Intelligence Core è il motore AI che ho sviluppato per integrare assistent
 
 Un operatore può partire da una pagina del gestionale, da un allegato oppure da una domanda aperta. Lo stesso Core può servire l’interfaccia Aria e l’interfaccia di un’applicazione cliente. Il software che lo ospita fornisce identità, dati, permessi e operazioni di dominio. Il modello decide il prossimo passo. Il Core applica i permessi, esegue il passo e ne conserva l’esito.
 
-[Torna al portfolio](https://github.com/gezimyo/portfolio#readme) · [Funzioni](funzioni-aria.md) · [Architettura](#architettura-del-sistema) · [Multiagente](#coordinamento-multiagente) · [Provider AI](#provider-ai-e-strumenti) · [Sandbox Linux](funzioni-aria.md#codice-e-sandbox-linux) · [Prove e download](risultati-aria.md) · [Integrazione](aria-standalone.md)
+[Torna al portfolio](https://github.com/gezimyo/portfolio#readme) · [Aria Intelligence Core](README.md) · [Funzioni](funzioni.md) · [Architettura](#architettura-del-sistema) · [Multiagente](#coordinamento-multiagente) · [Provider AI](#provider-ai-e-strumenti) · [Sandbox Linux](funzioni.md#codice-e-sandbox-linux) · [Prove e download](risultati.md) · [Integrazione](standalone.md)
 
 ## Da un ordine alla ricevuta
 
@@ -54,7 +54,7 @@ Con i trasporti configurati, Aria può leggere immagini e schermate, trascrivere
 
 ### Sorgenti ed esecuzione isolata
 
-Aria può leggere, creare e revisionare sorgenti. Il percorso JavaScript di Agent usa un ambiente Linux isolato, riceve gli input ammessi e restituisce sorgente, risultato e ricevuta. Nell’esercizio R80 il lavoro ha consegnato una coppia JS e JSON, scaricabile da una nuova sessione, e il Core ha gestito l’interruzione e la ripresa attraverso il registro. [Sandbox, isolamento, Stop e ricevute](funzioni-aria.md#codice-e-sandbox-linux)
+Aria può leggere, creare e revisionare sorgenti. Il percorso JavaScript di Agent usa un ambiente Linux isolato, riceve gli input ammessi e restituisce sorgente, risultato e ricevuta. Nell’esercizio R80 il lavoro ha consegnato una coppia JS e JSON, scaricabile da una nuova sessione, e il Core ha gestito l’interruzione e la ripresa attraverso il registro. [Sandbox, isolamento, Stop e ricevute](funzioni.md#codice-e-sandbox-linux)
 
 ### Operazioni, posta e promemoria
 
@@ -96,7 +96,7 @@ flowchart TB
   R --> U
 ~~~
 
-[Vedi nella chat il Percorso del lavoro e le ricevute delle operazioni](schermate-aria.md#percorso-del-lavoro)
+[Vedi nella chat il Percorso del lavoro e le ricevute delle operazioni](schermate.md#percorso-del-lavoro)
 
 ### Coordinamento multiagente
 
@@ -106,7 +106,7 @@ Gli incarichi indipendenti possono procedere in parallelo. Ogni specialista prod
 
 Il catalogo di riferimento comprende dieci profili. Ricercatore, lettore di documenti e analista del software raccolgono evidenze. Lettore e redattore email lavorano sulla posta autorizzata. Pianificatore di operazioni e analisti di contesto, opzioni, rischi e consegna contribuiscono alle decisioni e al risultato. L’installazione stabilisce quali profili e strumenti sono disponibili.
 
-Nella prova illustrata, il coordinatore ha assegnato una fonte a ciascuno dei tre ricercatori. Le guide di WordPress, Shopify e W3C sono confluite in un confronto con riferimenti consultabili. Lo stesso schema può servire, per esempio, a ricostruire il ritardo di una commessa attraverso lettura dell’ordine, analisi dei materiali e confronto delle alternative di acquisto. [Tre incarichi e contributo di uno specialista](schermate-aria.md#agent-e-specialisti) · [Altri ambiti applicativi](aria-standalone.md#dove-si-applica)
+Nella prova illustrata, il coordinatore ha assegnato una fonte a ciascuno dei tre ricercatori. Le guide di WordPress, Shopify e W3C sono confluite in un confronto con riferimenti consultabili. Lo stesso schema può servire, per esempio, a ricostruire il ritardo di una commessa attraverso lettura dell’ordine, analisi dei materiali e confronto delle alternative di acquisto. [Tre incarichi e contributo di uno specialista](schermate.md#agent-e-specialisti) · [Altri ambiti applicativi](standalone.md#dove-si-applica)
 
 ### Provider AI e strumenti
 
@@ -127,7 +127,7 @@ Ricerca web, lettura dei dati gestionali, generazione dei file e sandbox sono st
 
 Il pacchetto server Node.js riunisce motore, contratti, porte host e client e strumenti collegabili. L’host sceglie l’interfaccia e integra autenticazione e storage. I due consumer del banco usano lo stesso pacchetto e gli ingressi destinati all’integrazione.
 
-Lo staging R80 è un’installazione completa di collaudo. Il gateway HTTPS serve la chat riusabile e il gestionale sintetico. API, worker e lettore eseguono e rileggono i turni registrati sul database PostgreSQL del banco. Gli adapter collegano gestionale, servizi documentali e provider GPT secondo il profilo provato. La proposta commerciale dettaglia il passaggio da questo collaudo a un’installazione cliente. [Piano standalone](aria-standalone.md)
+Lo staging R80 è un’installazione completa di collaudo. Il gateway HTTPS serve la chat riusabile e il gestionale sintetico. API, worker e lettore eseguono e rileggono i turni registrati sul database PostgreSQL del banco. Gli adapter collegano gestionale, servizi documentali e provider GPT secondo il profilo provato. La proposta commerciale dettaglia il passaggio da questo collaudo a un’installazione cliente. [Piano standalone](standalone.md)
 
 ### Dal turno all’effetto, passo per passo
 
@@ -169,7 +169,7 @@ sequenceDiagram
 - **Pausa e Stop.** Pausa conserva il risultato del passo già in esecuzione. La ripresa riusa ciò che è stato registrato. Stop ha esito terminale e chiude la possibilità di consegne tardive per quel lavoro.
 - **Riapertura.** Il download richiede che il file appartenga alla consegna salvata e che l’accesso sia ancora valido. I byte vengono verificati contro dimensione e SHA-256. La prova pubblica rileva zero nuove chiamate a provider, renderer e scrittura dell’archivio durante la riapertura.
 
-[Ricevute verificate su due consumer](prove/aria.json) · [Anteprima e conferma nell’interfaccia](schermate-aria.md#anteprima-e-conferma)
+[Ricevute verificate su due consumer](prove/aria.json) · [Anteprima e conferma nell’interfaccia](schermate.md#anteprima-e-conferma)
 
 ## Linguaggi e tecnologie
 
@@ -184,11 +184,11 @@ sequenceDiagram
 
 - **Verifica del sorgente.** Sulla revisione `0e09c70` sono passati 75 test e il controllo dei 274 file del manifest della UI. Il manifest verifica la corrispondenza dei file archiviati.
 - **Banco Core e Host.** Sulla revisione `18dec5e2` sono passati 30 test con provider deterministico, dati sintetici e journal SQLite. La chat Aria e il consumer cliente producono lo stesso Word a partire dallo stesso CSV e riaprono i byte già salvati. Le prove esercitano autorizzazioni, file alterato, conferma ripetuta, Stop e ripresa. [Ricevuta Core e Host](prove/aria.json)
-- **Flussi della demo con GPT.** Il collaudo del 29 novembre 2026 raccorda 20 famiglie di capacità operative e controlli su dati sintetici, in Dev e staging. I singoli casi riportano le proprie revisioni. Sul caso ordine, email e CRM, la ripetizione della conferma lascia un solo effetto per destinazione e il PDF ricevuto coincide con quello in anteprima. [Esempio verificato](#da-un-ordine-alla-ricevuta) · [Schermate del collaudo](schermate-aria.md)
+- **Flussi della demo con GPT.** Il collaudo del 29 novembre 2026 raccorda 20 famiglie di capacità operative e controlli su dati sintetici, in Dev e staging. I singoli casi riportano le proprie revisioni. Sul caso ordine, email e CRM, la ripetizione della conferma lascia un solo effetto per destinazione e il PDF ricevuto coincide con quello in anteprima. [Esempio verificato](#da-un-ordine-alla-ricevuta) · [Schermate del collaudo](schermate.md)
 
-La navigazione operativa in portali autenticati, i flussi CMS e le installazioni cliente hanno criteri di accettazione per singolo servizio o ambiente. Il [piano standalone](aria-standalone.md) descrive come si passa dalle capacità provate a un’integrazione con responsabilità, accessi e collaudo concordati.
+La navigazione operativa in portali autenticati, i flussi CMS e le installazioni cliente hanno criteri di accettazione per singolo servizio o ambiente. Il [piano standalone](standalone.md) descrive come si passa dalle capacità provate a un’integrazione con responsabilità, accessi e collaudo concordati.
 
-[Consegne originali dei casi di collaudo](risultati-aria.md)
+[Consegne originali dei casi di collaudo](risultati.md)
 
 ### Provenienza tecnica
 

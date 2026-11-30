@@ -2,7 +2,7 @@
 
 Questa pagina collega richieste, esiti osservati e file generati dal prodotto. I dati sono sintetici. I documenti scaricabili sono quelli prodotti durante i collaudi. Le ricevute JSON riportano i conteggi e le impronte SHA‑256 dei PDF.
 
-[Torna al portfolio](https://github.com/gezimyo/portfolio#readme) · [Veloce](veloce.md) · [Schermate](veloce-schermate.md) · [Funzioni](veloce-funzioni.md) · [Architettura](veloce-architettura.md)
+[Torna al portfolio](https://github.com/gezimyo/portfolio#readme) · [Veloce](README.md) · [Schermate](schermate.md) · [Funzioni](funzioni.md) · [Architettura](architettura.md)
 
 [Ristorazione](#menù-e-presa-in-carico) · [Ultimo tavolo](#ultimo-tavolo-e-avvisi) · [Preventivi](#preventivi-e-acconti) · [Canale reale di test](#prove-con-il-canale-reale-di-test) · [Ambienti](#come-leggere-le-prove)
 
@@ -12,7 +12,7 @@ Questa pagina collega richieste, esiti osservati e file generati dal prodotto. I
 
 **Esito.** Ripetere l’evento del menù ha lasciato **un solo PDF** in uscita. Il PDF elenca piatti, prezzi, ingredienti, allergeni dichiarati e personalizzazioni del menù sintetico. Per la Margherita la scheda riporta il prezzo di **8,50 €** e gli ingredienti. Alla richiesta di assistenza, il personale ha preso in carico la conversazione. Il messaggio dell’operatore è stato salvato una sola volta e il trasporto di test ha restituito una ricevuta di consegna.
 
-[Apri il menù PDF](examples/veloce/Menu-Osteria-della-Riva.pdf) · [Scarica il menù](examples/veloce/Menu-Osteria-della-Riva.pdf?raw=true) · [Ricevuta della prova](prove/veloce-ristorazione.json) · [Vista Conversazioni](veloce-schermate.md#whatsapp-e-conversazioni)
+[Apri il menù PDF](examples/Menu-Osteria-della-Riva.pdf) · [Scarica il menù](examples/Menu-Osteria-della-Riva.pdf?raw=true) · [Ricevuta della prova](prove/veloce-ristorazione.json) · [Vista Conversazioni](schermate.md#whatsapp-e-conversazioni)
 
 ## Ultimo tavolo e avvisi
 
@@ -20,7 +20,7 @@ Questa pagina collega richieste, esiti osservati e file generati dal prodotto. I
 
 **Esito.** Veloce registra **una sola prenotazione confermata**. Il reinvio ottiene lo stesso riscontro. La seconda conversazione riceve l’avviso che il posto è appena stato occupato, e l’interrogazione pubblica della stessa fascia restituisce indisponibilità. Titolare e personale abilitati vedono un solo avviso ciascuno, collegato alla stessa prenotazione. L’account di assistenza senza permesso riceve **HTTP 403** sugli avvisi.
 
-[Esiti di disponibilità e permessi](prove/veloce-ristorazione.json) · [Agenda e Tavoli](veloce-schermate.md#agenda-e-tavoli)
+[Esiti di disponibilità e permessi](prove/veloce-ristorazione.json) · [Agenda e Tavoli](schermate.md#agenda-e-tavoli)
 
 ## Altre verifiche di ristorazione
 
@@ -32,15 +32,15 @@ La suite del gestionale include questi esiti per i percorsi su HTTP locale e SQL
 - **Rubrica e report.** Analisi distingue canali, incassi e rimborsi. Il report conserva il periodo selezionato e il PDF corrispondente. Le viste riservate verificano ruolo e attività.
 - **Importazione e menù.** I controlli coprono anteprima e pubblicazione dei dati rivisti, scheda piatto e varianti del configuratore. L’ordine mantiene le scelte del cliente.
 
-[Esito della verifica del gestionale](prove/veloce-verifica.json) · [Ordini e consegne nel pannello](veloce-schermate.md#ordini-e-consegne)
+[Esito della verifica del gestionale](prove/veloce-verifica.json) · [Ordini e consegne nel pannello](schermate.md#ordini-e-consegne)
 
 ## Preventivi e acconti
 
 I tre profili sono stati provati con il ricevitore HTTP del prodotto, dati sintetici in SQLite e trasporti Meta e Stripe controllati.
 
-- **Prodotti.** Due mozzarelle fiordilatte hanno generato il preventivo da **9,20 €**. Acconto registrato **2,00 €**, residuo **7,20 €**. [Scarica il PDF Prodotti](examples/veloce/Preventivo-Prodotti.pdf?raw=true)
-- **Servizi.** Una consulenza di progetto è stata quotata **146,40 €**, di cui 26,40 € di IVA nel listino di prova. Acconto **20,00 €**, residuo **126,40 €**. [Scarica il PDF Servizi](examples/veloce/Preventivo-Servizi.pdf?raw=true)
-- **Misto.** Sneaker in taglia 39 e adattamento plantare sono nello stesso preventivo da **68,00 €**. Acconto **20,00 €**, residuo **48,00 €**. [Scarica il PDF Misto](examples/veloce/Preventivo-Misto.pdf?raw=true)
+- **Prodotti.** Due mozzarelle fiordilatte hanno generato il preventivo da **9,20 €**. Acconto registrato **2,00 €**, residuo **7,20 €**. [Scarica il PDF Prodotti](examples/Preventivo-Prodotti.pdf?raw=true)
+- **Servizi.** Una consulenza di progetto è stata quotata **146,40 €**, di cui 26,40 € di IVA nel listino di prova. Acconto **20,00 €**, residuo **126,40 €**. [Scarica il PDF Servizi](examples/Preventivo-Servizi.pdf?raw=true)
+- **Misto.** Sneaker in taglia 39 e adattamento plantare sono nello stesso preventivo da **68,00 €**. Acconto **20,00 €**, residuo **48,00 €**. [Scarica il PDF Misto](examples/Preventivo-Misto.pdf?raw=true)
 
 Per ciascun profilo, due notifiche uguali hanno prodotto **una richiesta, un preventivo e un solo checkout** dopo l’assenso valido. Il riferimento a un preventivo diverso ha aperto zero checkout. In attesa del riscontro risultavano zero incassi. Dopo il riscontro simulato, il registro riportava un acconto associato e il saldo corretto. Il ricevitore ha respinto l’evento senza firma con **HTTP 401**. Il recapito fuori perimetro ha prodotto **zero pratiche**.
 
@@ -57,7 +57,7 @@ I test delle integrazioni verificano che lo spostamento di una prenotazione dal 
 - **Ristorazione e Servizi, 22 novembre 2026.** Il client WhatsApp di prova ha ricevuto il menù PDF e la risposta di disponibilità per due persone. In Servizi il preventivo PDF per due consulenze da **292,80 €** risultava collegato alla pratica. Il link ha aperto il Checkout Stripe Sandbox dell’acconto da **20 €**, rimasto in attesa in quella sessione.
 - **Passo Studio, 21 novembre 2026.** Nella chat reale di prova, Veloce ha chiesto la taglia e mantenuto la risposta 39 nella stessa conversazione. Ha proposto la Sneaker Brera da **79 €** nel budget di 80 €. Meta ha registrato la lettura. Il caso è legato alla revisione `c07be18`.
 - **Tre profili, 16 novembre 2026.** Nel collaudo isolato con numero Meta e Stripe Sandbox sono stati consegnati tre preventivi e tre conferme. I rispettivi acconti si sono riflessi nel registro di Veloce.
-- **Più conversazioni, 25 novembre 2026.** Un collaudo Dev su modifiche locali ha esercitato da 1 a 200 utenti sintetici con webhook firmati e trasporto Meta simulato. A 200 ingressi ha osservato 200 chat isolate e 200 risposte. Un lotto dimostrativo di dieci conversazioni è visibile nel pannello. La consegna e la tenuta su numeri di clienti richiedono un collaudo dedicato. [Vista delle conversazioni sintetiche](veloce-schermate.md#whatsapp-e-conversazioni)
+- **Più conversazioni, 25 novembre 2026.** Un collaudo Dev su modifiche locali ha esercitato da 1 a 200 utenti sintetici con webhook firmati e trasporto Meta simulato. A 200 ingressi ha osservato 200 chat isolate e 200 risposte. Un lotto dimostrativo di dieci conversazioni è visibile nel pannello. La consegna e la tenuta su numeri di clienti richiedono un collaudo dedicato. [Vista delle conversazioni sintetiche](schermate.md#whatsapp-e-conversazioni)
 
 ## Come leggere le prove
 
@@ -65,6 +65,6 @@ Il **30 novembre 2026**, sulla revisione di riferimento `7e81655`, sono passati 
 
 Le schermate provengono da Veloce Dev. I riscontri storici con canale Meta o Stripe Sandbox riportano data e ambiente. La prova interattiva e le attivazioni cliente seguono il collaudo dell’installazione concordata.
 
-[Ricevuta della verifica e revisione completa](prove/veloce-verifica.json) · [Architettura e installazione](veloce-architettura.md#installazione-e-collaudo)
+[Ricevuta della verifica e revisione completa](prove/veloce-verifica.json) · [Architettura e installazione](architettura.md#installazione-e-collaudo)
 
 [Torna al portfolio](https://github.com/gezimyo/portfolio#readme)
