@@ -1,0 +1,67 @@
+# Aria Intelligence Core per aziende e software house
+
+La proposta standalone è un’integrazione commerciale del Core in un software aziendale. Il componente da distribuire, nell’ambito dell’accordo con il cliente, è il runtime server di Aria con la configurazione e il connettore del prodotto ospitante. Il cliente può usarlo nel proprio gestionale oppure integrarlo nel software che offre ai suoi clienti. Il Core gestisce gli incarichi. L’applicazione di dominio continua a essere la fonte autorevole per ordini, ruoli, scorte, clienti e operazioni.
+
+Il piano standalone approvato nel repository di origine descrive la productization. Il repository Intelligence Core contiene un pacchetto installabile, porte host e client e consumer di collaudo. La qualifica funzionale della demo sintetica attesta le capacità esercitate lì. Console operativa, licensing commerciale, distribuzione OEM e qualifiche dei singoli clienti sono traguardi del piano.
+
+[Capacità e architettura corrente](aria-intelligence-core.md) · [Prove e accesso alla chat](demo-aria.md)
+
+## A chi serve
+
+- **Aziende che usano un gestionale.** Possono rendere assistiti i flussi ripetitivi che attraversano dati e documenti. In produzione o negli acquisti, un caso tipico è analizzare ordini, materiali, scorte e documenti. In un CRM, è preparare un dossier o un follow-up legato alle fonti del cliente.
+- **Software house e fornitori SaaS.** Possono incorporare assistenza contestuale, ricerca, lettura di documenti e operazioni autorizzate nel proprio prodotto. L’utente finale lavora sul record e con i permessi che conosce già.
+- **Team con strumenti diversi.** Un’applicazione Java, .NET o su un altro stack si collega attraverso un contratto e un adapter. La compatibilità del sistema, dei connettori e della UI va provata sulla combinazione effettiva.
+
+## Modalità di integrazione
+
+### Chat Aria dentro il software esistente
+
+L’app ospitante mostra la chat e le passa la selezione corrente, per esempio un fascicolo d’ordine. Il connettore rende disponibili le letture e le operazioni per il ruolo dell’utente. La demo gestionale esercita questo ingresso attraverso «Parla con Aria».
+
+### Interfaccia del cliente
+
+Il cliente può costruire la propria interfaccia intorno alle porte del Core. Il contratto di integrazione copre invio, lettura, conferma, pausa, ripresa, arresto e download. Nel piano di productization, la Consumer API e gli SDK espongono il contratto in modo versionato. L’interfaccia resta soggetta agli stessi controlli server-side.
+
+### Motore dietro un flusso applicativo
+
+L’host può inviare un incarico al Core a partire dal proprio processo. Il Core riceve capability, riferimenti e limiti autorizzati e restituisce un risultato o una proposta. Le azioni disponibili, il momento della conferma e la prova dell’esito dipendono dal contratto del connettore.
+
+## Componenti dell’installazione aziendale
+
+~~~mermaid
+flowchart LR
+  B["Software aziendale · utenti e regole di dominio"] <-->|"Contratto versionato"| X["Adapter del cliente"]
+  X <--> C["Release del Core"]
+  C <--> K["Configurazione e fonti autorizzate"]
+  C <--> P["Provider AI e strumenti"]
+  C <--> S["Registri e artefatti dell’installazione"]
+  C --> Q["Prove di compatibilità e collaudo"]
+~~~
+
+Il piano compone una release del Core, un adapter per il software cliente, configurazione e fonti versionate, pacchetto di deploy e ricevute di qualifica. Lo stesso motore resta il riferimento per consumer diversi. Notus è indicato nel piano di origine come primo consumer di riferimento. Il gestionale sintetico è il consumer delle prove funzionali descritte nel portfolio.
+
+Nel modello *customer-owned* il cliente mantiene identità, dati, storage, rete, credenziali del provider e costi dell’installazione. Il fornitore mantiene il prodotto Core, i contratti e la compatibilità delle release. Il connettore traduce le operazioni tra i due sistemi. Per richieste di scrittura espone effetti e ricevute che permettono la verifica sul sistema proprietario.
+
+## Come si propone un’integrazione
+
+1. **Si parte dai processi.** Il cliente indica gli utenti, i dati e le attività che vuole rendere assistite. Si identificano fonte autorevole, permessi, versioni e risultati attesi di ogni operazione.
+2. **Si valuta la compatibilità.** Si leggono API, eventi, gestione degli errori e meccanismi di recupero. Una funzione può essere ammessa in lettura, in preparazione di una proposta o in esecuzione nelle condizioni collaudate.
+3. **Si integra il perimetro scelto.** Si realizza o riusa l’adapter. Si stabiliscono UI, fonti, provider, profili, azioni e responsabilità operative. Si prova con dati sintetici.
+4. **Si qualifica il risultato.** Le prove coprono conformità dell’adapter, qualità dell’AI, processo completo e funzionamento nell’ambiente del cliente. Prima di promuovere la release si verificano autorizzazioni, comportamento in caso di duplicato e recupero.
+5. **Si concordano consegna e operazioni.** Il cliente e il fornitore definiscono chi distribuisce, monitora, applica gli aggiornamenti e gestisce un incidente. Le versioni e le prove viaggiano con la release candidata.
+
+### Esempio di adozione
+
+Una software house con un gestionale può partire da Copilot in lettura nella scheda di un ordine, poi aggiungere la preparazione di una bozza per il commerciale. L’invio o la modifica del CRM entrano nel perimetro quando l’adapter restituisce un esito riconciliabile e il collaudo verifica autorizzazioni, conferma, duplicati e ripresa. Lo stesso percorso consente un’adozione graduale su software con API diverse.
+
+## Internal, OEM e operatività
+
+Il piano distingue uso interno e distribuzione OEM/Embedded. Una software house può prevedere installazioni separate per i suoi clienti. La condivisione di una stessa installazione fra aziende richiede una qualifica specifica di tenant, dati, memoria, code e limiti.
+
+Il piano prevede Operations API e una console per salute, configurazione, lavori, conferme, consumi, diagnostica e audit. Prevede anche un kit d’installazione, operazioni tracciate e un pacchetto di supporto sanitizzato. Queste parti descrivono il modello di consegna e manutenzione da qualificare. Le evidenze pubblicate qui riguardano il Core installabile e i percorsi esercitati nei banchi di prova.
+
+### Percorso del piano standalone
+
+Il piano di productization parte da una baseline verificata del consumer, separa Core e adapter, prepara interfacce e pacchetti operativi, quindi qualifica la prima installazione cliente. Il passaggio in produzione richiede un rilascio con ambiente e responsabilità operative verificati. L’estensione OEM ha un passaggio di accettazione proprio. Un’installazione supportata include versioni compatibili, configurazione, prova di recupero e criteri per l’aggiornamento.
+
+Riferimenti della proposta. Piano standalone v1 del progetto di origine, in particolare modello di prodotto, confini, integration playbook, deployment, responsabilità e percorso di productization. Per il pacchetto corrente, contratti d’integrazione e prove Core/Host del repository Intelligence Core.

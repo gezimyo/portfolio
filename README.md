@@ -1,29 +1,33 @@
 # Gezim Vrioni | Portfolio di sviluppo software
 
-Realizzo software per processi aziendali. Questi due progetti mostrano il mio lavoro su architettura, integrazioni, interfacce operative e collaudo dei flussi completi. Sono disponibile per ruoli e collaborazioni da remoto.
+Sono Gezim Vrioni. Ho sviluppato Aria Intelligence Core, un motore AI per software aziendali, e Veloce, un gestionale collegato a WhatsApp Business. In queste schede mostro il problema affrontato, le scelte architetturali e le prove sui flussi completi. Sono disponibile per ruoli e collaborazioni da remoto.
 
 ## Aria Intelligence Core
 
-Motore installabile per portare assistenti AI dentro software aziendali. L'host, per esempio un gestionale o un CRM, fornisce identità, dati e permessi. Aria esegue il lavoro attraverso strumenti autorizzati e conserva gli esiti. Un operatore può verificare che cosa è stato eseguito, aprire il file consegnato e recuperare un lavoro dopo un'interruzione.
+**Aria porta un assistente AI dentro un ERP, un CRM o un altro software.** L’operatore gli assegna un obiettivo. Il Core gli consente di consultare dati e fonti autorizzati, coordinare specialisti, creare documenti modificabili e proporre operazioni sui sistemi collegati. Chi usa il software può seguire il lavoro, dare o negare una conferma e ritrovare il risultato in seguito.
 
-**Esempio verificato.** Due integrazioni elaborano lo stesso CSV, delegano una verifica e consegnano un Word modificabile con la stessa impronta SHA-256. Dopo la riapertura del journal si rilegge il file senza ripetere il lavoro. Una conferma ripetuta produce una sola scrittura.
+**Un caso verificato.** Da un ordine del gestionale, Aria prepara l’invio del riepilogo al cliente e la registrazione dell’attività nel CRM. L’operatore controlla la proposta e decide. Nel collaudo con dati sintetici, la conferma ripetuta ha lasciato una sola email con il PDF e una sola attività CRM. Il risultato si è riaperto dalla cronologia.
 
-[Architettura e casi di prova](aria-intelligence-core.md) · [Ricevuta dell'esecuzione](prove/aria.json) · [Scarica il Word generato](examples/incassi.docx?raw=true)
+**Cosa ho realizzato.** Un runtime che coordina modello, strumenti e lavori in background, un contratto per integrare sistemi aziendali, una chat che mostra avanzamento e fonti, e un registro che conserva conferme, risultati e file. La campagna di collaudo sintetica raccorda 20 famiglie tra capacità operative e controlli.
+
+- [Capacità, architettura e casi collaudati](aria-intelligence-core.md)
+- [Proposta standalone per aziende e software house](aria-standalone.md)
+- [Demo di valutazione e scenari della chat](demo-aria.md)
+
+![Aria nel gestionale con un confronto da fonti pubbliche, due ricercatori e il Percorso del lavoro](assets/aria-research.png)
+
+*Schermata del collaudo Research. La chat mostra il confronto e le fonti. Il pannello a destra mostra il lavoro dei due ricercatori e i tempi osservati.*
 
 ## Veloce
 
-Gestionale per attività di prodotti, servizi e ristorazione, collegato a WhatsApp. Da una conversazione il personale può ritrovare la richiesta, seguire un preventivo o un ordine e gestire prenotazioni e assistenza nel pannello.
+Gestionale per piccole imprese che segue richieste, preventivi, ordini e prenotazioni. L’integrazione WhatsApp Business collega la conversazione con il cliente alla pratica del gestionale, al preventivo e all’eventuale acconto.
 
-**Esempio verificato.** Una richiesta WhatsApp diventa un solo preventivo PDF anche quando il webhook arriva due volte. La conferma apre un solo acconto e il saldo cambia dopo il riscontro del pagamento simulato. Lo stesso flusso è stato verificato per tre profili di attività.
+Nel collaudo su prodotti, servizi e attività miste, due consegne dello stesso messaggio hanno prodotto una sola pratica e un solo preventivo PDF per profilo. La ripetizione della conferma ha aperto un solo acconto, contabilizzato dopo il riscontro del pagamento simulato.
 
-[Flusso cliente e scelte tecniche](veloce.md) · [Ricevuta dell'esecuzione](prove/veloce.json)
+[Flusso cliente, integrazione WhatsApp e prove](veloce.md) · [Ricevuta del collaudo](prove/veloce.json)
 
-## Verifica locale
+## Linguaggi e tecnologie
 
-Dopo aver scaricato il repository, esegui con Node.js 24.
+**Aria** usa JavaScript su Node.js per il motore e i servizi, TypeScript e React per la chat, SQL per i dati e Python per build e verifiche. **Veloce** usa JavaScript su Node.js, TypeScript e React, SQL con SQLite e Vite per la build.
 
-~~~sh
-node --test prove/portfolio.test.mjs
-~~~
-
-Il comando verifica integrità dei file e coerenza delle ricevute con i risultati dichiarati. Le schede riportano i test eseguiti sui prodotti, la revisione collaudata e i dati sintetici usati.
+Le schede riportano lo stack per componente e collegano i risultati ai casi di prova.

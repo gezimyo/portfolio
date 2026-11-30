@@ -16,6 +16,12 @@ flowchart LR
 
 Il gestore legge e risponde dall'applicazione, con accesso legato al ruolo e all'attività. Per le richieste commerciali, il dettaglio del preventivo rimane collegato alla pratica di partenza. L'acconto è associato allo stesso preventivo e modifica il saldo al riscontro dell'incasso. Questa correlazione è essenziale quando messaggi, conferme e notifiche di pagamento possono arrivare più volte.
 
+## Linguaggi e tecnologie
+
+- **TypeScript e TSX.** Interfaccia React per operatori e gestori, con build Vite.
+- **JavaScript** su Node.js. Server, logica del gestionale, integrazione WhatsApp, flussi di pagamento e test.
+- **SQL e SQLite.** Dati gestionali, richieste, preventivi, ordini e registri del flusso. HTML e CSS compongono e presentano le viste.
+
 ## Cosa si può verificare
 
 - **Ingresso del canale.** Il banco usa il ricevitore HTTP e il database di Veloce. Una richiesta priva di firma riceve HTTP 401. Il mittente fuori perimetro crea zero pratiche.
