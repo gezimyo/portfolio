@@ -111,9 +111,7 @@ flowchart LR
 
 **Persistenza e rilettura.** Registro, reader e archivio mantengono distinti lo stato del lavoro, le citazioni e i byte consegnati. Il Core ricontrolla il permesso e l’impronta del file quando l’operatore riapre una consegna. Le prove del pacchetto Node.js 24 usano un journal SQLite per host. Il runtime R80 nella demo HTTPS compone gateway, servizi del Core, worker, lettore, database dedicato e strumenti installati.
 
-In questa schermata di collaudo, Aria chiede alla persona di autorizzare l’uso di un CSV selezionato per la risposta. La richiesta espone quale allegato sarà letto e quale provider lo userà.
-
-![Conferma Aria per l’uso di un allegato selezionato](assets/aria-conferma-allegati.png)
+La conferma per la lettura di un allegato espone quale file sarà letto e quale provider lo userà. La galleria mostra l’interfaccia della chat, una tabella generata e il Percorso del lavoro. [Apri le schermate di Aria](schermate-aria.md)
 
 ### Dal turno all’effetto, passo per passo
 

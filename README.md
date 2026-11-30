@@ -10,13 +10,14 @@ Progetto di Gezim Vrioni. Qui presento il motore che ho sviluppato, le sue capac
 
 - [Capacità, architettura e casi collaudati](aria-intelligence-core.md)
 - [Proposta standalone per aziende e software house](aria-standalone.md)
+- [Schermate dell’interfaccia Aria](schermate-aria.md)
 - [Demo di valutazione e scenari della chat](demo-aria.md)
 
 ## Una ricerca verificata nella chat
 
-![Risposta Research di Aria con la tabella delle fonti e il risultato del confronto tra due schede](assets/aria-research.png)
+![Chat Aria con il risultato di una ricerca e il pannello Percorso del lavoro](assets/aria-lavoro.jpg)
 
-*Estratto della chat durante il collaudo Research. Aria confronta due schede tecniche, indica l’ipotesi di confronto e rende riapribili le due fonti usate.*
+Nel collaudo, Aria ha confrontato le proprietà di due leghe e ha consegnato il risultato con nove riferimenti. Il pannello mostra le ricerche, le letture delle fonti e i tempi osservati. [Vedi la chat, la tabella e il Percorso del lavoro](schermate-aria.md)
 
 ## Linguaggi e tecnologie
 

@@ -6,6 +6,8 @@ La demo si prova nel browser. Si apre direttamente la chat Aria originale, si sc
 
 L’accesso disponibile oggi è quello riservato al collaudo. Per chi visita il portfolio, gli esempi e i risultati qui pubblicati mostrano il tipo di prova che si può fare nella chat. Un accesso di valutazione all’ambiente ospiti è distinto dalla distribuzione del Core.
 
+[Vedi le schermate dell’interfaccia e di una ricerca completata](schermate-aria.md)
+
 ## Casi da provare
 
 - **Chat e continuità.** Chiedi una spiegazione con parole tue. Nel messaggio successivo chiedi di renderla più breve oppure di elaborare il secondo punto. Riapri la conversazione e verifica il filo del lavoro.
