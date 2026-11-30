@@ -4,7 +4,7 @@ La proposta standalone è un’integrazione commerciale del Core in un software 
 
 Il piano standalone approvato nel repository di origine descrive la productization. Il repository Intelligence Core contiene un pacchetto installabile, porte host e client e consumer di collaudo. La qualifica funzionale della demo sintetica attesta le capacità esercitate lì. Console operativa, licensing commerciale, distribuzione OEM e qualifiche dei singoli clienti sono traguardi del piano.
 
-[Dove si applica](#dove-si-applica) · [Multiagente e provider](aria-intelligence-core.md#coordinamento-multiagente) · [Architettura](aria-intelligence-core.md#architettura-del-sistema) · [Prove e accesso alla chat](demo-aria.md)
+[Dove si applica](#dove-si-applica) · [Funzioni e potenzialità](funzioni-aria.md) · [Multiagente e provider](aria-intelligence-core.md#coordinamento-multiagente) · [Risultati scaricabili](risultati-aria.md) · [Accesso alla demo](demo-aria.md)
 
 ## A chi serve
 

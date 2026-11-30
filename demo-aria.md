@@ -8,7 +8,7 @@ Nella chat Aria puoi scrivere una domanda libera e seguire il lavoro fino alla r
 2. Seleziona **Parla con Aria** in basso a destra. Per avere più spazio, seleziona **Espandi la chat**.
 3. Scrivi una domanda nel campo **Scrivi ad Aria…**.
 
-[Vedi cosa sa fare Aria nelle schermate di collaudo](schermate-aria.md)
+[Catalogo delle funzioni](funzioni-aria.md) · [Schermate di collaudo](schermate-aria.md) · [Risultati scaricabili](risultati-aria.md)
 
 ## Casi da provare
 
@@ -20,4 +20,4 @@ Nella chat Aria puoi scrivere una domanda libera e seguire il lavoro fino alla r
 
 ## Risultati di collaudo
 
-La [scheda tecnica di Aria](aria-intelligence-core.md) descrive i percorsi verificati con provider reale. La [ricevuta Core e Host](prove/aria.json) riporta il controllo dei file, il comportamento di due integrazioni e gli esiti della ripetizione della conferma.
+I risultati scaricabili includono un piano acquisti con Word, JavaScript e JSON, un piano con PDF e CSV e una ricerca con fonti. La scheda tecnica e la ricevuta Core e Host spiegano il perimetro delle verifiche su file, due integrazioni e conferme. [Consegne originali](risultati-aria.md) · [Scheda tecnica](aria-intelligence-core.md#verifiche-e-perimetro) · [Ricevuta Core e Host](prove/aria.json)

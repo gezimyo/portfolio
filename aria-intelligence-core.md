@@ -4,7 +4,7 @@ Aria Intelligence Core è il motore AI che ho sviluppato per integrare assistent
 
 Un operatore può partire da una pagina del gestionale, da un allegato oppure da una domanda aperta. Lo stesso Core può servire l’interfaccia Aria e l’interfaccia di un’applicazione cliente. Il software che lo ospita fornisce identità, dati, permessi e operazioni di dominio. Il modello decide il prossimo passo. Il Core applica i permessi, esegue il passo e ne conserva l’esito.
 
-[Architettura](#architettura-del-sistema) · [Multiagente](#coordinamento-multiagente) · [Provider AI](#provider-ai-e-strumenti) · [Verifiche tecniche](#verifiche-e-perimetro) · [Capacità illustrate](schermate-aria.md) · [Demo](demo-aria.md) · [Standalone](aria-standalone.md)
+[Funzioni e potenzialità](funzioni-aria.md) · [Architettura](#architettura-del-sistema) · [Multiagente](#coordinamento-multiagente) · [Provider AI](#provider-ai-e-strumenti) · [Sandbox Linux](funzioni-aria.md#codice-e-sandbox-linux) · [Risultati scaricabili](risultati-aria.md) · [Standalone](aria-standalone.md)
 
 ## Da un ordine alla ricevuta
 
@@ -54,7 +54,7 @@ Con i trasporti configurati, Aria può leggere immagini e schermate, trascrivere
 
 ### Sorgenti ed esecuzione isolata
 
-Aria può leggere, creare e revisionare sorgenti. Il percorso JavaScript di Agent usa un ambiente Linux isolato, riceve gli input ammessi e restituisce sorgente, risultato e ricevuta. Nell’esercizio R80 il lavoro ha consegnato una coppia JS e JSON, scaricabile da una nuova sessione, e il Core ha gestito l’interruzione e la ripresa attraverso il registro.
+Aria può leggere, creare e revisionare sorgenti. Il percorso JavaScript di Agent usa un ambiente Linux isolato, riceve gli input ammessi e restituisce sorgente, risultato e ricevuta. Nell’esercizio R80 il lavoro ha consegnato una coppia JS e JSON, scaricabile da una nuova sessione, e il Core ha gestito l’interruzione e la ripresa attraverso il registro. [Sandbox, isolamento, Stop e ricevute](funzioni-aria.md#codice-e-sandbox-linux)
 
 ### Operazioni, posta e promemoria
 
@@ -110,9 +110,9 @@ Nella prova illustrata, il coordinatore ha assegnato una fonte a ciascuno dei tr
 
 ### Provider AI e strumenti
 
-Il provider AI è il servizio attraverso cui Aria usa un modello. Nella demo il profilo operativo usa GPT tramite API OpenAI per Chat, Web Research, Copilot e Agent. L’adapter traduce il contesto e il catalogo degli strumenti nel formato del provider e riconduce la risposta al contratto del Core, che distingue risposta, chiarimento, azione e delega.
+Il provider AI è il servizio attraverso cui Aria usa un modello. Il Core dispone di quattro adapter per **OpenAI, Anthropic, Google e Mistral**. L’installazione può scegliere il provider per i profili abilitati e associare l’account e il trasporto previsti. L’adapter traduce il contesto e il catalogo degli strumenti nel formato del provider e riconduce la risposta al contratto del Core, che distingue risposta, chiarimento, azione e delega.
 
-Ogni profilo di esecuzione è associato a un provider configurato. Il Core fissa la revisione della connessione all’apertura del lavoro e la controlla prima di inviare altre informazioni. Lo stesso provider può servire più specialisti, ciascuno con obiettivo e strumenti propri. Il supporto a un altro provider per le decisioni del modello richiede un adapter conforme e un collaudo nel profilo che lo usa.
+Ogni profilo di esecuzione è associato a un provider configurato. Il Core fissa la revisione della connessione all’apertura del lavoro e la controlla prima di inviare altre informazioni. Lo stesso provider può servire più specialisti, ciascuno con obiettivo e strumenti propri. I quattro adapter sono stati verificati per compilazione e normalizzazione con trasporto controllato. L’attivazione di un account e le chiamate reali si verificano sul profilo che le usa. Il profilo operativo della demo usa GPT via API OpenAI.
 
 Ricerca web, lettura dei dati gestionali, generazione dei file e sandbox sono strumenti con contratti propri. Il modello ne propone l’uso, il Core verifica i permessi e il connettore esegue l’operazione. L’esito tecnico torna al modello e viene registrato nel lavoro. Voce, immagini e video usano i servizi multimediali configurati per quella funzione. [Ambienti e provider effettivamente provati](#verifiche-e-perimetro)
 
@@ -183,10 +183,12 @@ sequenceDiagram
 ## Verifiche e perimetro
 
 - **Verifica del sorgente.** Sulla revisione `0e09c70` sono passati 75 test e il controllo dei 274 file del manifest della UI. Il manifest verifica la corrispondenza dei file archiviati.
-- **Banco Core e Host.** Sulla revisione `18dec5e2` sono passati 30 test con provider deterministico, dati sintetici e journal SQLite. La chat Aria e il consumer cliente producono lo stesso Word a partire dallo stesso CSV e riaprono i byte già salvati. Le prove esercitano autorizzazioni, file alterato, conferma ripetuta, Stop e ripresa. [Ricevuta Core e Host](prove/aria.json) · [CSV d’ingresso](examples/incassi.csv) · [Word verificato](examples/incassi.docx?raw=true)
+- **Banco Core e Host.** Sulla revisione `18dec5e2` sono passati 30 test con provider deterministico, dati sintetici e journal SQLite. La chat Aria e il consumer cliente producono lo stesso Word a partire dallo stesso CSV e riaprono i byte già salvati. Le prove esercitano autorizzazioni, file alterato, conferma ripetuta, Stop e ripresa. [Ricevuta Core e Host](prove/aria.json)
 - **Flussi della demo con GPT.** Il collaudo del 29 novembre 2026 raccorda 20 famiglie di capacità operative e controlli su dati sintetici, in Dev e staging. I singoli casi riportano le proprie revisioni. Sul caso ordine, email e CRM, la ripetizione della conferma lascia un solo effetto per destinazione e il PDF ricevuto coincide con quello in anteprima. [Esempio verificato](#da-un-ordine-alla-ricevuta) · [Schermate del collaudo](schermate-aria.md)
 
 La navigazione operativa in portali autenticati, i flussi CMS e le installazioni cliente hanno criteri di accettazione per singolo servizio o ambiente. Il [piano standalone](aria-standalone.md) descrive come si passa dalle capacità provate a un’integrazione con responsabilità, accessi e collaudo concordati.
+
+[Consegne originali dei casi di collaudo](risultati-aria.md)
 
 ### Provenienza tecnica
 

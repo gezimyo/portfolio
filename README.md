@@ -4,11 +4,13 @@ Progetto di Gezim Vrioni. Qui presento il motore che ho sviluppato, le sue capac
 
 **Aria è un motore AI multiagente progettato per entrare nei software aziendali.** Riceve un obiettivo da una chat o da un flusso applicativo. Può leggere dati e documenti autorizzati, affidare parti del lavoro a specialisti, consegnare file modificabili e proporre operazioni sui sistemi collegati. L’utente segue il lavoro, decide sulle conferme e ritrova i risultati in seguito.
 
-**Come coopera il sistema.** Il modello sceglie come procedere e il Core applica i permessi, coordina gli specialisti, esegue gli strumenti e salva i risultati. Il provider è il servizio che rende disponibile il modello. Nella demo Aria usa GPT tramite API OpenAI. In una ricerca verificata, tre incarichi distinti hanno consultato le guide di WordPress, Shopify e W3C. Ogni contributo si apre dal lavoro che lo ha generato. [Multiagente e provider](aria-intelligence-core.md#coordinamento-multiagente)
+**Coordinamento multiagente.** Il modello sceglie come procedere e il Core applica i permessi, coordina gli specialisti, esegue gli strumenti e salva i risultati. In una ricerca verificata, tre specialisti hanno consultato le guide di WordPress, Shopify e W3C. Ogni contributo si apre dal lavoro che lo ha generato. [Come funziona la delega](aria-intelligence-core.md#coordinamento-multiagente)
+
+**Quattro provider a scelta.** Aria può collegare **OpenAI, Anthropic, Google e Mistral**. Chi integra il Core sceglie il provider per i profili abilitati. Gli adapter mantengono comune il contratto di risposta, strumenti e delega. [Come si collegano i provider](aria-intelligence-core.md#provider-ai-e-strumenti)
 
 **Dove si applica.** Produzione, acquisti, logistica, vendite, assistenza, amministrazione, ricerca e cataloghi digitali. Una software house può usare lo stesso Core per integrare Copilot o automazioni autorizzate nel proprio prodotto. [Scenari per settore](aria-standalone.md#dove-si-applica)
 
-[Architettura del Core](aria-intelligence-core.md#architettura-del-sistema) · [Capacità illustrate](schermate-aria.md) · [Integrazione standalone](aria-standalone.md) · [Verifiche tecniche](aria-intelligence-core.md#verifiche-e-perimetro)
+[Funzioni e potenzialità](funzioni-aria.md) · [Architettura del Core](aria-intelligence-core.md#architettura-del-sistema) · [Sandbox Linux](funzioni-aria.md#codice-e-sandbox-linux) · [Schermate](schermate-aria.md) · [Risultati scaricabili](risultati-aria.md)
 
 ## Apri la demo Aria
 
@@ -17,6 +19,8 @@ Progetto di Gezim Vrioni. Qui presento il motore che ho sviluppato, le sue capac
 Accedi all’ambiente di collaudo e seleziona **Parla con Aria** in basso a destra. [Guida alla demo e scenari da provare](demo-aria.md)
 
 ## Cosa sa fare Aria
+
+Il catalogo descrive ogni funzione, quando entra nel lavoro e il risultato che può restituire. [Leggi il catalogo delle funzioni](funzioni-aria.md)
 
 - **Conversare e chiedere chiarimenti.** Risponde, scrive, traduce e rielabora contenuti. Quando manca una scelta, la chiede nella chat e riprende lo stesso incarico. [Chat e chiarimenti](schermate-aria.md#chat-aria)
 - **Ricercare e documentare.** Cerca, legge e confronta fonti pubbliche o materiali autorizzati. Consegna citazioni consultabili, confronti e dossier. [Ricerca e fonti](schermate-aria.md#web-research-e-fonti)
@@ -31,7 +35,11 @@ Accedi all’ambiente di collaudo e seleziona **Parla con Aria** in basso a dest
 - **Gestire posta, notifiche e promemoria.** Prepara bozze, mostra l’esito della posta nel canale collegato e può consegnare un promemoria anche a browser chiuso. [Posta e promemoria](schermate-aria.md#posta-notifiche-e-promemoria)
 - **Rendere il lavoro controllabile.** Mostra le attività, i tempi e i risultati salvati. L’operatore può mettere in pausa, fermare o riprendere il lavoro secondo lo stato dell’incarico. [Percorso del lavoro e Stop](schermate-aria.md#percorso-del-lavoro)
 
-[Apri il catalogo illustrato](schermate-aria.md) · [Leggi il dettaglio delle capacità](aria-intelligence-core.md#capacità-del-core-e-delle-integrazioni)
+[Apri le schermate di collaudo](schermate-aria.md)
+
+## Risultati scaricabili
+
+Nel caso Atlas, Aria ha calcolato il fabbisogno di otto materiali in sandbox e ha consegnato un piano Word, il sorgente JavaScript e il JSON. Nel caso LN-418 ha incrociato ordine, giacenze e quantità riservate e ha consegnato un piano acquisti con PDF e CSV coerenti. [Apri i casi e scarica i file originali](risultati-aria.md)
 
 ## Un ordine, una conferma, due ricevute
 
@@ -43,6 +51,7 @@ Ho sviluppato il runtime che coordina modello, worker e strumenti, il contratto 
 
 - [Architettura, contratti e casi collaudati](aria-intelligence-core.md#architettura-del-sistema)
 - [Proposta standalone per aziende e software house](aria-standalone.md)
+- [Verifiche tecniche e perimetro](aria-intelligence-core.md#verifiche-e-perimetro)
 
 ## Una ricerca verificata nella chat
 

@@ -2,7 +2,7 @@
 
 Schermate di Aria durante prove con dati sintetici. Ogni esempio racconta la richiesta, il risultato o il controllo che si vede nell’interfaccia. Su telefono, tocca una schermata per aprirla alle dimensioni originali.
 
-[Apri la demo riservata](https://staging-aria.aria-software.com/aria/?pmi=emec) · [Come si entra nella chat](demo-aria.md#accesso-alla-chat-reale) · [Architettura](aria-intelligence-core.md#architettura-del-sistema) · [Integrazione standalone](aria-standalone.md)
+[Catalogo delle funzioni](funzioni-aria.md) · [Risultati scaricabili](risultati-aria.md) · [Architettura](aria-intelligence-core.md#architettura-del-sistema) · [Apri la demo riservata](https://staging-aria.aria-software.com/aria/?pmi=emec)
 
 - [Chat e chiarimenti](#chat-aria) · [Web Research e fonti](#web-research-e-fonti) · [Copilot](#copilot-nel-gestionale) · [Agent e specialisti](#agent-e-specialisti)
 - [Sessioni e cronologia](#sessioni-e-cronologia) · [Allegati e immagini](#lettura-di-documenti-e-immagini) · [Analisi dei dati](#analisi-e-visualizzazione-dei-dati) · [File e versioni](#creazione-e-revisione-di-file)
@@ -108,7 +108,7 @@ Il grafico Atlas rende confrontabili 42 campioni ricevuti, 36 verificati e 6 rim
 
 ### Word modificabile
 
-Dai dati del laboratorio Atlas, Aria genera un DOCX con una tabella nativa. Nell’editor si vede il testo strutturato della tabella. Il banco Core e Host include anche un DOCX da aprire in Word. [Scarica il documento del banco](examples/incassi.docx?raw=true)
+Dai dati del laboratorio Atlas, Aria genera un DOCX con una tabella nativa. Nell’editor si vede il testo strutturato della tabella. Un’altra prova Atlas mostra un piano acquisti modificabile con otto materiali, costi, tempi e priorità. [Apri il caso Atlas e scarica il Word](risultati-aria.md#analisi-atlas-con-word-e-sandbox)
 
 [![Editor Aria con il testo strutturato della tabella nel documento Tracciamento Atlas](assets/capacita/word.jpg)](assets/capacita/word.jpg?raw=true)
 
@@ -159,6 +159,8 @@ Aria produce uno script JavaScript per sommare le serie di costo del caso sintet
 Il lavoro registra l’esecuzione isolata e associa al risultato i file prodotti. Nel Percorso del lavoro si vedono il passaggio della sandbox e la consegna dello script con JSON e CSV.
 
 [![Percorso di un lavoro Agent con passaggio sandbox e file JS, JSON e CSV](assets/capacita/esecuzione-linux.jpg)](assets/capacita/esecuzione-linux.jpg?raw=true)
+
+[Come funziona l’isolamento Linux](funzioni-aria.md#codice-e-sandbox-linux)
 
 ## Azioni aziendali e automazioni
 
