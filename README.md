@@ -13,3 +13,9 @@ Motore AI multiagente integrabile nei software aziendali. Coordina specialisti e
 Gestionale con WhatsApp Business per ristoranti, negozi e attività di servizi. Riunisce conversazioni, prenotazioni, ordini e preventivi e offre un assistente AI per la chat e la vendita.
 
 [Apri Veloce](veloce/README.md) · [Funzioni AI Veloce (Aria)](veloce/funzioni-ai.md) · [Schermate](veloce/schermate.md)
+
+## Flusso
+
+Convertitore di estratti conto per amministrazione e contabilità. Legge i movimenti, verifica la quadratura e genera file per gestionali, tra cui il tracciato CBI per Fluentis ERP.
+
+[Apri Flusso](flusso/README.md) · [Demo interattiva](flusso/README.md#demo-interattiva) · [File e controlli](flusso/risultati.md)

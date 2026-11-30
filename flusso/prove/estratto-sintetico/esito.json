@@ -1,0 +1,84 @@
+{
+  "eseguitaIl": "2026-11-30T12:39:55.992Z",
+  "dati": "Estratto, identificativi e profilo creati per la prova",
+  "ambiente": "Motore eseguito in locale su copia del codice di lavoro",
+  "motore": "flusso-conversion/1.0.0",
+  "node": "v24.19.0",
+  "improntaMotore": "0b713bfce3e3e31663eb9516a041f5f0d93eec8d3294d8d0f4ff9c1b3fbcc603",
+  "formatoOrigine": "CAMT.053",
+  "valuta": "EUR",
+  "saldoIniziale": "10000.00",
+  "movimenti": [
+    "1840.75",
+    "-290.25"
+  ],
+  "saldoFinale": "11550.50",
+  "cbi": {
+    "record": 8,
+    "bytePerRecord": 120,
+    "terminatore": "CRLF",
+    "ripetizioneIdentica": true
+  },
+  "controlli": [
+    {
+      "nome": "Struttura del file",
+      "esito": "passed",
+      "dettaglio": "CAMT.053: 1 rendicontazioni, 2 movimenti letti dal contenuto."
+    },
+    {
+      "nome": "Importi, segni e valute",
+      "esito": "passed",
+      "dettaglio": "Calcoli esatti in unità minime intere; nessun arrotondamento contabile."
+    },
+    {
+      "nome": "Quadratura dei saldi",
+      "esito": "passed",
+      "dettaglio": "1 di 1 rendicontazioni verificabili."
+    },
+    {
+      "nome": "Date contabili",
+      "esito": "passed",
+      "dettaglio": "Date contabili presenti e valide."
+    },
+    {
+      "nome": "Possibili duplicati",
+      "esito": "passed",
+      "dettaglio": "Nessuna riga identica rilevata."
+    },
+    {
+      "nome": "File generato",
+      "esito": "passed",
+      "dettaglio": "CBI: 976 byte generati dai movimenti letti."
+    }
+  ],
+  "provaNegativa": {
+    "variazioneSaldoFinale": "1.00",
+    "erroreAtteso": "BALANCE_MISMATCH",
+    "generazioneBloccata": true
+  },
+  "avvisi": [
+    "Profilo CBI da collaudare nell’installazione Fluentis del cliente."
+  ],
+  "file": [
+    {
+      "nome": "estratto-sintetico.xml",
+      "byte": 1325,
+      "sha256": "4177ee7914c0ef37fe52333a08780db2566cf82f6b2a9159592fb822e2595d4d"
+    },
+    {
+      "nome": "movimenti-cbi.txt",
+      "byte": 976,
+      "sha256": "aa1ebdb3963a4b5403f7dee1579cd29fddeba14feb7f53d2fe83017ca1b31443"
+    },
+    {
+      "nome": "movimenti.csv",
+      "byte": 355,
+      "sha256": "f672b7d1dbac2c3bbe722d8f5d07d0c0a7b62b8877b1e75a1e228879c9704899"
+    },
+    {
+      "nome": "rapporto-controlli.pdf",
+      "byte": 10513,
+      "sha256": "e0775d9f6da623b322259df616e61a22bed5177bcd1a8652273436800b4043f3"
+    }
+  ]
+}

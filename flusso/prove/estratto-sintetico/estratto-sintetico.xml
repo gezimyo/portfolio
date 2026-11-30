@@ -1,0 +1,83 @@
+<?xml version="1.0"?>
+<!-- Dati fittizi. ABI e CAB dimostrativi. -->
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:camt.053.001.08">
+<BkToCstmrStmt>
+<GrpHdr>
+<MsgId>synthetic-only</MsgId>
+<CreDtTm>2026-11-08T10:00:00Z</CreDtTm>
+</GrpHdr>
+<Stmt>
+<Id>FLUSSO-DEMO-001</Id>
+<Acct>
+<Id>
+<IBAN>IT14X0000000000FLUSSO000001</IBAN>
+</Id>
+<Ccy>EUR</Ccy>
+</Acct>
+<Bal>
+<Tp>
+<CdOrPrtry>
+<Cd>OPBD</Cd>
+</CdOrPrtry>
+</Tp>
+<Amt Ccy="EUR">10000.00</Amt>
+<CdtDbtInd>CRDT</CdtDbtInd>
+<Dt>
+<Dt>2026-11-08</Dt>
+</Dt>
+</Bal>
+<Bal>
+<Tp>
+<CdOrPrtry>
+<Cd>CLBD</Cd>
+</CdOrPrtry>
+</Tp>
+<Amt Ccy="EUR">11550.50</Amt>
+<CdtDbtInd>CRDT</CdtDbtInd>
+<Dt>
+<Dt>2026-11-08</Dt>
+</Dt>
+</Bal>
+<Ntry>
+<Amt Ccy="EUR">1840.75</Amt>
+<CdtDbtInd>CRDT</CdtDbtInd>
+<Sts>
+<Cd>BOOK</Cd>
+</Sts>
+<BookgDt>
+<Dt>2026-11-08</Dt>
+</BookgDt>
+<ValDt>
+<Dt>2026-11-08</Dt>
+</ValDt>
+<AcctSvcrRef>E2E000001</AcctSvcrRef>
+<BkTxCd>
+<Prtry>
+<Cd>NTRF</Cd>
+</Prtry>
+</BkTxCd>
+<AddtlNtryInf>Accredito dimostrativo</AddtlNtryInf>
+</Ntry>
+<Ntry>
+<Amt Ccy="EUR">290.25</Amt>
+<CdtDbtInd>DBIT</CdtDbtInd>
+<Sts>
+<Cd>BOOK</Cd>
+</Sts>
+<BookgDt>
+<Dt>2026-11-08</Dt>
+</BookgDt>
+<ValDt>
+<Dt>2026-11-08</Dt>
+</ValDt>
+<AcctSvcrRef>E2E000002</AcctSvcrRef>
+<BkTxCd>
+<Prtry>
+<Cd>NDDT</Cd>
+</Prtry>
+</BkTxCd>
+<AddtlNtryInf>Addebito dimostrativo</AddtlNtryInf>
+</Ntry>
+</Stmt>
+</BkToCstmrStmt>
+</Document>

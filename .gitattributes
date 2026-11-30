@@ -1,3 +1,5 @@
 aria-intelligence-core/examples/incassi.csv -text whitespace=cr-at-eol
 aria-intelligence-core/examples/incassi.docx binary
 aria-intelligence-core/examples/ln-418/fabbisogno-acquisti.csv -text whitespace=cr-at-eol
+flusso/prove/estratto-sintetico/movimenti-cbi.txt -text whitespace=cr-at-eol,-blank-at-eol
+flusso/prove/estratto-sintetico/movimenti.csv -text whitespace=cr-at-eol
