@@ -2,7 +2,7 @@
 
 Questa pagina collega richieste, esiti osservati e file generati dal prodotto. I dati sono sintetici. I documenti scaricabili sono quelli prodotti durante i collaudi. Le ricevute JSON riportano i conteggi e le impronte SHA‑256 dei PDF.
 
-[Torna al portfolio](https://github.com/gezimyo/portfolio#readme) · [Veloce](veloce.md) · [Schermate](veloce-schermate.md) · [Funzioni](veloce-funzioni.md) · [Aria nel gestionale](veloce-aria.md) · [Architettura](veloce-architettura.md)
+[Torna al portfolio](https://github.com/gezimyo/portfolio#readme) · [Veloce](veloce.md) · [Schermate](veloce-schermate.md) · [Funzioni](veloce-funzioni.md) · [Architettura](veloce-architettura.md)
 
 [Ristorazione](#menù-e-presa-in-carico) · [Ultimo tavolo](#ultimo-tavolo-e-avvisi) · [Preventivi](#preventivi-e-acconti) · [Canale reale di test](#prove-con-il-canale-reale-di-test) · [Ambienti](#come-leggere-le-prove)
 
@@ -46,28 +46,22 @@ Per ciascun profilo, due notifiche uguali hanno prodotto **una richiesta, un pre
 
 [Importi in centesimi, conteggi e impronte dei PDF](prove/veloce-preventivi.json)
 
-## Aria nel gestionale
+## Verifiche tra pannello e conversazioni
 
-Le integrazioni selezionate sono state verificate su HTTP locale con trasporti di test. Coprono funzioni dell’operatore e, dove indicato, del canale cliente.
+I test delle integrazioni verificano che lo spostamento di una prenotazione dal pannello ricontrolli la disponibilità e che la conferma ripetuta restituisca lo stesso esito. Sono stati verificati anche allegati e documenti scaricabili, ripresa dopo interruzione e riconciliazione delle ricevute di WhatsApp con la pratica corretta.
 
-- **Contesto e operazioni.** Copilot e Agent usano la stessa chat per preparare e spostare una prenotazione. Il banco verifica lo stato nel gestionale, il riesame della fascia e la ripetizione senza aggiornamenti duplicati. Le prove coprono anche azioni su ordini, richieste, listino e piantina.
-- **Allegati e documenti.** Un CSV attraversa la chat interna fino all’editor versionato e al file scaricabile. Le prove verificano esportazione, contenuto, ricarica della versione e accesso agli allegati.
-- **Research.** La query usa il soggetto pubblico. Il risultato conserva le fonti e gli avvisi. La prova interrompe e riprende la ricerca senza inviare di nuovo la stessa query già registrata.
-- **Chiarimenti, deleghe e Stop.** Il lavoro riprende dopo un chiarimento conservando i passaggi acquisiti. Il banco mette in coda più di 20 incarichi e verifica che Stop impedisca la consegna dei contributi tardivi.
-- **Continuità nei canali.** Le prove di WhatsApp coprono carosello e PDF, ricerca e foto citata, recupero dopo interruzione, presìdio dei duplicati e separazione dai riscontri Stripe. Le integrazioni esercitano anche le azioni sulla conversazione assistita.
-
-[49 test selezionati dell’integrazione](prove/veloce-verifica.json) · [Catalogo delle capacità AI in Veloce](veloce-aria.md)
+[Esito dei 49 test selezionati](prove/veloce-verifica.json)
 
 ## Prove con il canale reale di test
 
 - **Ristorazione e Servizi, 22 novembre 2026.** Il client WhatsApp di prova ha ricevuto il menù PDF e la risposta di disponibilità per due persone. In Servizi il preventivo PDF per due consulenze da **292,80 €** risultava collegato alla pratica. Il link ha aperto il Checkout Stripe Sandbox dell’acconto da **20 €**, rimasto in attesa in quella sessione.
-- **Passo Studio, 21 novembre 2026.** Nella chat reale di prova, Aria ha chiesto la taglia e applicato la risposta 39 allo stesso lavoro. Ha proposto la Sneaker Brera da **79 €** nel budget di 80 €. Meta ha registrato la lettura. Il caso è legato alla revisione `c07be18`.
+- **Passo Studio, 21 novembre 2026.** Nella chat reale di prova, Veloce ha chiesto la taglia e mantenuto la risposta 39 nella stessa conversazione. Ha proposto la Sneaker Brera da **79 €** nel budget di 80 €. Meta ha registrato la lettura. Il caso è legato alla revisione `c07be18`.
 - **Tre profili, 16 novembre 2026.** Nel collaudo isolato con numero Meta e Stripe Sandbox sono stati consegnati tre preventivi e tre conferme. I rispettivi acconti si sono riflessi nel registro di Veloce.
 - **Più conversazioni, 25 novembre 2026.** Un collaudo Dev su modifiche locali ha esercitato da 1 a 200 utenti sintetici con webhook firmati e trasporto Meta simulato. A 200 ingressi ha osservato 200 chat isolate e 200 risposte. Un lotto dimostrativo di dieci conversazioni è visibile nel pannello. La consegna e la tenuta su numeri di clienti richiedono un collaudo dedicato. [Vista delle conversazioni sintetiche](veloce-schermate.md#whatsapp-e-conversazioni)
 
 ## Come leggere le prove
 
-Il **30 novembre 2026**, sulla revisione di riferimento `7e81655`, sono passati controllo di documentazione, tipi, build e **86 test del gestionale**. Sono passati anche **49 test selezionati** dell’integrazione con Aria. Il banco dei preventivi ha rieseguito **17 casi pertinenti** e prodotto i file qui scaricabili. I casi mirati documentano percorsi specifici su dati sintetici.
+Il **30 novembre 2026**, sulla revisione di riferimento `7e81655`, sono passati controllo di documentazione, tipi, build e **86 test del gestionale**. Sono passati anche **49 test selezionati** delle integrazioni. Il banco dei preventivi ha rieseguito **17 casi pertinenti** e prodotto i file qui scaricabili. I casi mirati documentano percorsi specifici su dati sintetici.
 
 Le schermate provengono da Veloce Dev. I riscontri storici con canale Meta o Stripe Sandbox riportano data e ambiente. La prova interattiva e le attivazioni cliente seguono il collaudo dell’installazione concordata.
 

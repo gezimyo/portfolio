@@ -1,6 +1,6 @@
 # Architettura di Veloce
 
-Veloce condivide le regole del gestionale tra il pannello riservato, la vetrina e i canali cliente. Il server coordina i comandi e conserva lo stato. Il Core AI usa il contesto e gli strumenti che Veloce gli espone per l’attività corrente.
+Veloce condivide le regole del gestionale tra il pannello riservato, la vetrina e i canali cliente. Il server coordina i comandi e conserva lo stato.
 
 [Torna al portfolio](https://github.com/gezimyo/portfolio#readme) · [Veloce](veloce.md) · [Funzioni](veloce-funzioni.md) · [Schermate](veloce-schermate.md) · [Prove e download](veloce-risultati.md)
 
@@ -13,11 +13,11 @@ flowchart TD
     UI["Pannello React · titolare e personale"] <--> APP
     CAN <--> APP
     APP <--> DB[("SQLite · attività, pratiche e ricevute")]
-    APP <--> AI["Aria Intelligence Core · contesto e strumenti"]
+    APP <--> AI["Assistenza AI · conversazioni e report"]
     APP <--> EXT["Collegamenti · Stripe, posta e cassa"]
 ```
 
-- **Pannello operatore.** L’interfaccia React presenta le viste abilitate per attività e ruolo. Apre conversazioni, documenti e pratiche collegate. Nelle schede con Aria mostra la proposta prima di applicarla.
+- **Pannello operatore.** L’interfaccia React presenta le viste abilitate per attività e ruolo. Apre conversazioni, documenti e pratiche collegate. Mostra le proposte da verificare prima della conferma.
 - **Vetrina cliente.** Il sito presenta solo informazioni pubblicate, menù e catalogo, opzioni disponibili e i flussi di prenotazione o acquisto. Le pagine d’esito consultano il record associato.
 - **Server.** Un processo HTTP Node.js instrada sessioni, file, comandi e integrazioni. I moduli di dominio governano richieste e preventivi, catalogo, sala, ordini, consegne, pagamenti e report. La vista legge lo stato tramite lo stesso servizio che lo aggiorna.
 - **Persistenza.** SQLite usa chiavi esterne e modalità WAL. Le attività hanno uno stato versionato. Un comando confronta la revisione attesa e salva in transazione. Sessioni, appartenenze, allegati, code, storico e ricevute hanno registri dedicati dove il flusso li richiede.
@@ -31,7 +31,7 @@ sequenceDiagram
     participant M as WhatsApp Business
     participant V as Veloce
     participant D as Stato e code
-    participant A as Aria o dialogo del locale
+    participant A as Dialogo del locale
     C->>M: Domanda o richiesta
     M->>V: Notifica firmata
     V->>D: Verifica il canale e registra l’evento una volta
@@ -43,11 +43,11 @@ sequenceDiagram
     V->>D: Aggiorna la ricevuta
 ```
 
-Nel canale di prova il ricevitore controlla la firma del corpo e i riferimenti dell’account, del numero e del destinatario configurato. L’identificativo evento impedisce di registrare due volte lo stesso ingresso. La coda conserva la risposta da inviare, i tentativi e il riscontro. Nel ponte Core un rifiuto esplicito recuperabile può essere riprovato. Una consegna dall’esito incerto passa in verifica per evitare un secondo invio.
+Nel canale di prova il ricevitore controlla la firma del corpo e i riferimenti dell’account, del numero e del destinatario configurato. L’identificativo evento impedisce di registrare due volte lo stesso ingresso. La coda conserva la risposta da inviare, i tentativi e il riscontro. Un rifiuto esplicito recuperabile può essere riprovato. Una consegna dall’esito incerto passa in verifica per evitare un secondo invio.
 
 Nel pannello la chat mantiene storico, non letti e collegamenti alla pratica. Quando il personale prende in carico la conversazione, l’automazione cede il turno. Alla riattivazione può riusare il contesto salvato nel profilo collaudato. Archiviazione e riapertura conservano la cronologia.
 
-[Casella operatore e presa in carico](veloce-funzioni.md#presa-in-carico-e-assistenza) · [Menu e consegna di prova](veloce-risultati.md#menù-e-presa-in-carico)
+[Casella operatore e presa in carico](veloce-funzioni.md#presa-in-carico-e-assistenza) · [Menù e consegna di prova](veloce-risultati.md#menù-e-presa-in-carico)
 
 ## Come si confermano tavoli, ordini e incassi
 
@@ -58,15 +58,7 @@ Nel pannello la chat mantiene storico, non letti e collegamenti alla pratica. Qu
 
 [Concorrenza sull’ultimo tavolo](veloce-risultati.md#ultimo-tavolo-e-avvisi) · [Ritrasmissione, preventivo e acconto](veloce-risultati.md#preventivi-e-acconti)
 
-## Il confine con Aria
-
-Veloce prepara il contesto dalla sessione, dall’attività e dalla scheda aperta. All’integrazione passa gli strumenti autorizzati per leggere, formulare una proposta o eseguire un comando quando la conferma lo consente. Il Core mantiene il lavoro, gli esiti e gli allegati. Veloce applica di nuovo permessi, stato e vincoli di dominio quando l’azione arriva al server.
-
-**Chat** risponde nella conversazione interna. **Research** cerca fonti pubbliche quando configurata. **Copilot** legge la vista corrente e prepara bozze. **Agent** usa i comandi collegati e mostra l’anteprima delle azioni che richiedono conferma. La stessa sessione conserva attività, storico e stato dei turni. Pausa, ripresa e Stop passano dal contratto del Core.
-
-**Addestra agente** porta materiali e informazioni in revisione. Le fonti approvate diventano conoscenza dell’attività. Prezzi e disponibilità applicati ai comandi continuano a provenire dal listino e dallo stato operativo di Veloce.
-
-[Architettura del Core](aria-intelligence-core.md#architettura-del-sistema) · [Funzioni di Aria in Veloce](veloce-aria.md)
+Quando il personale conferma un’operazione proposta, il server verifica di nuovo ruolo, stato della pratica e disponibilità. Il contesto dell’assistente segue l’attività e i dati accessibili dalla sessione.
 
 ## Linguaggi e tecnologie
 

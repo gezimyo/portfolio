@@ -4,7 +4,7 @@ Veloce adatta il pannello al tipo di attività e ai moduli autorizzati. Il profi
 
 [Torna al portfolio](https://github.com/gezimyo/portfolio#readme) · [Veloce](veloce.md) · [Schermate](veloce-schermate.md) · [Prove e download](veloce-risultati.md) · [Architettura](veloce-architettura.md)
 
-[Ristorazione](#ristorazione) · [Prodotti, servizi e preventivi](#prodotti-servizi-e-preventivi) · [Aria e conoscenza del locale](#aria-e-conoscenza-del-locale) · [Gestione e collegamenti](#gestione-e-collegamenti)
+[Ristorazione](#ristorazione) · [Prodotti, servizi e preventivi](#prodotti-servizi-e-preventivi) · [Informazioni del locale](#informazioni-del-locale) · [Gestione e collegamenti](#gestione-e-collegamenti)
 
 ## Ristorazione
 
@@ -38,8 +38,8 @@ Veloce adatta il pannello al tipo di attività e ai moduli autorizzati. Il profi
 
 ### Presa in carico e assistenza
 
-- **Conversazioni** tiene insieme WhatsApp, non letti, storico, media disponibili e collegamento a ordine o prenotazione. Il personale può prendere in carico, rispondere, archiviare e riattivare Aria.
-- Durante la presa in carico Aria può preparare o rivedere una bozza. L’invio nasce dal comando del personale. Il collaudo mostra il passaggio a una risposta umana e l’aggiornamento della ricevuta.
+- **Conversazioni** tiene insieme WhatsApp, non letti, storico, media disponibili e collegamento a ordine o prenotazione. Il personale può prendere in carico, rispondere, archiviare e riattivare le risposte automatiche.
+- Durante la presa in carico, il personale può preparare e rivedere la risposta prima di inviarla. Il collaudo mostra il passaggio a una risposta umana e l’aggiornamento della ricevuta.
 - Una contestazione, una richiesta di verifica o un problema di consegna può essere portato in **Assistenza clienti**, con la pratica e il relativo contesto. La rubrica riporta conversazioni e operazioni rilevanti per le quali l’attività dispone dei dati.
 - Contatti e accesso allo storico seguono il ruolo nell’attività. Il profilo di prova esercita l’isolamento fra attività e i controlli sulle viste riservate.
 
@@ -49,7 +49,7 @@ Veloce adatta il pannello al tipo di attività e ai moduli autorizzati. Il profi
 
 - **Pagamenti** distingue importo richiesto, caparra, incasso, saldo e rimborso. Il locale può registrare l’incasso del proprio flusso o collegare un Checkout nel profilo previsto. Le ricevute rimangono associate al movimento.
 - Il cliente può consultare il riepilogo o chiedere la ricevuta. Un documento fiscale richiede il percorso dell’attività e, dove previsto, un connettore fiscale. Il pannello può associare il riferimento o il documento già emesso.
-- **Analisi** distingue ordini, prenotazioni, canali, incassi, rimborsi e feedback attribuibili al gestionale. L’esportazione PDF conserva il periodo del riepilogo. I report operativi per singola vista indicano le pratiche da controllare.
+- **Analisi** distingue ordini, prenotazioni, canali, incassi, rimborsi e feedback attribuibili al gestionale. L’esportazione PDF conserva il periodo del riepilogo. Dal comando **Analizza con Aria** si aprono i report operativi con i dati e le pratiche da controllare nella sezione.
 - **Oggi** riunisce ordini aperti, importi da incassare, tavoli prenotati e coperti attesi. Gli avvisi portano alla scheda che richiede un intervento.
 
 [Pagamenti, analisi e configurazione](veloce-schermate.md#pagamenti-e-analisi) · [Esiti verificati](veloce-risultati.md#altre-verifiche-di-ristorazione)
@@ -64,15 +64,11 @@ Veloce adatta il pannello al tipo di attività e ai moduli autorizzati. Il profi
 
 [Preventivi e acconti dei tre profili](veloce-risultati.md#preventivi-e-acconti) · [Consegne sul numero di prova](veloce-risultati.md#prove-con-il-canale-reale-di-test)
 
-## Aria e conoscenza del locale
+## Informazioni del locale
 
-- **Addestra agente.** Il titolare organizza materiali, pagine pubbliche, PDF e altri allegati supportati. Aria propone estratti e chiarimenti. Il titolare rivede le informazioni, imposta il tono e pubblica la conoscenza consultabile dall’assistente.
-- **Chiedi ad Aria.** La chat interna offre Chat, Research, Copilot e Agent nei profili collaudati. I risultati possono includere tabelle, report, documenti, allegati e cronologia riapribile.
-- **Aria nella scheda.** Copilot legge la schermata aperta, spiega i campi o propone i valori. L’operatore può inserirli nel modulo, rivederli e salvare. Agent può preparare un’operazione dal registro dei comandi collegati, come spostare una prenotazione, e seguire il consenso richiesto.
-- **Analizza con Aria.** Le letture operative spiegano le metriche e mettono in evidenza dati o pratiche da verificare con rimandi alla sezione.
-- **Controllo del lavoro.** L’operatore può seguire attività e fonti, esaminare l’anteprima e usare Pausa, Riprendi e Stop secondo lo stato del turno.
+In **Addestra agente** il titolare carica orari, condizioni, materiali e risposte frequenti. Rivede le informazioni e pubblica quelle da usare nelle conversazioni con i clienti.
 
-[Tutte le capacità AI collegate](veloce-aria.md) · [Come Veloce usa il Core](veloce-architettura.md#il-confine-con-aria) · [Voci di configurazione nel pannello](veloce-schermate.md#conoscenza-e-aria)
+[Configurazione nel pannello](veloce-schermate.md#informazioni-del-locale)
 
 ## Gestione e collegamenti
 

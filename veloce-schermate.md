@@ -2,13 +2,13 @@
 
 Schermate del profilo **Osteria della Riva** in Veloce Dev, con dati dimostrativi. Apri un’immagine per vederla alla risoluzione originale. I risultati dei collaudi e i documenti da scaricare sono collegati sotto le viste.
 
-[Torna al portfolio](https://github.com/gezimyo/portfolio#readme) · [Veloce](veloce.md) · [Funzioni](veloce-funzioni.md) · [Core AI installato](veloce-aria.md) · [Prove e download](veloce-risultati.md) · [Architettura](veloce-architettura.md)
+[Torna al portfolio](https://github.com/gezimyo/portfolio#readme) · [Veloce](veloce.md) · [Funzioni](veloce-funzioni.md) · [Prove e download](veloce-risultati.md) · [Architettura](veloce-architettura.md)
 
-[WhatsApp](#whatsapp-e-conversazioni) · [Menù](#menù-e-vetrina) · [Agenda e Tavoli](#agenda-e-tavoli) · [Ordini e Consegne](#ordini-e-consegne) · [Pagamenti e Analisi](#pagamenti-e-analisi) · [Aria](#conoscenza-e-aria)
+[WhatsApp](#whatsapp-e-conversazioni) · [Menù](#menù-e-vetrina) · [Agenda e Tavoli](#agenda-e-tavoli) · [Ordini e Consegne](#ordini-e-consegne) · [Pagamenti e Analisi](#pagamenti-e-analisi) · [Configurazione](#informazioni-del-locale)
 
 ## Il percorso in un ristorante
 
-Il cliente usa WhatsApp per chiedere il menù, verificare la disponibilità, chiedere assistenza o ricevere un riscontro. Il personale può consultare la pratica nelle viste del gestionale, prendere in carico la conversazione e rispondere. Dall’Agenda e dalle altre viste operative può poi chiedere ad Aria di leggere il contesto, spiegare il risultato o preparare un intervento con conferma.
+Il cliente chiede il menù o verifica un tavolo su WhatsApp. Il personale segue le prenotazioni da Agenda, prende in carico le richieste da Conversazioni e consulta il report del servizio nel pannello.
 
 [Quali prove attraversano il canale reale](veloce-risultati.md#prove-con-il-canale-reale-di-test) · [Prova di presa in carico](veloce-risultati.md#menù-e-presa-in-carico)
 
@@ -18,7 +18,7 @@ Il cliente usa WhatsApp per chiedere il menù, verificare la disponibilità, chi
 
 Nella casella operatore si vedono le conversazioni distinte del banco WhatsApp. Aprendo **Test WA 06**, si ritrovano la domanda del cliente e la risposta con il menù PDF e il collegamento alla vetrina. Questa schermata usa il trasporto simulato del banco a più conversazioni.
 
-[![Conversazioni di Veloce con la domanda del cliente di prova e la risposta di Aria con Menù PDF](assets/veloce/conversazioni.jpg)](assets/veloce/conversazioni.jpg?raw=true)
+[![Conversazioni di Veloce con la domanda del cliente di prova e la risposta con il menù PDF](assets/veloce/conversazioni.jpg)](assets/veloce/conversazioni.jpg?raw=true)
 
 [Scarica un menù prodotto nel collaudo](examples/veloce/Menu-Osteria-della-Riva.pdf?raw=true) · [Presa in carico e ricevuta](veloce-risultati.md#menù-e-presa-in-carico)
 
@@ -28,7 +28,7 @@ Nella casella operatore si vedono le conversazioni distinte del banco WhatsApp. 
 
 La vetrina dell’osteria offre sezioni del menù, schede illustrate, il PDF, il collegamento alla chat e l’ingresso alle prenotazioni. La scheda del piatto riprende prezzi e opzioni pubblicati dall’attività.
 
-[![Vetrina dell’Osteria della Riva con piatti, categorie, menù PDF, chat Aria e prenotazione](assets/veloce/vetrina.jpg)](assets/veloce/vetrina.jpg?raw=true)
+[![Vetrina dell’Osteria della Riva con piatti, categorie, menù PDF, chat e prenotazione](assets/veloce/vetrina.jpg)](assets/veloce/vetrina.jpg?raw=true)
 
 ### Cosa configura l’attività
 
@@ -72,20 +72,10 @@ La bacheca separa **A domicilio** da **Asporto**. Gli stati in testata permetton
 
 [Verifiche su documenti e incassi](veloce-risultati.md#altre-verifiche-di-ristorazione) · [PDF e acconti dei tre profili](veloce-risultati.md#preventivi-e-acconti)
 
-## Conoscenza e Aria
-
-### Materiali pubblicati dal titolare
+## Informazioni del locale
 
 **Addestra agente** permette di aggiungere materiali, chiarire le informazioni mancanti, scegliere il tono e pubblicare il profilo. Qui si vedono le fonti lette per l’osteria dimostrativa.
 
 [![Addestra agente con caricamento di fonti, siti, testo, vocale e materiali dimostrativi del locale](assets/veloce/addestra-agente.jpg)](assets/veloce/addestra-agente.jpg?raw=true)
-
-### Il Core accanto all’Agenda
-
-**Chiedi ad Aria** si apre dentro il gestionale. Nella schermata è selezionato **Copilot**. Veloce propone spunti pertinenti alla pagina, come aprire una prenotazione o verificare quali richiedono conferma. Il collaudo esercita la proposta e il cambio di prenotazione fino al riscontro nell’Agenda.
-
-[![Chat di Aria con Copilot selezionato e spunti contestuali, aperta accanto all’Agenda di Veloce](assets/veloce/aria-copilot.jpg)](assets/veloce/aria-copilot.jpg?raw=true)
-
-[Capacità AI e comandi collegati](veloce-aria.md) · [Prove del Core installato](veloce-risultati.md#aria-nel-gestionale)
 
 [Torna al portfolio](https://github.com/gezimyo/portfolio#readme)
