@@ -4,6 +4,8 @@
 
 [Torna al portfolio](https://github.com/gezimyo/portfolio#readme) · [Veloce](README.md) · [Schermate](schermate.md) · [Prove e download](risultati.md) · [Funzioni AI](funzioni-ai.md)
 
+> **Prova interattiva.** Nella demo locale si usa **Chatta con Aria** nella vetrina, direttamente nel browser. Il collaudo diretto su WhatsApp richiede un numero di test abilitato e un dispositivo con WhatsApp configurato.
+
 ## Video della conversazione e del gestionale
 
 **WhatsApp Desktop · 49 s.** Montaggio delle schermate originali della chat di prova, dal catalogo alla risposta dello staff.

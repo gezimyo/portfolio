@@ -21,6 +21,8 @@ Nel collaudo illustrato qui sotto, la stessa conversazione WhatsApp mostra il pa
 
 Il cliente guarda il menù, ordina due Margherite e riceve conferma e ricevuta di prova. Nella stessa chat prenota per quattro in Terrazza. Il video da 49 secondi monta le schermate originali della conversazione di test.
 
+> **Prova interattiva.** Nella demo locale si usa **Chatta con Aria** nella vetrina, direttamente nel browser. Il collaudo diretto su WhatsApp richiede un numero di test abilitato e un dispositivo con WhatsApp configurato.
+
 https://github.com/user-attachments/assets/d50509e2-6ee2-47bd-941c-7abbefa5663f
 
 <details>
