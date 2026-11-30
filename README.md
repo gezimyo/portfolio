@@ -4,18 +4,43 @@ Progetto di Gezim Vrioni. Qui presento il motore che ho sviluppato, le sue capac
 
 **Aria porta un assistente AI dentro un ERP, un CRM o un altro software.** L’operatore gli assegna un obiettivo. Il Core gli consente di consultare dati e fonti autorizzati, coordinare specialisti, creare documenti modificabili e proporre operazioni sui sistemi collegati. Chi usa il software può seguire il lavoro, dare o negare una conferma e ritrovare il risultato in seguito.
 
-**Un caso verificato.** Da un ordine del gestionale, Aria prepara l’invio del riepilogo al cliente e la registrazione dell’attività nel CRM. L’operatore controlla la proposta e decide. Nel collaudo con dati sintetici, la conferma ripetuta ha lasciato una sola email con il PDF e una sola attività CRM. Il risultato si è riaperto dalla cronologia.
+## Apri la demo Aria
 
-**Cosa ho realizzato.** Un runtime che coordina modello, strumenti e lavori in background, un contratto per integrare sistemi aziendali, una chat che mostra avanzamento e fonti, e un registro che conserva conferme, risultati e file. La campagna di collaudo sintetica raccorda 20 famiglie tra capacità operative e controlli.
+**[Apri la demo riservata](https://staging-aria.aria-software.com/aria/?pmi=emec)**
 
-- [Capacità, architettura e casi collaudati](aria-intelligence-core.md)
+Accedi all’ambiente di collaudo e seleziona **Parla con Aria** in basso a destra. [Guida alla demo e scenari da provare](demo-aria.md)
+
+## Cosa sa fare Aria
+
+- **Conversare e chiedere chiarimenti.** Risponde, scrive, traduce e rielabora contenuti. Quando manca una scelta, la chiede nella chat e riprende lo stesso incarico. [Chat e chiarimenti](schermate-aria.md#chat-aria)
+- **Ricercare e documentare.** Cerca, legge e confronta fonti pubbliche o materiali autorizzati. Consegna citazioni consultabili, confronti e dossier. [Ricerca e fonti](schermate-aria.md#web-research-e-fonti)
+- **Lavorare dentro il gestionale.** Copilot usa la scheda, il report e gli allegati ammessi. Per esempio, spiega il totale di un’offerta e collega la spiegazione al record. [Copilot in azione](schermate-aria.md#copilot-nel-gestionale)
+- **Coordinare specialisti.** Agent scompone un obiettivo, assegna incarichi anche in parallelo e riunisce contributi, fonti e file nel risultato. [Tre ricercatori nello stesso lavoro](schermate-aria.md#agent-e-specialisti)
+- **Riprendere sessioni e consegne.** Ricerca in cronologia, riapre file e lavori, richiama preferenze confermate e può trasferire contesto autorizzato tra chat. [Archivio e riapertura](schermate-aria.md#sessioni-e-cronologia)
+- **Leggere allegati e analizzare dati.** Lavora con PDF, documenti Office, fogli, immagini e, con i lettori abilitati, audio e video. Incrocia i dati e restituisce tabelle, calcoli, grafici e diagrammi. [Lettura degli allegati](schermate-aria.md#lettura-di-documenti-e-immagini) · [Analisi dei dati](schermate-aria.md#analisi-e-visualizzazione-dei-dati)
+- **Consegnare file utilizzabili.** Genera Word, Excel con formule, PowerPoint, PDF, dati strutturati e pacchetti ZIP. Le consegne conservano file, versioni e ricevute. [Documenti, versioni e pacchetti](schermate-aria.md#creazione-e-revisione-di-file)
+- **Lavorare con voce e media.** Può leggere ad alta voce una risposta salvata, leggere materiale multimediale e, con i servizi abilitati, generare immagini o brevi video. [Riproduttore di Aria](schermate-aria.md#voce-e-media) · [Perimetro delle prove](aria-intelligence-core.md#voce-e-media)
+- **Eseguire codice isolato.** Apre o crea sorgenti, esegue JavaScript in sandbox Linux e consegna sorgente, dati prodotti ed esito dell’esecuzione. [Sorgente e ricevuta Linux](schermate-aria.md#codice-e-sandbox-linux)
+- **Proporre azioni sui sistemi collegati.** Prepara un’anteprima con dati, destinatari e allegati. Applica la conferma prevista ed espone l’esito registrato dal sistema. [Conferma e operazioni](schermate-aria.md#azioni-aziendali-e-automazioni)
+- **Gestire posta, notifiche e promemoria.** Prepara bozze, mostra l’esito della posta nel canale collegato e può consegnare un promemoria anche a browser chiuso. [Posta e promemoria](schermate-aria.md#posta-notifiche-e-promemoria)
+- **Rendere il lavoro controllabile.** Mostra le attività, i tempi e i risultati salvati. L’operatore può mettere in pausa, fermare o riprendere il lavoro secondo lo stato dell’incarico. [Percorso del lavoro e Stop](schermate-aria.md#percorso-del-lavoro)
+
+[Apri il catalogo illustrato](schermate-aria.md) · [Leggi il dettaglio delle capacità](aria-intelligence-core.md#capacità-del-core-e-delle-integrazioni)
+
+## Un ordine, una conferma, due ricevute
+
+Da un ordine sintetico, Aria ha preparato il PDF, l’email al cliente e la registrazione dell’attività nel CRM. L’operatore ha controllato l’anteprima e confermato. La conferma ripetuta ha lasciato una sola email e una sola attività CRM. Il risultato si è riaperto dalla cronologia. [Flusso, risultato e verifiche](aria-intelligence-core.md#da-un-ordine-alla-ricevuta)
+
+## Architettura, integrazione e prove
+
+Ho sviluppato il runtime che coordina modello, worker e strumenti, il contratto per integrare i software aziendali, la chat e il registro di conferme, file e risultati. La campagna di collaudo sintetica raccorda 20 famiglie tra capacità operative e controlli.
+
+- [Architettura, contratti e casi collaudati](aria-intelligence-core.md#architettura-del-sistema)
 - [Proposta standalone per aziende e software house](aria-standalone.md)
-- [Schermate dell’interfaccia Aria](schermate-aria.md)
-- [Demo di valutazione e scenari della chat](demo-aria.md)
 
 ## Una ricerca verificata nella chat
 
-![Chat Aria con il risultato di una ricerca e il pannello Percorso del lavoro](assets/aria-lavoro.jpg)
+[![Chat Aria con il risultato di una ricerca e il pannello Percorso del lavoro](assets/aria-lavoro.jpg)](assets/aria-lavoro.jpg?raw=true)
 
 Nel collaudo, Aria ha confrontato le proprietà di due leghe e ha consegnato il risultato con nove riferimenti. Il pannello mostra le ricerche, le letture delle fonti e i tempi osservati. [Vedi la chat, la tabella e il Percorso del lavoro](schermate-aria.md)
 

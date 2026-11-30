@@ -4,7 +4,7 @@ Aria Intelligence Core è il motore AI che ho sviluppato per integrare assistent
 
 Un operatore può partire da una pagina del gestionale, da un allegato oppure da una domanda aperta. Lo stesso Core può servire l’interfaccia Aria e l’interfaccia di un’applicazione cliente. Il software che lo ospita fornisce identità, dati, permessi e operazioni di dominio. Il modello decide il prossimo passo. Il Core applica i permessi, esegue il passo e ne conserva l’esito.
 
-[Come provare la chat](demo-aria.md) · [Proposta e integrazione standalone](aria-standalone.md)
+[Capacità illustrate con schermate di collaudo](schermate-aria.md) · [Come provare la chat](demo-aria.md) · [Proposta e integrazione standalone](aria-standalone.md)
 
 ## Da un ordine alla ricevuta
 
