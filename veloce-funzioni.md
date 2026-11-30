@@ -49,7 +49,7 @@ Veloce adatta il pannello al tipo di attività e ai moduli autorizzati. Il profi
 
 - **Pagamenti** distingue importo richiesto, caparra, incasso, saldo e rimborso. Il locale può registrare l’incasso del proprio flusso o collegare un Checkout nel profilo previsto. Le ricevute rimangono associate al movimento.
 - Il cliente può consultare il riepilogo o chiedere la ricevuta. Un documento fiscale richiede il percorso dell’attività e, dove previsto, un connettore fiscale. Il pannello può associare il riferimento o il documento già emesso.
-- **Analisi** distingue ordini, prenotazioni, canali, incassi, rimborsi e feedback attribuibili al gestionale. L’esportazione PDF conserva il periodo del riepilogo. Dal comando **Analizza con Aria** si aprono i report operativi con i dati e le pratiche da controllare nella sezione.
+- **Analisi** distingue ordini, prenotazioni, canali, incassi, rimborsi e feedback attribuibili al gestionale. L’esportazione PDF conserva il periodo del riepilogo. Dal pannello si aprono i report operativi con i dati e le pratiche da controllare nella sezione.
 - **Oggi** riunisce ordini aperti, importi da incassare, tavoli prenotati e coperti attesi. Gli avvisi portano alla scheda che richiede un intervento.
 
 [Pagamenti, analisi e configurazione](veloce-schermate.md#pagamenti-e-analisi) · [Esiti verificati](veloce-risultati.md#altre-verifiche-di-ristorazione)
@@ -68,7 +68,7 @@ Veloce adatta il pannello al tipo di attività e ai moduli autorizzati. Il profi
 
 In **Addestra agente** il titolare carica orari, condizioni, materiali e risposte frequenti. Rivede le informazioni e pubblica quelle da usare nelle conversazioni con i clienti.
 
-[Configurazione nel pannello](veloce-schermate.md#informazioni-del-locale)
+[Configurazione nel pannello](veloce-schermate.md#informazioni-del-locale) · [Cosa fa l’AI di Veloce](veloce.md#cosa-fa-lai-di-veloce)
 
 ## Gestione e collegamenti
 

@@ -3,7 +3,7 @@
 Disponibile per ruoli e collaborazioni da remoto nello sviluppo software.
 
 - **Aria Intelligence Core** è un motore AI multiagente che si integra nei software aziendali. [Presentazione e demo](#aria-intelligence-core) · [Architettura](aria-intelligence-core.md#architettura-del-sistema) · [Risultati](risultati-aria.md)
-- **Veloce** è un gestionale con WhatsApp Business. Per la ristorazione collega menù, prenotazioni, tavoli, ordini e consegne. [Presentazione di Veloce](veloce.md) · [Schermate](veloce-schermate.md) · [Prove e download](veloce-risultati.md)
+- **Veloce** è un gestionale con WhatsApp Business e un assistente AI integrato. Per la ristorazione collega menù, prenotazioni, tavoli, ordini e consegne. [Presentazione di Veloce](veloce.md) · [Schermate](veloce-schermate.md) · [Prove e download](veloce-risultati.md)
 
 ## Aria Intelligence Core
 
