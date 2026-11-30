@@ -2,7 +2,7 @@
 
 Aria è un **motore AI multiagente integrabile nei software aziendali**. Prende un obiettivo, usa le fonti e gli strumenti autorizzati, coordina gli specialisti e restituisce una risposta, un file, una proposta o la ricevuta di un’operazione. Lo stesso contratto può servire la chat Aria, un’interfaccia del cliente o un flusso avviato dal suo software.
 
-[Architettura del Core](aria-intelligence-core.md#architettura-del-sistema) · [Schermate](schermate-aria.md) · [Risultati scaricabili](risultati-aria.md) · [Dove si applica](aria-standalone.md#dove-si-applica) · [Demo](demo-aria.md)
+[Portfolio](README.md) · [Architettura del Core](aria-intelligence-core.md#architettura-del-sistema) · [Schermate](schermate-aria.md) · [Prove per capacità](risultati-aria.md#prove-per-capacità) · [Risultati scaricabili](risultati-aria.md) · [Dove si applica](aria-standalone.md#dove-si-applica) · [Demo](demo-aria.md)
 
 - [Modalità di lavoro](#modalità-di-lavoro) · [Provider AI](#provider-ai) · [Specialisti](#coordinamento-e-specialisti)
 - [Sessioni e memoria](#sessioni-memoria-e-collaborazione) · [Ricerca](#ricerca-fonti-e-dossier) · [Lettori](#lettura-di-file-e-media) · [Analisi dei dati](#analisi-e-visualizzazione)

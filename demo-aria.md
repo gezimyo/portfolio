@@ -8,13 +8,13 @@ Nella chat Aria puoi scrivere una domanda libera e seguire il lavoro fino alla r
 2. Seleziona **Parla con Aria** in basso a destra. Per avere più spazio, seleziona **Espandi la chat**.
 3. Scrivi una domanda nel campo **Scrivi ad Aria…**.
 
-[Catalogo delle funzioni](funzioni-aria.md) · [Schermate di collaudo](schermate-aria.md) · [Risultati scaricabili](risultati-aria.md)
+[Portfolio](README.md) · [Catalogo delle funzioni](funzioni-aria.md) · [Schermate di collaudo](schermate-aria.md) · [Prove e download](risultati-aria.md)
 
 ## Casi da provare
 
 - **Chat e continuità.** Chiedi una spiegazione con parole tue. Nel messaggio successivo chiedi di renderla più breve oppure di elaborare il secondo punto. Riapri la conversazione e verifica il filo del lavoro.
 - **Research.** Chiedi un confronto tra due prodotti o tecnologie citando fonti pubbliche. Apri i riferimenti dalla risposta e verifica che sostengano le affermazioni.
-- **Copilot.** Nel fascicolo dimostrativo apri un’offerta e chiedi di spiegare il totale a partire dalla quantità e dal prezzo unitario. Apri il Percorso del lavoro e controlla quale record è stato letto.
+- **Copilot.** Nel fascicolo dimostrativo apri un’offerta e chiedi di spiegare il totale a partire dalla quantità e dal prezzo unitario. La registrazione mostra dove si sposta l’evidenziazione quando scegli **Mostramelo nella pagina**. [Guida Copilot registrata](schermate-aria.md#mostramelo-nella-pagina)
 - **Documenti e dati.** Chiedi un riepilogo con un foglio calcolabile partendo dagli allegati sintetici del fascicolo. Scarica il file e riapri la consegna dalla cronologia.
 - **Agent e conferme.** Chiedi di preparare il riepilogo di un ordine per il cliente e di registrare l’attività correlata. Esamina la proposta. I flussi attivi nella demo sintetica consentono di verificare stato, conferma e ricevuta secondo il profilo assegnato.
 

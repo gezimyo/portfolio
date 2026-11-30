@@ -2,7 +2,7 @@
 
 Questi file sono consegne originali prodotte da Aria durante collaudi con dati sintetici. Ogni caso mostra l’input, il risultato osservato e i file che si possono aprire o scaricare. Le impronte permettono di verificare la corrispondenza con le ricevute conservate. [Ricevute dei download](prove/risultati.json)
 
-[Torna al portfolio](README.md) · [Funzioni e potenzialità](funzioni-aria.md) · [Schermate](schermate-aria.md) · [Architettura](aria-intelligence-core.md#architettura-del-sistema)
+[Indice delle prove per capacità](#prove-per-capacità) · [Torna al portfolio](README.md) · [Funzioni e potenzialità](funzioni-aria.md) · [Schermate](schermate-aria.md) · [Architettura](aria-intelligence-core.md#architettura-del-sistema)
 
 ## Analisi Atlas con Word e sandbox
 
@@ -47,3 +47,22 @@ Nel collaudo della sandbox Aria ha consegnato uno script JavaScript, il risultat
 ## Prova di integrità del pacchetto
 
 Il banco Core e Host riapre lo stesso file da due consumer e ricontrolla accesso, dimensione e SHA-256. La ricevuta registra zero nuove chiamate a provider, renderer o scrittura dell’archivio durante la riapertura. [Ricevuta Core e Host](prove/aria.json) · [Revisioni e perimetro delle verifiche](aria-intelligence-core.md#verifiche-e-perimetro)
+
+## Prove per capacità
+
+L’indice collega le aree del catalogo alle prove disponibili. Ogni voce indica quale esito si può controllare. I file scaricabili sono originali del collaudo su dati sintetici. [Indice delle funzioni](funzioni-aria.md) · [Impronte dei file](prove/risultati.json)
+
+- **Chat, chiarimenti e modalità automatica.** Si vedono una risposta che ordina le priorità, una scheda di chiarimento e un flusso operativo con conferma umana. [Conversazione e chiarimenti](schermate-aria.md#chat-aria) · [Dall’ordine alla ricevuta](aria-intelligence-core.md#da-un-ordine-alla-ricevuta)
+- **Copilot contestuale.** La guida evidenzia il riferimento dell’offerta e il riquadro del totale nel gestionale. [Guarda la guida animata](schermate-aria.md#mostramelo-nella-pagina)
+- **Ricerca web e fonti.** Il confronto riporta ipotesi, dati e riferimenti alle schede originali. [PDF con fonti consultabili](#ricerca-tecnica-con-fonti-consultabili) · [Risposta e percorso nella chat](schermate-aria.md#web-research-e-fonti)
+- **Coordinamento multiagente.** Si vedono tre ricerche assegnate nello stesso lavoro e il contributo apribile di uno specialista. [Agenti del lavoro e risultati](schermate-aria.md#agent-e-specialisti)
+- **Sessioni, archivio e continuità.** Si può seguire la ricerca in cronologia e la riapertura del turno con il pacchetto già consegnato. Per memoria e cooperazione il riferimento pubblico è la scheda tecnica. [Archivio e riapertura](schermate-aria.md#sessioni-e-cronologia) · [Contesto, memoria e collaborazione](aria-intelligence-core.md#contesto-memoria-e-collaborazione)
+- **Lettura di allegati e media.** Le schermate mostrano la lettura di un fascicolo e di un’immagine. Il report video riporta fotogrammi, audio, intervalli effettivamente esaminati e limiti osservati. [Allegati in chat](schermate-aria.md#lettura-di-documenti-e-immagini) · [Analisi video scaricabile](#analisi-di-video-e-audio-con-copertura-dichiarata)
+- **Analisi dei dati.** Le prove mostrano una tabella esportabile, grafici, diagrammi e calcoli ripetibili sui materiali. [Tabelle e visualizzazioni](schermate-aria.md#analisi-e-visualizzazione-dei-dati) · [Caso Atlas con sorgente e JSON](#analisi-atlas-con-word-e-sandbox)
+- **Documenti, versioni e pacchetti.** Si vedono il Word modificabile, le versioni Excel con formule, l’anteprima PowerPoint, il PDF e il Meeting Pack in ZIP. [File e versioni nell’interfaccia](schermate-aria.md#creazione-e-revisione-di-file) · [Word originale Atlas](#analisi-atlas-con-word-e-sandbox) · [Consegna PDF e CSV](#piano-acquisti-da-ordine-e-giacenze)
+- **Voce, immagini e video.** Il riproduttore è visibile nella chat e il report permette di esaminare la copertura della lettura multimediale. Le funzioni di produzione multimediale sono descritte nel catalogo. [Riproduttore](schermate-aria.md#voce-e-media) · [Report video](#analisi-di-video-e-audio-con-copertura-dichiarata) · [Funzioni multimediali](funzioni-aria.md#immagini-video-e-voce)
+- **Codice e sandbox Linux.** La ricevuta mostra l’esecuzione isolata. Lo script Atlas si può scaricare e rieseguire per confrontare il risultato con il JSON originale. [Esecuzione nella chat](schermate-aria.md#ricevuta-di-esecuzione) · [File del calcolo](#analisi-atlas-con-word-e-sandbox) · [Isolamento e controlli](funzioni-aria.md#come-è-isolata-lesecuzione)
+- **Azioni e automazioni.** Si esaminano anteprima e conferma, le regole di un flusso e il caso in cui una conferma ripetuta ha lasciato una sola email e una sola attività CRM. [Interfaccia e regole](schermate-aria.md#azioni-aziendali-e-automazioni) · [Verifica dell’effetto](aria-intelligence-core.md#da-un-ordine-alla-ricevuta)
+- **Posta, notifiche e promemoria.** Le prove mostrano la ricezione dell’email con il PDF dell’ordine e la ricevuta del promemoria consegnato a browser chiuso. [Posta e promemoria](schermate-aria.md#posta-notifiche-e-promemoria)
+- **Controllo, consenso e integrità.** Si vedono attività, tempi e Stop. Il banco verifica inoltre accesso, integrità e riapertura dello stesso file con due consumer. [Percorso del lavoro](schermate-aria.md#percorso-del-lavoro) · [Ricevuta Core e Host](prove/aria.json)
+- **Provider e integrazione.** La scheda tecnica distingue i quattro adapter verificati con trasporto controllato, GPT via API nella demo e il banco Core e Host con provider deterministico. Browser operativo, CMS e OEM seguono il collaudo dedicato descritto nella proposta standalone. [Provider e strumenti](aria-intelligence-core.md#provider-ai-e-strumenti) · [Verifiche](aria-intelligence-core.md#verifiche-e-perimetro) · [Piano standalone](aria-standalone.md#internal-oem-e-operatività)

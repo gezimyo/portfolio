@@ -32,9 +32,13 @@ Aria confronta due leghe di alluminio e consegna il risultato con nove riferimen
 
 ## Copilot nel gestionale
 
-Aria legge il report dell’offerta aperta e spiega come si arriva al totale netto di **11.520 €** partendo da 24 pezzi a 480 €. La risposta rimanda al record e offre «Mostramelo nella pagina» nell’integrazione di prova.
+Aria legge il report dell’offerta e spiega il totale netto di **11.520 €** partendo da 24 pezzi a 480 €. [Apri la schermata della risposta](assets/capacita/copilot.jpg?raw=true)
 
-[![Copilot affiancato all’offerta sintetica con totale, calcolo e comando Mostramelo nella pagina](assets/capacita/copilot.jpg)](assets/capacita/copilot.jpg?raw=true)
+### Mostramelo nella pagina
+
+Dal pulsante nella risposta, Copilot evidenzia prima il riferimento dell’offerta. Con **Avanti** sposta l’evidenziazione sul riquadro **Totale netto**. La clip è registrata nell’ambiente di collaudo locale con dati sintetici.
+
+[![Registrazione della guida Copilot. Mostramelo nella pagina evidenzia prima l’offerta OF-DEMO-024 e poi il totale netto di 11.520 euro](assets/capacita/copilot-guida.gif)](assets/capacita/copilot-guida.gif?raw=true)
 
 ## Agent e specialisti
 

@@ -1,10 +1,10 @@
 # Aria Intelligence Core per aziende e software house
 
-La proposta standalone è un’integrazione commerciale del Core in un software aziendale. Il componente da distribuire, nell’ambito dell’accordo con il cliente, è il runtime server di Aria con la configurazione e il connettore del prodotto ospitante. Il cliente può usarlo nel proprio gestionale oppure integrarlo nel software che offre ai suoi clienti. Il Core gestisce gli incarichi. L’applicazione di dominio continua a essere la fonte autorevole per ordini, ruoli, scorte, clienti e operazioni.
+Aria si può integrare in un gestionale aziendale o in un prodotto distribuito da una software house. Nell’ambito dell’accordo con il cliente, l’integrazione comprende il motore server, la configurazione e il connettore per il software ospitante. Aria gestisce gli incarichi. Il gestionale resta la fonte dei dati e dei permessi operativi.
 
-Il piano standalone approvato nel repository di origine descrive la productization. Il repository Intelligence Core contiene un pacchetto installabile, porte host e client e consumer di collaudo. La qualifica funzionale della demo sintetica attesta le capacità esercitate lì. Console operativa, licensing commerciale, distribuzione OEM e qualifiche dei singoli clienti sono traguardi del piano.
+Il Core dispone di un pacchetto installabile e di interfacce per collegare server e client. La demo mostra le funzioni esercitate con dati sintetici. Il piano comprende console operativa, licenze commerciali, distribuzione OEM e collaudo presso i singoli clienti.
 
-[Dove si applica](#dove-si-applica) · [Funzioni e potenzialità](funzioni-aria.md) · [Multiagente e provider](aria-intelligence-core.md#coordinamento-multiagente) · [Risultati scaricabili](risultati-aria.md) · [Accesso alla demo](demo-aria.md)
+[Portfolio](README.md) · [Dove si applica](#dove-si-applica) · [Funzioni](funzioni-aria.md) · [Architettura](aria-intelligence-core.md#architettura-del-sistema) · [Prove e download](risultati-aria.md) · [Demo](demo-aria.md)
 
 ## A chi serve
 
