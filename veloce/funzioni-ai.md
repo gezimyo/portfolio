@@ -2,7 +2,7 @@
 
 **L’AI di Veloce è l’assistente del gestionale.** Conversa con i clienti, consiglia acquisti e aiuta il personale a gestire le pratiche. Nasce dalla tecnologia di Aria ed è configurata sui dati e sui flussi di Veloce.
 
-[Torna al portfolio](https://github.com/gezimyo/portfolio#readme) · [Veloce](README.md) · [Funzioni del gestionale](funzioni.md) · [Schermate](schermate.md) · [Prove e download](risultati.md)
+[Torna al portfolio](https://github.com/gezimyo/portfolio#readme) · [Veloce](README.md) · [Demo](demo.md) · [Funzioni del gestionale](funzioni.md) · [Schermate](schermate.md) · [Prove e download](risultati.md)
 
 ## Chat libera
 

@@ -2,9 +2,9 @@
 
 Questa pagina collega richieste, esiti osservati e file generati dal prodotto. I dati sono sintetici. I documenti scaricabili sono quelli prodotti durante i collaudi. Le ricevute JSON riportano i conteggi e le impronte SHA‑256 dei PDF.
 
-[Torna al portfolio](https://github.com/gezimyo/portfolio#readme) · [Veloce](README.md) · [Schermate](schermate.md) · [Funzioni](funzioni.md) · [Architettura](architettura.md)
+[Torna al portfolio](https://github.com/gezimyo/portfolio#readme) · [Veloce](README.md) · [Demo](demo.md) · [Schermate](schermate.md) · [Funzioni](funzioni.md) · [Architettura](architettura.md)
 
-[Ristorazione](#menù-e-presa-in-carico) · [Ultimo tavolo](#ultimo-tavolo-e-avvisi) · [Preventivi](#preventivi-e-acconti) · [Canale reale di test](#prove-con-il-canale-reale-di-test) · [Ambienti](#come-leggere-le-prove)
+[Indice delle prove per capacità](#prove-per-capacità) · [Come leggere le prove](#come-leggere-le-prove)
 
 ## Menù e presa in carico
 
@@ -58,6 +58,13 @@ I test delle integrazioni verificano che lo spostamento di una prenotazione dal 
 - **Passo Studio, 21 novembre 2026.** Nella chat reale di prova, Veloce ha chiesto la taglia e mantenuto la risposta 39 nella stessa conversazione. Ha proposto la Sneaker Brera da **79 €** nel budget di 80 €. Meta ha registrato la lettura. Il caso è legato alla revisione `c07be18`.
 - **Tre profili, 16 novembre 2026.** Nel collaudo isolato con numero Meta e Stripe Sandbox sono stati consegnati tre preventivi e tre conferme. I rispettivi acconti si sono riflessi nel registro di Veloce.
 - **Più conversazioni, 25 novembre 2026.** Un collaudo Dev su modifiche locali ha esercitato da 1 a 200 utenti sintetici con webhook firmati e trasporto Meta simulato. A 200 ingressi ha osservato 200 chat isolate e 200 risposte. Un lotto dimostrativo di dieci conversazioni è visibile nel pannello. La consegna e la tenuta su numeri di clienti richiedono un collaudo dedicato. [Vista delle conversazioni sintetiche](schermate.md#whatsapp-e-conversazioni)
+
+## Prove per capacità
+
+- **Menù e assistenza in chat.** Menù PDF, scheda piatto, presa in carico e ricevuta della risposta. [Menù e presa in carico](#menù-e-presa-in-carico)
+- **Prenotazioni e disponibilità.** Concorrenza sull’ultimo tavolo, reinvio, avvisi e permessi. [Ultimo tavolo e avvisi](#ultimo-tavolo-e-avvisi)
+- **Ordini, incassi e report.** Flusso di preparazione e consegna, disdetta e caparra, riepilogo per periodo. [Altre verifiche di ristorazione](#altre-verifiche-di-ristorazione)
+- **Vendita e preventivi.** Tre PDF con acconti e saldi, più le prove sul numero WhatsApp di test. [Preventivi e acconti](#preventivi-e-acconti) · [Canale reale di test](#prove-con-il-canale-reale-di-test)
 
 ## Come leggere le prove
 

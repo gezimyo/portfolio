@@ -1,40 +1,34 @@
 # Veloce
 
-**Veloce è un gestionale per ristoranti, negozi e attività di servizi, con WhatsApp Business e un assistente AI integrato.** Il cliente scrive in chat o usa la vetrina. Il personale segue conversazioni, prenotazioni, ordini e preventivi dallo stesso pannello.
+**Veloce è un gestionale con WhatsApp Business per ristoranti, negozi e attività di servizi.** Il cliente scrive in chat o usa la vetrina. Il personale segue prenotazioni, ordini, preventivi e assistenza dallo stesso pannello, con le conversazioni collegate alle pratiche.
 
-[Torna al portfolio](https://github.com/gezimyo/portfolio#readme) · [Funzioni](funzioni.md) · [Funzioni AI Veloce (Aria)](funzioni-ai.md) · [Schermate](schermate.md) · [Prove e download](risultati.md) · [Architettura](architettura.md)
+[Torna al portfolio](https://github.com/gezimyo/portfolio#readme) · [Demo](#apri-il-percorso-demo-di-veloce) · [Schermate](schermate.md) · [Prove e download](risultati.md) · [Catalogo delle funzioni](funzioni.md) · [Architettura](architettura.md#componenti-e-responsabilità) · [Integrazione](architettura.md#installazione-e-collaudo)
 
-[![Agenda di Veloce con orari, coperti e tavoli delle prenotazioni dimostrative](assets/agenda-demo.jpg)](schermate.md#agenda-e-tavoli)
+## Cosa sa fare Veloce
 
-## Come si usa in un ristorante
+- **Gestisce il locale dalla prenotazione alla consegna.** Il cliente consulta il menù, prenota un tavolo o ordina. Il personale segue disponibilità, coperti, preparazione, asporto e consegne dal pannello. [Agenda e tavoli](schermate.md#agenda-e-tavoli) · [Ordini e consegne](schermate.md#ordini-e-consegne)
+- **Collega la chat al lavoro del personale.** La conversazione conserva domande, risposte e pratica collegata. Il personale può subentrare, rispondere e ritrovare lo storico. [Conversazioni](schermate.md#whatsapp-e-conversazioni) · [Prova della presa in carico](risultati.md#menù-e-presa-in-carico)
+- **Gestisce vendite e preventivi.** Nei profili Prodotti, Servizi e Misto la pratica tiene insieme listino, PDF, conferma, acconti e saldo. [Funzioni per negozi e servizi](funzioni.md#prodotti-servizi-e-preventivi) · [Preventivi scaricabili](risultati.md#preventivi-e-acconti)
+- **Assiste i clienti e il personale.** L’AI di Veloce permette di conversare anche su domande aperte. Su WhatsApp fa da assistente alla vendita e accompagna il cliente alla scelta. Nel pannello aiuta a preparare risposte e leggere i dati del servizio. [Funzioni AI Veloce (Aria)](funzioni-ai.md)
 
-1. **Il cliente scrive su WhatsApp.** Chiede il menù o la disponibilità per una data, un orario e un numero di coperti. Riceve il riepilogo prima di confermare.
-2. **Il locale segue la prenotazione in Agenda.** Il personale vede orario, coperti e tavolo assegnato. Da Tavoli controlla posti liberi, prenotati e occupati.
-3. **Il personale prende in carico la chat.** Se serve assistenza, apre la conversazione collegata alla pratica e risponde dal gestionale.
-4. **Il locale gestisce ordini e servizio.** Segue preparazione, asporto e consegne. A fine servizio consulta incassi, clienti e report del periodo.
+## Risultati scaricabili
 
-[Guarda il pannello Ristorazione](schermate.md) · [Leggi le funzioni del locale](funzioni.md#ristorazione)
+Nel collaudo dell’ultimo tavolo, due conversazioni sono arrivate alla conferma per la stessa fascia. Veloce ha registrato **una sola prenotazione** e ha restituito lo stesso esito al reinvio della prima conferma. Si possono consultare la ricevuta del test e scaricare il menù PDF e i tre preventivi prodotti nei collaudi. [Prove e file originali](risultati.md) · [Indice delle prove per capacità](risultati.md#prove-per-capacità)
 
-## Cosa fa l’AI di Veloce
+## Da WhatsApp all’Agenda
 
-Si può usare come chat generalista per fare domande, discutere idee e approfondire le risposte. Su WhatsApp fa anche da **assistente alla vendita**. Capisce cosa cerca il cliente, consiglia dal catalogo, verifica prezzi e disponibilità e lo accompagna fino all’ordine o al preventivo. Dal pannello aiuta il personale a preparare risposte e leggere i dati del servizio.
+Il cliente indica data, ora e coperti. Veloce verifica la disponibilità, propone il riepilogo e ricontrolla il tavolo alla conferma. In **Agenda** il personale segue la prenotazione. In **Conversazioni** può prendere in carico la chat e rispondere dalla stessa pratica. [Percorso guidato](demo.md#dalla-richiesta-su-whatsapp-allagenda) · [Regole di conferma](architettura.md#come-si-confermano-tavoli-ordini-e-incassi)
 
-[Scopri le funzioni AI di Veloce](funzioni-ai.md)
+## Architettura, integrazione e prove
 
-## Oltre la ristorazione
+Il pannello, la vetrina e WhatsApp Business usano le stesse regole per disponibilità, pratiche e conferme. Il server controlla permessi e stato, registra ordini e pagamenti e collega alle pratiche le ricevute del canale. L’installazione per azienda comprende i moduli abilitati, gli account dei servizi e il collaudo della sede. [Architettura del gestionale](architettura.md#componenti-e-responsabilità) · [Installazione e collaudo](architettura.md#installazione-e-collaudo)
 
-Il pannello attiva i moduli adatti all’attività. Un negozio segue il catalogo, le varianti, le disponibilità, il ritiro e la spedizione. Uno studio riceve le richieste, chiarisce cosa serve e prepara il preventivo dal listino. Il profilo misto combina prodotti e servizi nella stessa pratica. I preventivi conservano le voci emesse, il PDF e i riferimenti a eventuali acconti e saldi.
+## Apri il percorso demo di Veloce
 
-[Prodotti, servizi e preventivi](funzioni.md#prodotti-servizi-e-preventivi)
+Segui il servizio al ristorante attraverso le schermate del prodotto e i risultati di collaudo. Il percorso copre la conversazione, l’Agenda, la presa in carico e l’analisi del servizio. [Apri la demo guidata](demo.md)
 
-## Cosa puoi verificare
+## Linguaggi e tecnologie
 
-- **Ristorazione.** Il banco esercita la consegna del menù PDF, la scheda piatto e il passaggio al personale. La prova su Agenda fa contendere l’ultimo tavolo a due richieste e controlla cosa risulta nel pannello.
-- **Prodotti e servizi.** Nei tre profili di prova l’evento ripetuto genera una sola richiesta, un solo preventivo e un solo acconto registrato dopo il riscontro.
-- **Canale reale di test.** Sono documentate consegne sul numero WhatsApp di prova. Le ricevute specificano dove sono stati usati Meta e Stripe Sandbox e dove opera un trasporto simulato.
-
-[Esiti, file originali e condizioni di prova](risultati.md)
-
-Progetto di Gezim Vrioni. Il modello di consegna previsto è un’installazione su infrastruttura dell’azienda, con licenza e collegamenti concordati. [Modello d’installazione e perimetro](architettura.md#installazione-e-collaudo)
+JavaScript su Node.js per server, comandi e integrazioni. TypeScript, TSX, React e Vite per il pannello. SQL e SQLite per la persistenza, HTML e CSS per le interfacce. [Stack e verifiche nel dettaglio](architettura.md#linguaggi-e-tecnologie)
 
 [Torna al portfolio](https://github.com/gezimyo/portfolio#readme)

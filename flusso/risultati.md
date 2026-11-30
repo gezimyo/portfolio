@@ -1,6 +1,8 @@
-# Flusso · Risultati della conversione
+# Prove e download di Flusso
 
-[Torna al progetto Flusso](README.md) · [Torna al portfolio](https://github.com/gezimyo/portfolio#readme)
+Qui trovi il file di partenza, i risultati generati dal motore e il riscontro dei controlli. Tutti i dati del collaudo sono sintetici.
+
+[Torna al portfolio](https://github.com/gezimyo/portfolio#readme) · [Flusso](README.md) · [Indice delle prove per capacità](#prove-per-capacità) · [Schermate](schermate.md) · [Demo](demo.md) · [Architettura](architettura.md)
 
 ## Dall’XML al file CBI
 
@@ -20,10 +22,14 @@ Il CBI conserva il segno e l’importo di entrambi i movimenti e il saldo finale
 
 Nella stessa sessione sono passati **16 test automatici** del motore e dei controlli associati. Coprono, tra gli altri casi, l’esattezza degli importi, i requisiti dei formati, i CSV con colonne personalizzate e il rifiuto dei dati incoerenti. Il CBI di questa prova usa un profilo fittizio. La verifica di importazione su un’installazione Fluentis richiede il profilo effettivo di banca e azienda.
 
+## Prove per capacità
+
+- **Lettura dell’estratto.** Nell’XML di partenza sono visibili date, movimenti, valuta e saldi letti dal motore. [Estratto CAMT.053](prove/estratto-sintetico/estratto-sintetico.xml)
+- **Quadratura e gestione degli errori.** La ricevuta riporta l’esito dei controlli e il blocco osservato con il saldo incoerente. [Esito tecnico](prove/estratto-sintetico/esito.json)
+- **Esportazione.** Il CBI, il CSV e il PDF permettono di confrontare il tracciato, i movimenti e il rapporto a partire dallo stesso documento. [File originali](#dallxml-al-file-cbi)
+
 ## Anteprima su telefono
 
-La schermata mostra la demo pubblica mentre prepara il CBI preimpostato. [Apri la demo pubblica](https://flusso-fluentis-demo-20261108.plaidspool1.chatgpt.site)
-
-![Flusso su telefono, schermata di conversione in corso](assets/demo-mobile.jpg)
+[Schermata della conversione nella demo pubblica](schermate.md#conversione-su-telefono)
 
 [Torna al progetto Flusso](README.md) · [Torna al portfolio](https://github.com/gezimyo/portfolio#readme)

@@ -2,7 +2,7 @@
 
 Veloce adatta il pannello al tipo di attività e ai moduli autorizzati. Il profilo Ristorazione copre il lavoro del locale dalla scoperta del menù all’ordine o alla prenotazione. I profili Prodotti, Servizi e Misto condividono richieste, preventivi, catalogo, ordini e pagamenti.
 
-[Torna al portfolio](https://github.com/gezimyo/portfolio#readme) · [Veloce](README.md) · [Schermate](schermate.md) · [Prove e download](risultati.md) · [Architettura](architettura.md)
+[Torna al portfolio](https://github.com/gezimyo/portfolio#readme) · [Veloce](README.md) · [Demo](demo.md) · [Schermate](schermate.md) · [Prove e download](risultati.md) · [Architettura](architettura.md)
 
 [Ristorazione](#ristorazione) · [Prodotti, servizi e preventivi](#prodotti-servizi-e-preventivi) · [Informazioni del locale](#informazioni-del-locale) · [Gestione e collegamenti](#gestione-e-collegamenti)
 

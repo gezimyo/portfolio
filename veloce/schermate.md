@@ -2,7 +2,7 @@
 
 Schermate del profilo **Osteria della Riva** in Veloce Dev, con dati dimostrativi. Apri un’immagine per vederla alla risoluzione originale. I risultati dei collaudi e i documenti da scaricare sono collegati sotto le viste.
 
-[Torna al portfolio](https://github.com/gezimyo/portfolio#readme) · [Veloce](README.md) · [Funzioni](funzioni.md) · [Prove e download](risultati.md) · [Architettura](architettura.md)
+[Torna al portfolio](https://github.com/gezimyo/portfolio#readme) · [Veloce](README.md) · [Demo](demo.md) · [Funzioni](funzioni.md) · [Prove e download](risultati.md) · [Architettura](architettura.md)
 
 [WhatsApp](#whatsapp-e-conversazioni) · [Menù](#menù-e-vetrina) · [Agenda e Tavoli](#agenda-e-tavoli) · [Ordini e Consegne](#ordini-e-consegne) · [Pagamenti e Analisi](#pagamenti-e-analisi) · [Configurazione](#informazioni-del-locale)
 

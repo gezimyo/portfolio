@@ -2,7 +2,7 @@
 
 Veloce condivide le regole del gestionale tra il pannello riservato, la vetrina e i canali cliente. Il server coordina i comandi e conserva lo stato.
 
-[Torna al portfolio](https://github.com/gezimyo/portfolio#readme) · [Veloce](README.md) · [Funzioni](funzioni.md) · [Schermate](schermate.md) · [Prove e download](risultati.md)
+[Torna al portfolio](https://github.com/gezimyo/portfolio#readme) · [Veloce](README.md) · [Demo](demo.md) · [Funzioni](funzioni.md) · [Schermate](schermate.md) · [Prove e download](risultati.md)
 
 ## Componenti e responsabilità
 

@@ -1,31 +1,34 @@
 # Flusso
 
-[Torna al portfolio](https://github.com/gezimyo/portfolio#readme)
+**Flusso converte gli estratti conto bancari in file utilizzabili nei gestionali.** Chi lavora in amministrazione può caricare un estratto, verificare movimenti e saldi e scaricare il risultato. Il profilo CBI è pensato per l’importazione in Fluentis ERP.
 
-Ho sviluppato Flusso per i team amministrativi e contabili che devono portare gli estratti conto bancari nel proprio gestionale. L’applicazione legge il file della banca, ricostruisce i movimenti e i saldi, esegue i controlli e produce un file nel formato di destinazione. Il tracciato CBI è pensato per il flusso di importazione in Fluentis ERP.
+[Torna al portfolio](https://github.com/gezimyo/portfolio#readme) · [Demo](#demo-interattiva) · [Schermate](schermate.md) · [Prove e download](risultati.md) · [Catalogo delle funzioni](funzioni.md) · [Architettura](architettura.md#architettura-del-sistema) · [Integrazione](architettura.md#integrazione-e-collaudo)
 
-[Demo interattiva](#demo-interattiva) · [Conversione verificata e file](risultati.md)
+## Cosa sa fare Flusso
 
-## Cosa fa
+- **Legge diversi formati bancari.** Riconosce CAMT.053, CAMT.054, MT940 e CSV. Chi riceve un CSV con intestazioni particolari può associare i campi e riutilizzare il profilo. [Lettura e mappatura](funzioni.md#lettura-e-mappatura-dei-file)
+- **Verifica movimenti e saldi.** Controlla struttura, segni, date e valute, segnala possibili duplicati e confronta i saldi con la somma dei movimenti quando ha entrambi i valori. [Esito dei controlli](risultati.md#verifiche-eseguite)
+- **Consegna file e report.** Genera nove formati, tra cui il CBI per il gestionale e CSV, Excel e PDF per consultazione e controllo. Il personale autorizzato può riaprire originale, risultato e rapporto dall’archivio. [Formati e archivio](funzioni.md#esportazioni-e-rapporti)
+- **Assiste nella configurazione.** L’AI suggerisce le associazioni delle colonne CSV e spiega formati e impostazioni. L’operatore conferma la proposta. Il motore applica i controlli contabili e genera il file. [Assistenza AI](funzioni.md#assistenza-ai-alla-conversione)
 
-- **Legge gli estratti conto** nei formati CAMT.053, CAMT.054, MT940 e CSV. Per i CSV permette di associare le colonne a campi come data contabile, importo, accrediti e addebiti.
-- **Controlla i movimenti** verificando date, segni, valute e possibili duplicati. Quando sono disponibili saldo iniziale e finale, li confronta con la somma dei movimenti usando importi interi nelle unità minime della valuta.
-- **Genera file e report** in CBI, CAMT.053, MT940, OFX, QIF, CSV, XLSX, PDF e JSON. I formati bancari applicano i propri requisiti. Il CBI, per esempio, richiede saldi, date valuta e dati di profilo compatibili.
-- **Gestisce l’operatività del team** con accesso riservato, profili di conversione riutilizzabili e un archivio privato da cui riaprire originali, risultati e controlli.
-- **Assiste chi configura una conversione.** L’AI propone associazioni a partire dalle intestazioni del CSV e spiega formati e impostazioni. L’operatore conferma il mapping. Il motore valida i dati, calcola i saldi e genera i file con regole esplicite. L’integrazione AI è stata provata in locale con Ollama.
+## Risultati scaricabili
 
-## Com’è costruito
+Nel collaudo locale, Flusso ha letto due movimenti dall’XML, verificato un saldo finale di **11.550,50 €** e generato un CBI di **976 byte**, un CSV e il rapporto PDF. Sono disponibili anche l’estratto sintetico di partenza e gli hash dei file. [Prova e file originali](risultati.md#dallxml-al-file-cbi) · [Indice delle prove per capacità](risultati.md#prove-per-capacità)
 
-- **Interfaccia.** React, TypeScript e Tailwind CSS gestiscono selezione del file, impostazioni, stato della conversione e download.
-- **Motore.** I lettori TypeScript trasformano i file in un modello comune. I controlli verificano movimenti e saldi. I moduli di esportazione costruiscono il risultato secondo il formato scelto. Il motore è indipendente dal database e dal provider AI.
-- **Backend.** Le API Node.js gestiscono sessioni, profili e archivio. Supabase Auth gestisce l’identità, PostgreSQL conserva i dati delle conversioni e Storage custodisce i file in contenitori privati. I test del motore sono scritti in JavaScript.
+## Da un estratto conto al tracciato CBI
+
+Il motore riconosce il formato, porta i movimenti in un modello comune e verifica le regole del profilo prima di scrivere il file. Ripetendo il caso con gli stessi dati e metadati, il CBI è risultato identico byte per byte. Alterando il saldo finale di un euro, Flusso ha bloccato l’esportazione. [Percorso della conversione](architettura.md#dal-file-al-risultato) · [Prova di quadratura](risultati.md#verifiche-eseguite)
+
+## Architettura, integrazione e prove
+
+Il backend gestisce accesso, profili, stato dei lavori e archivio privato. Il motore TypeScript esegue lettura, controlli ed esportazione. Per l’importazione in Fluentis si verificano sul cliente il profilo della banca e il tracciato richiesto dal gestionale. [Architettura e responsabilità](architettura.md#architettura-del-sistema) · [Integrazione e collaudo](architettura.md#integrazione-e-collaudo)
 
 ## Demo interattiva
 
-Salva l’estratto fittizio dal pulsante **Download raw file** su GitHub. Nella demo premi **Scegli file**, seleziona l’XML e poi premi **Converti**. Al termine puoi aprire **Vedi movimenti e controlli**, scaricare il CBI dimostrativo o aprire il rapporto. [Apri l’estratto fittizio](prove/estratto-sintetico/estratto-sintetico.xml) · [Apri la demo pubblica](https://flusso-fluentis-demo-20261108.plaidspool1.chatgpt.site)
+Prova il flusso dal caricamento al download di un CBI di esempio. L’interfaccia pubblica usa due movimenti preimpostati. La prova scaricabile mostra i risultati generati dal motore locale leggendo un estratto sintetico. [Guida alla demo](demo.md) · [Apri la demo pubblica](https://flusso-fluentis-demo-20261108.plaidspool1.chatgpt.site)
 
-La demo pubblica mostra l’interfaccia con due movimenti preimpostati. Nella prova del motore locale i dati vengono letti dall’XML per generare CBI, CSV e PDF. [Vedi il risultato e scarica i file](risultati.md)
+## Linguaggi e tecnologie
 
-![Flusso su desktop, schermata di selezione del file bancario](assets/demo-desktop.png)
+TypeScript e React per l’interfaccia, TypeScript su Node.js per le API e il motore, JavaScript per i test, SQL su PostgreSQL per i dati e CSS con Tailwind per le viste. [Stack e infrastruttura](architettura.md#linguaggi-e-tecnologie)
 
 [Torna al portfolio](https://github.com/gezimyo/portfolio#readme)
