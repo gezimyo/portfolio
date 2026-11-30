@@ -1,0 +1,17 @@
+{
+  "progetto": "Veloce",
+  "data": "2026-11-19",
+  "perimetro": "Chat interna in Dev, dati sintetici su SQLite e provider simulato",
+  "esito": "PASS",
+  "esecuzione": {
+    "incarichiCompletati": 20,
+    "profiliEsercitati": 4,
+    "piccoChiamateSimultanee": 3,
+    "ripetizione": "Esito riletto con lo stesso identificativo"
+  },
+  "turnoDistintoInterrotto": {
+    "incarichiRimastiInCoda": 17,
+    "contributiTardiviPubblicati": false
+  },
+  "provenienza": "Estratto dei risultati non sensibili dalla ricevuta di collaudo Veloce del 19 novembre 2026"
+}

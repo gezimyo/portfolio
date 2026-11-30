@@ -6,6 +6,12 @@ Questa pagina collega richieste, esiti osservati e file generati dal prodotto. I
 
 [Indice delle prove per capacità](#prove-per-capacità) · [Come leggere le prove](#come-leggere-le-prove)
 
+## Collaudo WhatsApp del 30 novembre
+
+Le catture originali della chat **Veloce Demo** e del pannello documentano due operazioni di prova. Nella stessa conversazione si vedono la conferma e la ricevuta di **ORD-001 da 17,00 €**, oltre alla caparra da **20,00 €** per la prenotazione del 30 novembre alle 20:00, quattro persone in Terrazza. [Ordine e ricevuta](demo.md#catalogo-ordine-e-pagamento) · [Caparra e scheda in Agenda](demo.md#dalla-richiesta-su-whatsapp-allagenda)
+
+In Agenda il record riporta il canale WhatsApp e il **Tavolo 15**. Il personale prende in carico la conversazione e la sua risposta torna nella stessa conversazione WhatsApp. Il report del gestionale conta una prenotazione confermata, quattro coperti e zero caparre in attesa. [Presa in carico e risposta](demo.md#presa-in-carico) · [Report del servizio](demo.md#analisi-del-servizio)
+
 ## Menù e presa in carico
 
 **Richiesta.** Il cliente chiede il menù PDF, la foto e gli ingredienti della Margherita. Poi chiede di parlare con il locale.
@@ -52,6 +58,10 @@ I test delle integrazioni verificano che lo spostamento di una prenotazione dal 
 
 [Esito dei 49 test selezionati](prove/veloce-verifica.json)
 
+## Chat interna e deleghe
+
+Nel collaudo Dev con dati sintetici e provider simulato del 19 novembre 2026, un turno ha completato **20 incarichi** su quattro profili, con un massimo di tre chiamate contemporanee. La ripetizione dello stesso turno ha riletto l’esito. In un turno distinto **Stop** ha bloccato 17 incarichi ancora in coda e la pubblicazione dei contributi tardivi. Altri collaudi della chat interna hanno verificato operazioni con conferma, come lo spostamento di una prenotazione, e il confronto degli incassi con report scaricabile. [Estratto tecnico del collaudo deleghe](prove/veloce-deleghe-chat.json) · [Funzioni AI nel gestionale](funzioni-ai.md)
+
 ## Prove con il canale reale di test
 
 - **Ristorazione e Servizi, 22 novembre 2026.** Il client WhatsApp di prova ha ricevuto il menù PDF e la risposta di disponibilità per due persone. In Servizi il preventivo PDF per due consulenze da **292,80 €** risultava collegato alla pratica. Il link ha aperto il Checkout Stripe Sandbox dell’acconto da **20 €**, rimasto in attesa in quella sessione.
@@ -61,6 +71,8 @@ I test delle integrazioni verificano che lo spostamento di una prenotazione dal 
 
 ## Prove per capacità
 
+- **WhatsApp e pannello nello stesso caso.** Ordine, caparra, Agenda, passaggio allo staff e report del 30 novembre. [Collaudo WhatsApp](#collaudo-whatsapp-del-30-novembre)
+- **Chat interna e agenti.** Incarichi a specialisti, recupero dello stesso turno e arresto con Stop nel banco controllato. [Prova delle deleghe](#chat-interna-e-deleghe)
 - **Menù e assistenza in chat.** Menù PDF, scheda piatto, presa in carico e ricevuta della risposta. [Menù e presa in carico](#menù-e-presa-in-carico)
 - **Prenotazioni e disponibilità.** Concorrenza sull’ultimo tavolo, reinvio, avvisi e permessi. [Ultimo tavolo e avvisi](#ultimo-tavolo-e-avvisi)
 - **Ordini, incassi e report.** Flusso di preparazione e consegna, disdetta e caparra, riepilogo per periodo. [Altre verifiche di ristorazione](#altre-verifiche-di-ristorazione)

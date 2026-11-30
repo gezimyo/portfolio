@@ -8,6 +8,8 @@ Schermate del profilo **Osteria della Riva** in Veloce Dev, con dati dimostrativ
 
 ## Il percorso in un ristorante
 
+Il collaudo del 30 novembre mostra la conferma su WhatsApp, la stessa prenotazione al **Tavolo 15** in Agenda, la risposta dello staff e il report del servizio. Le immagini della demo si aprono alla risoluzione originale. [Video e schermate del collaudo](demo.md)
+
 Il cliente chiede il menù o verifica un tavolo su WhatsApp. Il personale segue le prenotazioni da Agenda, prende in carico le richieste da Conversazioni e consulta il report del servizio nel pannello.
 
 [Quali prove attraversano il canale reale](risultati.md#prove-con-il-canale-reale-di-test) · [Prova di presa in carico](risultati.md#menù-e-presa-in-carico)

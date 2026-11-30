@@ -49,6 +49,14 @@ Nel pannello la chat mantiene storico, non letti e collegamenti alla pratica. Qu
 
 [Casella operatore e presa in carico](funzioni.md#presa-in-carico-e-assistenza) · [Menù e consegna di prova](risultati.md#menù-e-presa-in-carico)
 
+## Integrazione con altri canali di messaggistica
+
+Il trasporto di WhatsApp Business porta i messaggi e i riscontri al gestionale. Le regole su menù, catalogo, prenotazioni, ordini, preventivi e presa in carico appartengono al prodotto e si possono riusare nell’adattamento a un altro canale.
+
+Per **Telegram** un connettore dedicato può ricevere gli aggiornamenti della Bot API e tradurre messaggi e azioni dei pulsanti nel dialogo di Veloce. Per **Messenger** lo stesso approccio può usare webhook e invio di messaggi della Pagina, secondo i permessi di Meta. Sono esempi di integrazioni da realizzare e collaudare. [Telegram Bot API](https://core.telegram.org/bots/api) · [Webhook per Messenger](https://developers.facebook.com/docs/graph-api/webhooks/getting-started/webhooks-for-messenger/) · [Invio di messaggi da una Pagina](https://developers.facebook.com/docs/graph-api/reference/page/messages/)
+
+Per ogni canale si definiscono l’identità della conversazione e le funzioni ammesse, tra cui testi, allegati, pulsanti, link e riscontri effettivamente disponibili. Un nuovo canale richiede la configurazione dei permessi e un collaudo dalla richiesta alla pratica e alla risposta. [Canale WhatsApp collaudato](demo.md)
+
 ## Come si confermano tavoli, ordini e incassi
 
 - **Sala.** Agenda, vetrina e dialogo del locale consultano giorno, fascia, durata, capacità, zona e stato dei tavoli. La conferma ricontrolla quei dati prima di assegnare un tavolo. Occupazione, fuori servizio e disdetta cambiano la disponibilità visibile sugli altri ingressi.

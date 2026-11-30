@@ -1,6 +1,6 @@
 # Veloce
 
-**Veloce è un gestionale con WhatsApp Business per ristoranti, negozi e attività di servizi.** Il cliente scrive in chat o usa la vetrina. Il personale segue prenotazioni, ordini, preventivi e assistenza dallo stesso pannello, con le conversazioni collegate alle pratiche.
+**Veloce è un gestionale con WhatsApp Business per ristoranti, negozi e attività di servizi.** Il cliente può scrivere su WhatsApp dal telefono o usare la vetrina. Il personale segue prenotazioni, ordini, preventivi e assistenza dallo stesso pannello, con le conversazioni collegate alle pratiche.
 
 [Torna al portfolio](https://github.com/gezimyo/portfolio#readme) · [Demo](#apri-il-percorso-demo-di-veloce) · [Schermate](schermate.md) · [Prove e download](risultati.md) · [Catalogo delle funzioni](funzioni.md) · [Architettura](architettura.md#componenti-e-responsabilità) · [Integrazione](architettura.md#installazione-e-collaudo)
 
@@ -9,11 +9,11 @@
 - **Gestisce il locale dalla prenotazione alla consegna.** Il cliente consulta il menù, prenota un tavolo o ordina. Il personale segue disponibilità, coperti, preparazione, asporto e consegne dal pannello. [Agenda e tavoli](schermate.md#agenda-e-tavoli) · [Ordini e consegne](schermate.md#ordini-e-consegne)
 - **Collega la chat al lavoro del personale.** La conversazione conserva domande, risposte e pratica collegata. Il personale può subentrare, rispondere e ritrovare lo storico. [Conversazioni](schermate.md#whatsapp-e-conversazioni) · [Prova della presa in carico](risultati.md#menù-e-presa-in-carico)
 - **Gestisce vendite e preventivi.** Nei profili Prodotti, Servizi e Misto la pratica tiene insieme listino, PDF, conferma, acconti e saldo. [Funzioni per negozi e servizi](funzioni.md#prodotti-servizi-e-preventivi) · [Preventivi scaricabili](risultati.md#preventivi-e-acconti)
-- **Assiste i clienti e il personale.** L’AI di Veloce permette di conversare anche su domande aperte. Su WhatsApp fa da assistente alla vendita e accompagna il cliente alla scelta. Nel pannello aiuta a preparare risposte e leggere i dati del servizio. [Funzioni AI Veloce (Aria)](funzioni-ai.md)
+- **Assiste i clienti e il personale.** Su WhatsApp conversa, consiglia dal catalogo e accompagna alla scelta. Nel gestionale offre chat libera, ricerca, analisi dei dati e operazioni da confermare. Per lavori articolati può coordinare specialisti nella chat interna. [Funzioni AI Veloce (Aria)](funzioni-ai.md) · [Come usa gli agenti](funzioni-ai.md#come-usa-gli-agenti-nella-chat-interna)
 
 ## Risultati scaricabili
 
-Nel collaudo dell’ultimo tavolo, due conversazioni sono arrivate alla conferma per la stessa fascia. Veloce ha registrato **una sola prenotazione** e ha restituito lo stesso esito al reinvio della prima conferma. Si possono consultare la ricevuta del test e scaricare il menù PDF e i tre preventivi prodotti nei collaudi. [Prove e file originali](risultati.md) · [Indice delle prove per capacità](risultati.md#prove-per-capacità)
+Nel collaudo Ristorazione, la stessa chat WhatsApp mostra l’ordine **ORD-001 da 17,00 €** e la caparra da **20,00 €** del Tavolo 15, entrambi di prova. Il pannello collega la conversazione alle due pratiche. Sono scaricabili anche il menù PDF, i preventivi e le ricevute dei test. [Vedi il collaudo del 30 novembre](risultati.md#collaudo-whatsapp-del-30-novembre) · [Indice delle prove per capacità](risultati.md#prove-per-capacità)
 
 ## Da WhatsApp all’Agenda
 
@@ -23,9 +23,11 @@ Il cliente indica data, ora e coperti. Veloce verifica la disponibilità, propon
 
 Il pannello, la vetrina e WhatsApp Business usano le stesse regole per disponibilità, pratiche e conferme. Il server controlla permessi e stato, registra ordini e pagamenti e collega alle pratiche le ricevute del canale. L’installazione per azienda comprende i moduli abilitati, gli account dei servizi e il collaudo della sede. [Architettura del gestionale](architettura.md#componenti-e-responsabilità) · [Installazione e collaudo](architettura.md#installazione-e-collaudo)
 
+Veloce si può adattare ad altre app di messaggistica con API ufficiali che consentano la gestione delle conversazioni. **Telegram** e **Messenger** sono esempi per un’integrazione dedicata. [Adattamento ad altri canali](architettura.md#integrazione-con-altri-canali-di-messaggistica)
+
 ## Apri il percorso demo di Veloce
 
-Segui il servizio al ristorante attraverso le schermate del prodotto e i risultati di collaudo. Il percorso copre la conversazione, l’Agenda, la presa in carico e l’analisi del servizio. [Apri la demo guidata](demo.md)
+Segui lo stesso caso tra WhatsApp e il pannello Veloce, dalla conferma al Tavolo 15, alla risposta del personale e al report dell’Agenda. La pagina contiene l’animazione verticale per smartphone e i video da schermate originali di WhatsApp Desktop e Safari. [Apri i video e le schermate](demo.md#video-della-conversazione-e-del-gestionale)
 
 ## Linguaggi e tecnologie
 
