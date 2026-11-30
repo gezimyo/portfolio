@@ -2,13 +2,13 @@
 
 Nella chat Aria puoi scrivere una domanda libera e seguire il lavoro fino alla risposta, alle fonti, ai file o alla ricevuta. I flussi collaudati usano il motore effettivo, un provider reale e dati sintetici.
 
+[Torna al portfolio](https://github.com/gezimyo/portfolio#readme) · [Catalogo delle funzioni](funzioni-aria.md) · [Schermate di collaudo](schermate-aria.md) · [Prove e download](risultati-aria.md)
+
 ## Accesso alla chat reale
 
 1. [Apri la demo riservata](https://staging-aria.aria-software.com/aria/?pmi=emec) con il tuo accesso all’ambiente di collaudo.
 2. Seleziona **Parla con Aria** in basso a destra. Per avere più spazio, seleziona **Espandi la chat**.
 3. Scrivi una domanda nel campo **Scrivi ad Aria…**.
-
-[Portfolio](README.md) · [Catalogo delle funzioni](funzioni-aria.md) · [Schermate di collaudo](schermate-aria.md) · [Prove e download](risultati-aria.md)
 
 ## Casi da provare
 
@@ -21,3 +21,5 @@ Nella chat Aria puoi scrivere una domanda libera e seguire il lavoro fino alla r
 ## Risultati di collaudo
 
 I risultati scaricabili includono un piano acquisti con Word, JavaScript e JSON, un piano con PDF e CSV e una ricerca con fonti. La scheda tecnica e la ricevuta Core e Host spiegano il perimetro delle verifiche su file, due integrazioni e conferme. [Consegne originali](risultati-aria.md) · [Scheda tecnica](aria-intelligence-core.md#verifiche-e-perimetro) · [Ricevuta Core e Host](prove/aria.json)
+
+[Torna al portfolio](https://github.com/gezimyo/portfolio#readme)

@@ -4,7 +4,7 @@ Aria si può integrare in un gestionale aziendale o in un prodotto distribuito d
 
 Il Core dispone di un pacchetto installabile e di interfacce per collegare server e client. La demo mostra le funzioni esercitate con dati sintetici. Il piano comprende console operativa, licenze commerciali, distribuzione OEM e collaudo presso i singoli clienti.
 
-[Portfolio](README.md) · [Dove si applica](#dove-si-applica) · [Funzioni](funzioni-aria.md) · [Architettura](aria-intelligence-core.md#architettura-del-sistema) · [Prove e download](risultati-aria.md) · [Demo](demo-aria.md)
+[Torna al portfolio](https://github.com/gezimyo/portfolio#readme) · [Dove si applica](#dove-si-applica) · [Funzioni](funzioni-aria.md) · [Architettura](aria-intelligence-core.md#architettura-del-sistema) · [Prove e download](risultati-aria.md) · [Demo](demo-aria.md)
 
 ## A chi serve
 
@@ -80,3 +80,5 @@ Il piano prevede Operations API e una console per salute, configurazione, lavori
 Il piano di productization parte da una baseline verificata del consumer, separa Core e adapter, prepara interfacce e pacchetti operativi, quindi qualifica la prima installazione cliente. Il passaggio in produzione richiede un rilascio con ambiente e responsabilità operative verificati. L’estensione OEM ha un passaggio di accettazione proprio. Un’installazione supportata include versioni compatibili, configurazione, prova di recupero e criteri per l’aggiornamento.
 
 Riferimenti della proposta. Piano standalone v1 del progetto di origine, in particolare modello di prodotto, confini, integration playbook, deployment, responsabilità e percorso di productization. Per il pacchetto corrente, contratti d’integrazione e prove Core/Host del repository Intelligence Core.
+
+[Torna al portfolio](https://github.com/gezimyo/portfolio#readme)

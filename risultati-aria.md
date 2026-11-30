@@ -2,7 +2,7 @@
 
 Questi file sono consegne originali prodotte da Aria durante collaudi con dati sintetici. Ogni caso mostra l’input, il risultato osservato e i file che si possono aprire o scaricare. Le impronte permettono di verificare la corrispondenza con le ricevute conservate. [Ricevute dei download](prove/risultati.json)
 
-[Indice delle prove per capacità](#prove-per-capacità) · [Torna al portfolio](README.md) · [Funzioni e potenzialità](funzioni-aria.md) · [Schermate](schermate-aria.md) · [Architettura](aria-intelligence-core.md#architettura-del-sistema)
+[Torna al portfolio](https://github.com/gezimyo/portfolio#readme) · [Indice delle prove per capacità](#prove-per-capacità) · [Funzioni e potenzialità](funzioni-aria.md) · [Schermate](schermate-aria.md) · [Architettura](aria-intelligence-core.md#architettura-del-sistema)
 
 ## Analisi Atlas con Word e sandbox
 
@@ -66,3 +66,5 @@ L’indice collega le aree del catalogo alle prove disponibili. Ogni voce indica
 - **Posta, notifiche e promemoria.** Le prove mostrano la ricezione dell’email con il PDF dell’ordine e la ricevuta del promemoria consegnato a browser chiuso. [Posta e promemoria](schermate-aria.md#posta-notifiche-e-promemoria)
 - **Controllo, consenso e integrità.** Si vedono attività, tempi e Stop. Il banco verifica inoltre accesso, integrità e riapertura dello stesso file con due consumer. [Percorso del lavoro](schermate-aria.md#percorso-del-lavoro) · [Ricevuta Core e Host](prove/aria.json)
 - **Provider e integrazione.** La scheda tecnica distingue i quattro adapter verificati con trasporto controllato, GPT via API nella demo e il banco Core e Host con provider deterministico. Browser operativo, CMS e OEM seguono il collaudo dedicato descritto nella proposta standalone. [Provider e strumenti](aria-intelligence-core.md#provider-ai-e-strumenti) · [Verifiche](aria-intelligence-core.md#verifiche-e-perimetro) · [Piano standalone](aria-standalone.md#internal-oem-e-operatività)
+
+[Torna al portfolio](https://github.com/gezimyo/portfolio#readme)

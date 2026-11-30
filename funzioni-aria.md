@@ -2,7 +2,7 @@
 
 Aria è un **motore AI multiagente integrabile nei software aziendali**. Prende un obiettivo, usa le fonti e gli strumenti autorizzati, coordina gli specialisti e restituisce una risposta, un file, una proposta o la ricevuta di un’operazione. Lo stesso contratto può servire la chat Aria, un’interfaccia del cliente o un flusso avviato dal suo software.
 
-[Portfolio](README.md) · [Architettura del Core](aria-intelligence-core.md#architettura-del-sistema) · [Schermate](schermate-aria.md) · [Prove per capacità](risultati-aria.md#prove-per-capacità) · [Risultati scaricabili](risultati-aria.md) · [Dove si applica](aria-standalone.md#dove-si-applica) · [Demo](demo-aria.md)
+[Torna al portfolio](https://github.com/gezimyo/portfolio#readme) · [Architettura del Core](aria-intelligence-core.md#architettura-del-sistema) · [Schermate](schermate-aria.md) · [Prove per capacità](risultati-aria.md#prove-per-capacità) · [Risultati scaricabili](risultati-aria.md) · [Dove si applica](aria-standalone.md#dove-si-applica) · [Demo](demo-aria.md)
 
 - [Modalità di lavoro](#modalità-di-lavoro) · [Provider AI](#provider-ai) · [Specialisti](#coordinamento-e-specialisti)
 - [Sessioni e memoria](#sessioni-memoria-e-collaborazione) · [Ricerca](#ricerca-fonti-e-dossier) · [Lettori](#lettura-di-file-e-media) · [Analisi dei dati](#analisi-e-visualizzazione)
@@ -151,4 +151,4 @@ Aria si può incorporare in un gestionale, in una piattaforma SaaS o dietro un f
 - **Siti e CMS.** Il piano prevede pagine, temi e storefront con sorgente, anteprima e verifica visiva. WordPress e Shopify rientrano nei casi di collaudo dedicato. La pubblicazione segue il permesso del canale collegato.
 - **Uso interno e OEM.** Il piano standalone contempla istanze integrate nel software del cliente, interfacce proprie e gli strumenti operativi previsti per distribuzione, diagnosi e manutenzione.
 
-[Scenari e proposta standalone](aria-standalone.md#dove-si-applica) · [Architettura e verifiche](aria-intelligence-core.md#verifiche-e-perimetro)
+[Torna al portfolio](https://github.com/gezimyo/portfolio#readme) · [Scenari e proposta standalone](aria-standalone.md#dove-si-applica) · [Architettura e verifiche](aria-intelligence-core.md#verifiche-e-perimetro)

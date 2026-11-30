@@ -4,7 +4,7 @@ Aria Intelligence Core è il motore AI che ho sviluppato per integrare assistent
 
 Un operatore può partire da una pagina del gestionale, da un allegato oppure da una domanda aperta. Lo stesso Core può servire l’interfaccia Aria e l’interfaccia di un’applicazione cliente. Il software che lo ospita fornisce identità, dati, permessi e operazioni di dominio. Il modello decide il prossimo passo. Il Core applica i permessi, esegue il passo e ne conserva l’esito.
 
-[Portfolio](README.md) · [Funzioni](funzioni-aria.md) · [Architettura](#architettura-del-sistema) · [Multiagente](#coordinamento-multiagente) · [Provider AI](#provider-ai-e-strumenti) · [Sandbox Linux](funzioni-aria.md#codice-e-sandbox-linux) · [Prove e download](risultati-aria.md) · [Integrazione](aria-standalone.md)
+[Torna al portfolio](https://github.com/gezimyo/portfolio#readme) · [Funzioni](funzioni-aria.md) · [Architettura](#architettura-del-sistema) · [Multiagente](#coordinamento-multiagente) · [Provider AI](#provider-ai-e-strumenti) · [Sandbox Linux](funzioni-aria.md#codice-e-sandbox-linux) · [Prove e download](risultati-aria.md) · [Integrazione](aria-standalone.md)
 
 ## Da un ordine alla ricevuta
 
@@ -193,3 +193,5 @@ La navigazione operativa in portali autenticati, i flussi CMS e le installazioni
 ### Provenienza tecnica
 
 Descrizione ricostruita dall’architettura, dai contratti, dalla mappa del codice, dagli export e dalle prove del repository Core alla revisione 0e09c70. La campagna funzionale e il banco Core e Host riportano le revisioni effettivamente collaudate. Il piano d’integrazione si basa anche sul piano standalone v1 del progetto di origine.
+
+[Torna al portfolio](https://github.com/gezimyo/portfolio#readme)

@@ -4,7 +4,7 @@
 
 Schermate di Aria durante prove con dati sintetici. Ogni esempio racconta la richiesta, il risultato o il controllo che si vede nell’interfaccia. Su telefono, tocca una schermata per aprirla alle dimensioni originali.
 
-[Presentazione del progetto](README.md) · [Catalogo delle funzioni](funzioni-aria.md) · [Risultati scaricabili](risultati-aria.md) · [Architettura](aria-intelligence-core.md#architettura-del-sistema) · [Apri la demo riservata](https://staging-aria.aria-software.com/aria/?pmi=emec)
+[Torna al portfolio](https://github.com/gezimyo/portfolio#readme) · [Catalogo delle funzioni](funzioni-aria.md) · [Risultati scaricabili](risultati-aria.md) · [Architettura](aria-intelligence-core.md#architettura-del-sistema) · [Apri la demo riservata](https://staging-aria.aria-software.com/aria/?pmi=emec)
 
 - [Chat e chiarimenti](#chat-aria) · [Web Research e fonti](#web-research-e-fonti) · [Copilot](#copilot-nel-gestionale) · [Agent e specialisti](#agent-e-specialisti)
 - [Sessioni e cronologia](#sessioni-e-cronologia) · [Allegati e immagini](#lettura-di-documenti-e-immagini) · [Analisi dei dati](#analisi-e-visualizzazione-dei-dati) · [File e versioni](#creazione-e-revisione-di-file)
@@ -210,4 +210,4 @@ Nel test di lettura del fascicolo Atlas, l’utente ferma l’incarico. Aria mos
 
 [![Chat con esito Stop volontario e operazione conservata nel Percorso del lavoro](assets/capacita/stop.jpg)](assets/capacita/stop.jpg?raw=true)
 
-[Torna alla presentazione](README.md) · [Scenari da provare nella demo](demo-aria.md#casi-da-provare) · [Leggi il piano d’integrazione](aria-standalone.md)
+[Torna al portfolio](https://github.com/gezimyo/portfolio#readme) · [Scenari da provare nella demo](demo-aria.md#casi-da-provare) · [Leggi il piano d’integrazione](aria-standalone.md)
