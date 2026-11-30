@@ -1,0 +1,21 @@
+{
+  "format": "portfolio-veloce-verifica.v1",
+  "sourceRevision": "7e81655c3e4cfe7a84c8344afef1a5db5ee6dcd3",
+  "observedDate": "2026-11-30",
+  "runtime": "v24.19.0",
+  "scope": "Copia temporanea della revisione GitHub, dati sintetici, HTTP su loopback, trasporti controllati.",
+  "verification": {
+    "run": "Documentazione, tipi, build e test del gestionale",
+    "total": 86,
+    "passed": 86,
+    "failed": 0,
+    "skipped": 0
+  },
+  "operatorIntegration": {
+    "run": "Selezione di integrazioni Core, operatore e WhatsApp",
+    "total": 49,
+    "passed": 49,
+    "failed": 0,
+    "skipped": 0
+  }
+}

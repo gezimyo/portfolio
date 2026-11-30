@@ -1,0 +1,73 @@
+{
+  "format": "portfolio-veloce.v1",
+  "sourceRevision": "7e81655c3e4cfe7a84c8344afef1a5db5ee6dcd3",
+  "capturedAt": "2026-11-30T11:05:28.239Z",
+  "runtime": "v24.19.0",
+  "scope": "webhook HTTP su loopback, SQLite effimero, trasporti Meta e Stripe simulati",
+  "tests": {
+    "total": 17,
+    "passed": 17,
+    "failed": 0,
+    "skipped": 0
+  },
+  "rejection": {
+    "unsignedStatus": 401,
+    "casesAfterWrongSender": 0
+  },
+  "outcomes": [
+    {
+      "profile": "prodotti",
+      "acceptedDeliveries": 2,
+      "savedRequests": 1,
+      "savedQuotes": 1,
+      "quotationPdf": {
+        "file": "Preventivo-Prodotti.pdf",
+        "bytes": 2332,
+        "sha256": "50f6cf36f8b4b1b9989446396f121bf01feb2868d101e6f1b38a4686415e11c8"
+      },
+      "totalCents": 920,
+      "checkoutsWithoutConsent": 0,
+      "checkoutsAfterRepeatedConsent": 1,
+      "capturesBeforeSettlement": 0,
+      "capturesAfterSettlement": 1,
+      "depositCents": 200,
+      "remainingCents": 720
+    },
+    {
+      "profile": "servizi",
+      "acceptedDeliveries": 2,
+      "savedRequests": 1,
+      "savedQuotes": 1,
+      "quotationPdf": {
+        "file": "Preventivo-Servizi.pdf",
+        "bytes": 2429,
+        "sha256": "a119884d0d66cbcd78865a47acc45d8a1ffaf0c288c11545aea080f0cf6d81bb"
+      },
+      "totalCents": 14640,
+      "checkoutsWithoutConsent": 0,
+      "checkoutsAfterRepeatedConsent": 1,
+      "capturesBeforeSettlement": 0,
+      "capturesAfterSettlement": 1,
+      "depositCents": 2000,
+      "remainingCents": 12640
+    },
+    {
+      "profile": "misto",
+      "acceptedDeliveries": 2,
+      "savedRequests": 1,
+      "savedQuotes": 1,
+      "quotationPdf": {
+        "file": "Preventivo-Misto.pdf",
+        "bytes": 2441,
+        "sha256": "1ffd0305e1618d5ce46169d7a68ab5850d5a4ab6a6360a24aefefaf407d9eac1"
+      },
+      "totalCents": 6800,
+      "checkoutsWithoutConsent": 0,
+      "checkoutsAfterRepeatedConsent": 1,
+      "capturesBeforeSettlement": 0,
+      "capturesAfterSettlement": 1,
+      "depositCents": 2000,
+      "remainingCents": 4800
+    }
+  ]
+}

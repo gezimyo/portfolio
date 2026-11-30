@@ -1,0 +1,33 @@
+{
+  "format": "portfolio-veloce-restaurant.v1",
+  "sourceRevision": "7e81655c3e4cfe7a84c8344afef1a5db5ee6dcd3",
+  "runtime": "v24.19.0",
+  "observedAt": "2026-11-30T11:05:24.868Z",
+  "menuFile": {
+    "file": "Menu-Osteria-della-Riva.pdf",
+    "bytes": 2319,
+    "sha256": "f9f43deed35a22c1e53a37431b971bf8d18270dbfbc47fa52112e22c1652d2ad"
+  },
+  "whatsApp": {
+    "testMode": "trasporto Meta simulato",
+    "menuRequestsWithTheSameEventId": 2,
+    "menuPdfsSent": 1,
+    "dishCardContainsListedPriceAndIngredients": true,
+    "humanTakeoverObserved": true,
+    "persistedOperatorReplies": 1,
+    "deliveredOperatorReplies": 1
+  },
+  "booking": {
+    "testMode": "chat HTTP locale e SQLite, notifiche simulate",
+    "parties": 2,
+    "peoplePerParty": 8,
+    "area": "Terrazza",
+    "requestedStart": "20:00",
+    "confirmedBookings": 1,
+    "duplicateConfirmationReturnedSameMessage": true,
+    "secondPartyReceivedConflict": true,
+    "stillAvailableForSameTimeAndPartySize": false,
+    "oneLinkedAlertForEachAuthorizedRole": true,
+    "supportAlertAccessStatus": 403
+  }
+}
