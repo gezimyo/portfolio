@@ -4,13 +4,28 @@ La proposta standalone è un’integrazione commerciale del Core in un software 
 
 Il piano standalone approvato nel repository di origine descrive la productization. Il repository Intelligence Core contiene un pacchetto installabile, porte host e client e consumer di collaudo. La qualifica funzionale della demo sintetica attesta le capacità esercitate lì. Console operativa, licensing commerciale, distribuzione OEM e qualifiche dei singoli clienti sono traguardi del piano.
 
-[Capacità e architettura corrente](aria-intelligence-core.md) · [Prove e accesso alla chat](demo-aria.md)
+[Dove si applica](#dove-si-applica) · [Multiagente e provider](aria-intelligence-core.md#coordinamento-multiagente) · [Architettura](aria-intelligence-core.md#architettura-del-sistema) · [Prove e accesso alla chat](demo-aria.md)
 
 ## A chi serve
 
 - **Aziende che usano un gestionale.** Possono rendere assistiti i flussi ripetitivi che attraversano dati e documenti. In produzione o negli acquisti, un caso tipico è analizzare ordini, materiali, scorte e documenti. In un CRM, è preparare un dossier o un follow-up legato alle fonti del cliente.
 - **Software house e fornitori SaaS.** Possono incorporare assistenza contestuale, ricerca, lettura di documenti e operazioni autorizzate nel proprio prodotto. L’utente finale lavora sul record e con i permessi che conosce già.
 - **Team con strumenti diversi.** Un’applicazione Java, .NET o su un altro stack si collega attraverso un contratto e un adapter. La compatibilità del sistema, dei connettori e della UI va provata sulla combinazione effettiva.
+
+## Dove si applica
+
+Lo stesso Core si collega a fonti, strumenti e permessi diversi. Ogni integrazione sceglie quale attività deve arrivare a un’analisi, a un file o a un’operazione confermata. La demo esercita il percorso da ordine, preventivo e allegati fino alla proposta, alla posta e alla ricevuta CRM, con dati sintetici. [Caso collaudato dall’ordine alla ricevuta](aria-intelligence-core.md#da-un-ordine-alla-ricevuta)
+
+- **Produzione, qualità e logistica.** Collegare ERP, MRP o WMS per incrociare commessa, fabbisogni, lotti e controlli. Aria può preparare un riepilogo dei materiali mancanti con i record da verificare e una proposta di ripianificazione da sottoporre al responsabile.
+- **Acquisti e valutazione dei fornitori.** Partire da offerte, listini e schede tecniche. Gli specialisti possono estrarre condizioni e specifiche, confrontarle a parità di quantità e consegnare un foglio con costi, tempi e dati mancanti.
+- **Vendite e customer success.** Incrociare CRM, preventivi e posta autorizzata per preparare il dossier cliente, una risposta o il seguito di un incontro. L’operatore può approvare l’invio e l’aggiornamento del CRM quando i connettori espongono quelle operazioni.
+- **Assistenza tecnica e back office.** Collegare ticket, manuali e procedure. Aria può ricostruire la storia di un caso, citare i passaggi pertinenti e preparare una risposta o un intervento per chi lo prende in carico.
+- **Amministrazione e servizi professionali.** Leggere PDF, fogli di calcolo e corrispondenza, verificare le corrispondenze tra record e preparare un fascicolo con riferimenti agli originali. Le eventuali scritture seguono il contratto e le approvazioni del software collegato.
+- **Ricerca e analisi di mercato.** Distribuire le fonti tra specialisti, affiancare dati interni autorizzati e fonti pubbliche e consegnare un dossier con citazioni consultabili, tabelle ed elementi da verificare.
+- **Marketing, cataloghi ed e-commerce.** Partire da schede prodotto, materiali Brand e fonti pubbliche per preparare confronti, report e presentazioni. La modifica o la pubblicazione di pagine e storefront richiede il connettore e il collaudo del servizio interessato.
+- **Software house e prodotti SaaS.** Integrare il motore dietro una funzione del proprio prodotto. Per esempio, Copilot può spiegare un report sulla pagina aperta e generare un documento da rivedere nello stesso flusso, usando identità e permessi dell’applicazione.
+
+Lo stesso flusso può partire dalla chat Aria, dall’interfaccia cliente o da un evento applicativo abilitato. La scelta del canale dipende dal processo e dalle operazioni che il software espone.
 
 ## Modalità di integrazione
 

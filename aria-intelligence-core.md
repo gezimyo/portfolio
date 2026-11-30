@@ -4,7 +4,7 @@ Aria Intelligence Core è il motore AI che ho sviluppato per integrare assistent
 
 Un operatore può partire da una pagina del gestionale, da un allegato oppure da una domanda aperta. Lo stesso Core può servire l’interfaccia Aria e l’interfaccia di un’applicazione cliente. Il software che lo ospita fornisce identità, dati, permessi e operazioni di dominio. Il modello decide il prossimo passo. Il Core applica i permessi, esegue il passo e ne conserva l’esito.
 
-[Capacità illustrate con schermate di collaudo](schermate-aria.md) · [Come provare la chat](demo-aria.md) · [Proposta e integrazione standalone](aria-standalone.md)
+[Architettura](#architettura-del-sistema) · [Multiagente](#coordinamento-multiagente) · [Provider AI](#provider-ai-e-strumenti) · [Verifiche tecniche](#verifiche-e-perimetro) · [Capacità illustrate](schermate-aria.md) · [Demo](demo-aria.md) · [Standalone](aria-standalone.md)
 
 ## Da un ordine alla ricevuta
 
@@ -32,7 +32,7 @@ Una persona può seguire più chat, ritrovare fonti e lavori dall’archivio e r
 
 ### Ricerca con fonti e specialisti
 
-Aria può distribuire soggetti o fonti a incarichi indipendenti, leggere i loro contributi e integrare il risultato. Il catalogo di riferimento R80 comprende dieci profili, tra cui ricercatore, lettore di documenti, analista del software, pianificatore di operazioni, lettore e redattore email e specialisti per contesto, opzioni, rischi e consegna. Il profilo installato stabilisce quali sono disponibili. Nel collaudo funzionale, due specialisti hanno consegnato contributi separati e i lavori figli sono stati riaperti.
+Aria può distribuire soggetti o fonti a incarichi indipendenti, leggere i loro contributi e integrare il risultato. Nel collaudo funzionale, due specialisti hanno consegnato contributi separati e i lavori figli sono stati riaperti. [Come funziona la delega](#coordinamento-multiagente)
 
 Una ricerca può restituire passaggi, dati e fotografie originali con collegamento alla fonte. Le citazioni appartengono al risultato salvato e si riaprono entro i permessi correnti.
 
@@ -64,26 +64,23 @@ Notifiche e promemoria hanno un percorso proprio. È stato verificato un promemo
 
 ## Come è costruito
 
-Il progetto include il pacchetto del Core, le porte per integrarlo, la chat e i lettori riusabili, gli strumenti di esecuzione, il runtime di collaudo e i test che collegano questi componenti al risultato. I componenti evolvono con contratti propri.
-
-- Il pacchetto Node.js offre interfacce tipizzate per Core, host, client e integrazione Aria. L’interfaccia browser comunica attraverso il client e il server conserva la responsabilità su identità e permessi.
-- Il motore coordina l’incarico, applica le policy, conserva conferme e viste del lavoro e gestisce le deleghe. Nel pacchetto il registro SQLite ha un solo responsabile delle scritture.
-- L’host possiede l’archivio dei file e l’autorità sui dati aziendali. Gli strumenti forniscono lettori, renderizzazione, esecuzione isolata o chiamate alle integrazioni secondo il profilo.
-- La distribuzione web R80 riunisce il gateway HTTPS, la UI della chat, API, lettore, worker e database del banco. Il gestionale di prova è un’applicazione collegata tramite adapter. Il renderer è isolato.
+Il pacchetto Node.js espone contratti tipizzati per il motore, il server ospitante, il browser e la chat Aria. Il progetto comprende anche lettori, strumenti di esecuzione e un runtime di collaudo che esercita questi contratti attraverso il gestionale sintetico.
 
 ### Contratti del pacchetto
 
-- **Core.** Espone la creazione del motore e le interfacce di lavoro. I moduli interni gestiscono contratti, grant, orchestrazione, persistenza e integrità.
-- **Host.** Espone il gestore di richieste e comandi, applica l’autenticazione fornita dal server ospitante e apre gli artefatti conservati dall’host.
-- **Client e Aria.** Forniscono il trasporto di richiesta e la traduzione di turni, allegati e stato per i consumer della chat.
-- **Strumenti, documenti e Linux.** Separano lettura e preparazione dei file, rendering e processi isolati. Il bundle della UI originale è servito da un entrypoint a parte.
+- **Core.** `createCore` riceve profili, provider, strumenti e regole di autorizzazione. L’unità persistente è il *lavoro*, con identità, modalità, risorse selezionate, passi, conferme e riferimenti alle consegne.
+- **Host.** `createHost` e il gestore HTTP collegano i comandi all’autenticatore server dell’applicazione. Il contratto copre l’invio e la consultazione di un lavoro, la risposta a un chiarimento, la conferma, i comandi di Pausa, Ripresa e Stop, il download e la diagnostica.
+- **Client e Aria.** Il client trasporta i comandi del browser. Il controller Aria traduce testo, riferimenti agli allegati e stato del lavoro per la chat. Lo stesso contratto serve una UI sviluppata dal cliente.
+- **Strumenti, documenti e Linux.** Porte dedicate collegano i lettori, la preparazione dei file, il renderer e la sandbox. Il bundle della UI originale ha un ingresso dedicato e può essere montato dall’host.
 
 Queste porte permettono di provare lo stesso risultato attraverso la chat Aria e attraverso un consumer cliente, come nel test da CSV a file consegnato e riaperto.
 
 ## Architettura del sistema
 
+La persona affida il lavoro ad Aria. Il modello sceglie se rispondere, chiedere un chiarimento, usare uno strumento o delegare. Il Core valida ed esegue i passi concessi dal profilo, mentre il software ospitante conserva l’autorità su identità, dati e operazioni aziendali.
+
 ~~~mermaid
-flowchart LR
+flowchart TB
   U["Chat Aria o UI cliente"] --> H["Ingresso host · utente e contesto autorizzato"]
   H --> C["Core · ammissione, policy e coordinamento"]
   C <--> J["Registro lavori · passi, conferme, esiti"]
@@ -99,19 +96,38 @@ flowchart LR
   R --> U
 ~~~
 
-**Ingresso e identità.** L’host autentica l’operatore e passa un contesto esplicito, come il riferimento alla scheda aperta e gli allegati scelti. La porta host controlla le operazioni e i ruoli sul server. Il client browser usa il contratto dell’host per inviare, leggere, confermare o aprire un file.
+[Vedi nella chat il Percorso del lavoro e le ricevute delle operazioni](schermate-aria.md#percorso-del-lavoro)
 
-**Orchestrazione e provider.** Il Core registra il lavoro prima dell’esecuzione. Il provider riceve il contesto ammesso e gli strumenti disponibili. Può restituire una risposta, un chiarimento, una chiamata a strumento o una delega. L’adapter converte il contratto comune nel formato del provider. Gli esiti tecnici rientrano nel lavoro come osservazioni da cui il modello può ripartire.
+### Coordinamento multiagente
 
-**Worker e delega.** Il worker acquisisce un lavoro per un intervallo limitato e registra i passi completati. Gli incarichi figli pronti possono procedere in parallelo e consegnano i loro esiti al padre. Alla ripresa si parte dal registro, che distingue i passi completati, gli effetti in attesa e quelli da riconciliare.
+Un obiettivo apre un lavoro principale. Il modello che lo coordina decide quali parti svolgere direttamente e quali delegare. Per ogni incarico figlio indica un obiettivo, un profilo specialistico e le risorse necessarie. Il Core verifica la delega e limita gli strumenti ai permessi del profilo e del lavoro di origine.
 
-**Strumenti e confine di esecuzione.** Lettori, ricerca, renderer e connettori hanno contratti distinti. Il Core verifica la risorsa selezionata e i permessi correnti. Gli strumenti di calcolo o rendering che richiedono isolamento vengono eseguiti nella sandbox Linux. I dati gestionali restano sotto il controllo del software che li espone.
+Gli incarichi indipendenti possono procedere in parallelo. Ogni specialista produce un proprio esito con fonti, file o impedimenti registrati. Il Core restituisce questi contributi al lavoro principale. Il modello li usa per proseguire, chiedere un chiarimento o consegnare il risultato. L’utente può aprire il contributo e risalire alle fonti conservate.
 
-**Conferma e sicurezza delle scritture.** La conferma è legata all’attore e alla sessione, oltre che all’impronta dell’input esatto. Il risultato viene registrato sul passo che ha eseguito l’effetto. Davanti a un esito incerto si può verificare lo stato presso il sistema proprietario prima di decidere come proseguire. Pausa e Stop restano comandi della persona.
+Il catalogo di riferimento comprende dieci profili. Ricercatore, lettore di documenti e analista del software raccolgono evidenze. Lettore e redattore email lavorano sulla posta autorizzata. Pianificatore di operazioni e analisti di contesto, opzioni, rischi e consegna contribuiscono alle decisioni e al risultato. L’installazione stabilisce quali profili e strumenti sono disponibili.
 
-**Persistenza e rilettura.** Registro, reader e archivio mantengono distinti lo stato del lavoro, le citazioni e i byte consegnati. Il Core ricontrolla il permesso e l’impronta del file quando l’operatore riapre una consegna. Le prove del pacchetto Node.js 24 usano un journal SQLite per host. Il runtime R80 nella demo HTTPS compone gateway, servizi del Core, worker, lettore, database dedicato e strumenti installati.
+Nella prova illustrata, il coordinatore ha assegnato una fonte a ciascuno dei tre ricercatori. Le guide di WordPress, Shopify e W3C sono confluite in un confronto con riferimenti consultabili. Lo stesso schema può servire, per esempio, a ricostruire il ritardo di una commessa attraverso lettura dell’ordine, analisi dei materiali e confronto delle alternative di acquisto. [Tre incarichi e contributo di uno specialista](schermate-aria.md#agent-e-specialisti) · [Altri ambiti applicativi](aria-standalone.md#dove-si-applica)
 
-La conferma per la lettura di un allegato espone quale file sarà letto e quale provider lo userà. La galleria mostra l’interfaccia della chat, una tabella generata e il Percorso del lavoro. [Apri le schermate di Aria](schermate-aria.md)
+### Provider AI e strumenti
+
+Il provider AI è il servizio attraverso cui Aria usa un modello. Nella demo il profilo operativo usa GPT tramite API OpenAI per Chat, Web Research, Copilot e Agent. L’adapter traduce il contesto e il catalogo degli strumenti nel formato del provider e riconduce la risposta al contratto del Core, che distingue risposta, chiarimento, azione e delega.
+
+Ogni profilo di esecuzione è associato a un provider configurato. Il Core fissa la revisione della connessione all’apertura del lavoro e la controlla prima di inviare altre informazioni. Lo stesso provider può servire più specialisti, ciascuno con obiettivo e strumenti propri. Il supporto a un altro provider per le decisioni del modello richiede un adapter conforme e un collaudo nel profilo che lo usa.
+
+Ricerca web, lettura dei dati gestionali, generazione dei file e sandbox sono strumenti con contratti propri. Il modello ne propone l’uso, il Core verifica i permessi e il connettore esegue l’operazione. L’esito tecnico torna al modello e viene registrato nel lavoro. Voce, immagini e video usano i servizi multimediali configurati per quella funzione. [Ambienti e provider effettivamente provati](#verifiche-e-perimetro)
+
+### Dove vivono dati e responsabilità
+
+- **Software ospitante.** È la fonte autorevole di utenti, ruoli e record operativi. Fornisce autenticazione, permessi, archivio dei file e connettori. Un host dispone del proprio journal e del proprio spazio per i file. Il server ricostruisce identità e sessione a partire dall’autenticatore dell’host.
+- **Core, worker e registro.** All’ammissione il Core salva identità e risorse selezionate, come il record aperto e gli allegati. Il worker acquisisce l’incarico per un intervallo limitato e registra i passi che diventano disponibili alla ripresa. Nel pacchetto un solo responsabile scrive sul journal SQLite con transazioni brevi. Chiamate esterne e rendering si svolgono fuori dalla transazione.
+- **Dati ammessi e isolamento.** Prima della lettura di un allegato si verificano la selezione registrata e il permesso corrente. Quando il percorso richiede il consenso, la chat mostra il file e il provider a cui è destinato. Gli strumenti di calcolo o rendering che richiedono isolamento vengono eseguiti nella sandbox Linux.
+- **File e diagnostica.** L’archivio dell’host conserva i byte. La ricevuta del lavoro lega il file alla consegna e ne registra formato, dimensione e SHA-256. Il report diagnostico autorizzato usa ambiente, revisione, codici, orari e riferimenti all’incarico e al passo.
+
+### Pacchetto integrabile e runtime della demo
+
+Il pacchetto server Node.js riunisce motore, contratti, porte host e client e strumenti collegabili. L’host sceglie l’interfaccia e integra autenticazione e storage. I due consumer del banco usano lo stesso pacchetto e gli ingressi destinati all’integrazione.
+
+Lo staging R80 è un’installazione completa di collaudo. Il gateway HTTPS serve la chat riusabile e il gestionale sintetico. API, worker e lettore eseguono e rileggono i turni registrati sul database PostgreSQL del banco. Gli adapter collegano gestionale, servizi documentali e provider GPT secondo il profilo provato. La proposta commerciale dettaglia il passaggio da questo collaudo a un’installazione cliente. [Piano standalone](aria-standalone.md)
 
 ### Dal turno all’effetto, passo per passo
 
@@ -122,6 +138,38 @@ La conferma per la lettura di un allegato espone quale file sarà letto e quale 
 5. Il lettore espone avanzamento, fonti, file, contributi e stato. Alla riapertura restituisce i risultati già conservati e rivalida gli accessi correnti. Lo stato del lavoro permette di distinguere un effetto concluso da uno che richiede riconciliazione.
 
 Per esempio, la risposta alla richiesta può arrivare mentre viene elaborata. L’esito di una scrittura compare nel registro quando l’operazione è stata eseguita e il suo risultato è stato registrato. Il Percorso del lavoro rende visibili questi passaggi nella stessa chat.
+
+### Sequenza di una scrittura approvata
+
+~~~mermaid
+sequenceDiagram
+  autonumber
+  actor U as Operatore
+  participant C as Core
+  participant M as Modello
+  participant H as Host
+  U->>C: Assegna il lavoro dal gestionale
+  Note over C: La porta host autentica la sessione e ammette il lavoro
+  C->>M: Invia contesto e strumenti consentiti
+  M-->>C: Richiede un'operazione sull'ordine
+  C->>H: Richiede l'anteprima autorizzata
+  H-->>C: Restituisce piano e riferimenti
+  C-->>U: Mostra dati, destinazione e allegato
+  U->>C: Conferma la proposta
+  Note over C: Registra il tentativo prima della chiamata
+  C->>H: Invoca l'operazione approvata
+  H-->>C: Restituisce l'esito verificabile
+  C-->>U: Mostra ricevuta e consegna salvata
+~~~
+
+### Ripetizione, recupero e integrità
+
+- **Richiesta ripetuta.** L’identificativo del lavoro è legato all’input. La stessa richiesta ritrova il lavoro già registrato. Un input modificato con lo stesso ID produce un conflitto.
+- **Conferma e rete incerta.** La conferma vincola persona, sessione, destinazione e impronta della proposta. Quando un tentativo è già registrato, il recupero rilegge la ricevuta del sistema proprietario. Se la ricevuta manca, la chat espone lo stato incerto e l’effetto resta da riconciliare.
+- **Pausa e Stop.** Pausa conserva il risultato del passo già in esecuzione. La ripresa riusa ciò che è stato registrato. Stop ha esito terminale e chiude la possibilità di consegne tardive per quel lavoro.
+- **Riapertura.** Il download richiede che il file appartenga alla consegna salvata e che l’accesso sia ancora valido. I byte vengono verificati contro dimensione e SHA-256. La prova pubblica rileva zero nuove chiamate a provider, renderer e scrittura dell’archivio durante la riapertura.
+
+[Ricevute verificate su due consumer](prove/aria.json) · [Anteprima e conferma nell’interfaccia](schermate-aria.md#anteprima-e-conferma)
 
 ## Linguaggi e tecnologie
 
@@ -134,12 +182,9 @@ Per esempio, la risposta alla richiesta può arrivare mentre viene elaborata. L�
 
 ## Verifiche e perimetro
 
-Il ledger del 29 novembre 2026 raccorda **20 famiglie tra capacità operative e controlli** nella demo sintetica con ruoli e dati di test. Le prove usano Dev e staging e legano gli esiti alle revisioni dei singoli casi. I nuovi turni funzionali di quella campagna hanno usato GPT tramite API. Il caso ordine, email e CRM dimostra la conferma con un solo effetto per destinazione, la rilettura e l’integrità del PDF.
-
-Sulla revisione sorgente 0e09c70, la verifica del repository ha superato 75 test e ha controllato i 274 file del manifest della UI. Sul banco documentato nelle ricevute pubbliche, 30 test Core e Host coprono due consumer, file e autorizzazioni, conferme, Stop e ripresa. Le ricevute in GitHub mostrano i risultati registrati e le impronte dei campioni.
-
-- [Risultati del banco Core e Host](prove/aria.json)
-- [Evidenza CSV del banco](examples/incassi.csv) · [Output Word verificato](examples/incassi.docx?raw=true)
+- **Verifica del sorgente.** Sulla revisione `0e09c70` sono passati 75 test e il controllo dei 274 file del manifest della UI. Il manifest verifica la corrispondenza dei file archiviati.
+- **Banco Core e Host.** Sulla revisione `18dec5e2` sono passati 30 test con provider deterministico, dati sintetici e journal SQLite. La chat Aria e il consumer cliente producono lo stesso Word a partire dallo stesso CSV e riaprono i byte già salvati. Le prove esercitano autorizzazioni, file alterato, conferma ripetuta, Stop e ripresa. [Ricevuta Core e Host](prove/aria.json) · [CSV d’ingresso](examples/incassi.csv) · [Word verificato](examples/incassi.docx?raw=true)
+- **Flussi della demo con GPT.** Il collaudo del 29 novembre 2026 raccorda 20 famiglie di capacità operative e controlli su dati sintetici, in Dev e staging. I singoli casi riportano le proprie revisioni. Sul caso ordine, email e CRM, la ripetizione della conferma lascia un solo effetto per destinazione e il PDF ricevuto coincide con quello in anteprima. [Esempio verificato](#da-un-ordine-alla-ricevuta) · [Schermate del collaudo](schermate-aria.md)
 
 La navigazione operativa in portali autenticati, i flussi CMS e le installazioni cliente hanno criteri di accettazione per singolo servizio o ambiente. Il [piano standalone](aria-standalone.md) descrive come si passa dalle capacità provate a un’integrazione con responsabilità, accessi e collaudo concordati.
 

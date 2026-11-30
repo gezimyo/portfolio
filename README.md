@@ -2,7 +2,13 @@
 
 Progetto di Gezim Vrioni. Qui presento il motore che ho sviluppato, le sue capacità, l’architettura e i risultati che ho verificato. Sono disponibile per ruoli e collaborazioni da remoto.
 
-**Aria porta un assistente AI dentro un ERP, un CRM o un altro software.** L’operatore gli assegna un obiettivo. Il Core gli consente di consultare dati e fonti autorizzati, coordinare specialisti, creare documenti modificabili e proporre operazioni sui sistemi collegati. Chi usa il software può seguire il lavoro, dare o negare una conferma e ritrovare il risultato in seguito.
+**Aria è un motore AI multiagente progettato per entrare nei software aziendali.** Riceve un obiettivo da una chat o da un flusso applicativo. Può leggere dati e documenti autorizzati, affidare parti del lavoro a specialisti, consegnare file modificabili e proporre operazioni sui sistemi collegati. L’utente segue il lavoro, decide sulle conferme e ritrova i risultati in seguito.
+
+**Come coopera il sistema.** Il modello sceglie come procedere e il Core applica i permessi, coordina gli specialisti, esegue gli strumenti e salva i risultati. Il provider è il servizio che rende disponibile il modello. Nella demo Aria usa GPT tramite API OpenAI. In una ricerca verificata, tre incarichi distinti hanno consultato le guide di WordPress, Shopify e W3C. Ogni contributo si apre dal lavoro che lo ha generato. [Multiagente e provider](aria-intelligence-core.md#coordinamento-multiagente)
+
+**Dove si applica.** Produzione, acquisti, logistica, vendite, assistenza, amministrazione, ricerca e cataloghi digitali. Una software house può usare lo stesso Core per integrare Copilot o automazioni autorizzate nel proprio prodotto. [Scenari per settore](aria-standalone.md#dove-si-applica)
+
+[Architettura del Core](aria-intelligence-core.md#architettura-del-sistema) · [Capacità illustrate](schermate-aria.md) · [Integrazione standalone](aria-standalone.md) · [Verifiche tecniche](aria-intelligence-core.md#verifiche-e-perimetro)
 
 ## Apri la demo Aria
 
@@ -29,11 +35,11 @@ Accedi all’ambiente di collaudo e seleziona **Parla con Aria** in basso a dest
 
 ## Un ordine, una conferma, due ricevute
 
-Da un ordine sintetico, Aria ha preparato il PDF, l’email al cliente e la registrazione dell’attività nel CRM. L’operatore ha controllato l’anteprima e confermato. La conferma ripetuta ha lasciato una sola email e una sola attività CRM. Il risultato si è riaperto dalla cronologia. [Flusso, risultato e verifiche](aria-intelligence-core.md#da-un-ordine-alla-ricevuta)
+Da un ordine sintetico, Aria ha preparato la proposta di inviare al cliente il riepilogo con il PDF dell’ordine e registrare l’attività nel CRM. L’operatore ha controllato l’anteprima e confermato. La conferma ripetuta ha lasciato una sola email con lo stesso PDF e una sola attività CRM. Il risultato si è riaperto dalla cronologia. [Flusso, risultato e verifiche](aria-intelligence-core.md#da-un-ordine-alla-ricevuta)
 
 ## Architettura, integrazione e prove
 
-Ho sviluppato il runtime che coordina modello, worker e strumenti, il contratto per integrare i software aziendali, la chat e il registro di conferme, file e risultati. La campagna di collaudo sintetica raccorda 20 famiglie tra capacità operative e controlli.
+Ho sviluppato il runtime che coordina modello, worker e strumenti, il contratto d’integrazione, la chat e il registro di conferme, file e risultati. L’host autentica la persona e controlla i dati aziendali. Il modello sceglie i passi. Il Core verifica le autorizzazioni, coordina l’esecuzione e conserva le ricevute in modo che si possano rileggere.
 
 - [Architettura, contratti e casi collaudati](aria-intelligence-core.md#architettura-del-sistema)
 - [Proposta standalone per aziende e software house](aria-standalone.md)
