@@ -12,7 +12,7 @@ Motore AI multiagente integrabile nei software aziendali. Coordina specialisti e
 
 Gestionale con WhatsApp Business per ristoranti, negozi e attività di servizi. Riunisce conversazioni, prenotazioni, ordini e preventivi e offre un assistente AI per la chat e la vendita.
 
-[Apri Veloce](veloce/README.md) · [Demo](veloce/demo.md) · [Schermate](veloce/schermate.md) · [Prove e download](veloce/risultati.md)
+[Apri Veloce](veloce/README.md) · [Video e schermate](veloce/README.md#da-whatsapp-allagenda) · [Prove](veloce/README.md#risultati-scaricabili)
 
 ## Flusso
 

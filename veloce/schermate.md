@@ -8,6 +8,28 @@ Schermate del profilo **Osteria della Riva** in Veloce Dev, con dati dimostrativ
 
 ## Il percorso in un ristorante
 
+### WhatsApp, ordine e caparra
+
+La stessa conversazione mostra la conferma di ORD-001 da 17,00 € e la caparra da 20,00 € per quattro persone in Terrazza. Gli importi sono di prova.
+
+<img alt="WhatsApp con conferma dell’ordine ORD-001 e ricevuta di prova da 17 euro" src="assets/ristorazione/whatsapp-ordine.jpg" width="580">
+
+<img alt="WhatsApp con conferma di tavolo per quattro in Terrazza e ricevuta della caparra da 20 euro" src="assets/ristorazione/whatsapp-caparra.jpg" width="580">
+
+### Tavolo 15 in Agenda
+
+La scheda mostra la prenotazione WhatsApp confermata, i coperti, la fascia e la caparra ricevuta.
+
+![Prenotazione confermata in Agenda per quattro persone al Tavolo 15](assets/ristorazione/agenda-tavolo-15.jpg)
+
+### Conversazione in carico e report
+
+Veloce collega ordine e prenotazione alla chat. Quando il personale subentra, l’automazione va in pausa e l’operatore può rispondere. Nel report si vedono quattro coperti e zero caparre in attesa.
+
+![Veloce con la chat assegnata a Elena, l’automazione in pausa e la risposta sul Tavolo 15](assets/ristorazione/risposta-nel-pannello.jpg)
+
+![Report operativo di Agenda sul Tavolo 15 con quattro coperti confermati](assets/ristorazione/report-agenda.jpg)
+
 Il collaudo del 30 novembre mostra la conferma su WhatsApp, la stessa prenotazione al **Tavolo 15** in Agenda, la risposta dello staff e il report del servizio. Le immagini della demo si aprono alla risoluzione originale. [Video e schermate del collaudo](demo.md)
 
 Il cliente chiede il menù o verifica un tavolo su WhatsApp. Il personale segue le prenotazioni da Agenda, prende in carico le richieste da Conversazioni e consulta il report del servizio nel pannello.

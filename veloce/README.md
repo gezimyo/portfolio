@@ -1,36 +1,86 @@
 # Veloce
 
-**Veloce è un gestionale con WhatsApp Business per ristoranti, negozi e attività di servizi.** Il cliente può scrivere su WhatsApp dal telefono o usare la vetrina. Il personale segue prenotazioni, ordini, preventivi e assistenza dallo stesso pannello, con le conversazioni collegate alle pratiche.
+**Veloce è un gestionale per ristoranti, negozi e attività di servizi.** Dal telefono il cliente scrive su WhatsApp per chiedere informazioni, ordinare, prenotare o parlare con il locale. Il personale segue la stessa conversazione e le pratiche collegate nel pannello.
 
-[Torna al portfolio](https://github.com/gezimyo/portfolio#readme) · [Demo](#apri-il-percorso-demo-di-veloce) · [Schermate](schermate.md) · [Prove e download](risultati.md) · [Catalogo delle funzioni](funzioni.md) · [Architettura](architettura.md#componenti-e-responsabilità) · [Integrazione](architettura.md#installazione-e-collaudo)
+[Video e schermate](#da-whatsapp-allagenda) · [Versione per smartphone](#versione-per-smartphone) · [Capacità](#cosa-sa-fare-veloce) · [AI e agenti](#ai-nel-gestionale) · [Architettura](#architettura-integrazione-e-prove) · [Torna al portfolio](https://github.com/gezimyo/portfolio#readme)
 
 ## Cosa sa fare Veloce
 
-- **Gestisce il locale dalla prenotazione alla consegna.** Il cliente consulta il menù, prenota un tavolo o ordina. Il personale segue disponibilità, coperti, preparazione, asporto e consegne dal pannello. [Agenda e tavoli](schermate.md#agenda-e-tavoli) · [Ordini e consegne](schermate.md#ordini-e-consegne)
-- **Collega la chat al lavoro del personale.** La conversazione conserva domande, risposte e pratica collegata. Il personale può subentrare, rispondere e ritrovare lo storico. [Conversazioni](schermate.md#whatsapp-e-conversazioni) · [Prova della presa in carico](risultati.md#menù-e-presa-in-carico)
-- **Gestisce vendite e preventivi.** Nei profili Prodotti, Servizi e Misto la pratica tiene insieme listino, PDF, conferma, acconti e saldo. [Funzioni per negozi e servizi](funzioni.md#prodotti-servizi-e-preventivi) · [Preventivi scaricabili](risultati.md#preventivi-e-acconti)
-- **Assiste i clienti e il personale.** Su WhatsApp conversa, consiglia dal catalogo e accompagna alla scelta. Nel gestionale offre chat libera, ricerca, analisi dei dati e operazioni da confermare. Per lavori articolati può coordinare specialisti nella chat interna. [Funzioni AI Veloce (Aria)](funzioni-ai.md) · [Come usa gli agenti](funzioni-ai.md#come-usa-gli-agenti-nella-chat-interna)
+- **Gestisce ristorazione, sala e consegne.** Il cliente consulta il menù, ordina o prenota. Il personale segue tavoli, coperti, preparazione, ritiro e consegna dal pannello.
+- **Collega la chat alle pratiche.** Conversazioni, ordini, prenotazioni e assistenza restano collegati. Lo staff può prendere in carico la richiesta e rispondere nella stessa chat.
+- **Gestisce vendite e preventivi.** I profili Prodotti, Servizi e Misto usano catalogo e listino per preparare il preventivo. La pratica conserva il PDF, la conferma, gli acconti e il saldo.
+- **Assiste i clienti e il personale.** Su WhatsApp consiglia dal catalogo e segue la scelta. Nel pannello offre chat libera, ricerca, report, proposte da confermare e incarichi agli specialisti.
 
 ## Risultati scaricabili
 
-Nel collaudo Ristorazione, la stessa chat WhatsApp mostra l’ordine **ORD-001 da 17,00 €** e la caparra da **20,00 €** del Tavolo 15, entrambi di prova. Il pannello collega la conversazione alle due pratiche. Sono scaricabili anche il menù PDF, i preventivi e le ricevute dei test. [Vedi il collaudo del 30 novembre](risultati.md#collaudo-whatsapp-del-30-novembre) · [Indice delle prove per capacità](risultati.md#prove-per-capacità)
+Nel collaudo illustrato qui sotto, la stessa conversazione WhatsApp mostra il pagamento di prova dell’**ordine ORD-001 da 17,00 €** e la **caparra da 20,00 €** del Tavolo 15. L’Agenda e il report riportano **una prenotazione confermata, quattro coperti e zero caparre in attesa**. [Documenti originali e ricevute dei test](risultati.md)
 
 ## Da WhatsApp all’Agenda
 
-Il cliente indica data, ora e coperti. Veloce verifica la disponibilità, propone il riepilogo e ricontrolla il tavolo alla conferma. In **Agenda** il personale segue la prenotazione. In **Conversazioni** può prendere in carico la chat e rispondere dalla stessa pratica. [Percorso guidato](demo.md#dalla-richiesta-su-whatsapp-allagenda) · [Regole di conferma](architettura.md#come-si-confermano-tavoli-ordini-e-incassi)
+### La conversazione su WhatsApp
+
+Il cliente guarda il menù, ordina due Margherite e riceve conferma e ricevuta di prova. Nella stessa chat prenota per quattro in Terrazza. Il video da 49 secondi monta le schermate originali della conversazione di test.
+
+https://github.com/user-attachments/assets/d50509e2-6ee2-47bd-941c-7abbefa5663f
+
+<details>
+<summary>Schermate dell’ordine e della caparra in WhatsApp</summary>
+
+**Ordine ORD-001.** Il carrello porta al pagamento di prova da 17,00 € e alla ricevuta nella stessa chat.
+
+<img alt="WhatsApp con il riepilogo di due Margherite, la conferma dell’ordine ORD-001 e la ricevuta di 17 euro" src="assets/ristorazione/whatsapp-ordine.jpg" width="580">
+
+**Prenotazione.** Dopo la caparra di prova da 20,00 €, la chat conferma quattro persone in Terrazza il 30 novembre alle 20:00.
+
+<img alt="WhatsApp con la caparra, la conferma per quattro persone in Terrazza e la relativa ricevuta" src="assets/ristorazione/whatsapp-caparra.jpg" width="580">
+
+</details>
+
+### La stessa prenotazione in Agenda
+
+In Agenda la prenotazione **Tavolo 15 · Terrazza** è confermata dalle **20:00 alle 21:30** per **quattro persone**. La scheda riporta il canale WhatsApp e la caparra da 20,00 € ricevuta.
+
+![Scheda di Agenda Veloce con Tavolo 15, quattro persone, provenienza WhatsApp e caparra ricevuta](assets/ristorazione/agenda-tavolo-15.jpg)
+
+### La risposta dello staff e il report
+
+Quando il cliente chiede una persona, Veloce mostra **Prendi in carico**. L’automazione va in pausa ed Elena risponde dal pannello. La risposta con il Tavolo 15 arriva nella stessa chat. Il video da 30 secondi mostra Agenda, presa in carico, risposta e report.
+
+https://github.com/user-attachments/assets/ae2c7d32-b3ff-49d8-a6bb-9d7fe7e77527
+
+Il report di Agenda conferma **quattro coperti** e **zero caparre in attesa**.
+
+![Report operativo di Veloce con una prenotazione confermata, quattro coperti e il riferimento al Tavolo 15](assets/ristorazione/report-agenda.jpg)
+
+<details>
+<summary>Schermate della presa in carico e della risposta</summary>
+
+La risposta viene inviata da Veloce nella conversazione collegata alla prenotazione e all’ordine.
+
+![Conversazioni di Veloce con l’operatrice assegnata, l’automazione in pausa e la risposta sul Tavolo 15](assets/ristorazione/risposta-nel-pannello.jpg)
+
+Su WhatsApp il cliente riceve la risposta nella stessa chat.
+
+<img alt="WhatsApp con la risposta dello staff che conferma il Tavolo 15 alle 20 per quattro persone" src="assets/ristorazione/whatsapp-risposta.jpg" width="580">
+
+</details>
 
 ## Architettura, integrazione e prove
 
-Il pannello, la vetrina e WhatsApp Business usano le stesse regole per disponibilità, pratiche e conferme. Il server controlla permessi e stato, registra ordini e pagamenti e collega alle pratiche le ricevute del canale. L’installazione per azienda comprende i moduli abilitati, gli account dei servizi e il collaudo della sede. [Architettura del gestionale](architettura.md#componenti-e-responsabilità) · [Installazione e collaudo](architettura.md#installazione-e-collaudo)
+Il pannello, la vetrina e WhatsApp Business usano le regole di Veloce per disponibilità, pratiche e conferme. Il server verifica l’accesso, registra le operazioni e collega le ricevute del canale alle pratiche. Il gestionale si può adattare a piattaforme con API ufficiali, come **Telegram** e **Messenger**, tramite connettori dedicati da configurare e collaudare. [Dettagli architetturali e integrazioni](architettura.md)
 
-Veloce si può adattare ad altre app di messaggistica con API ufficiali che consentano la gestione delle conversazioni. **Telegram** e **Messenger** sono esempi per un’integrazione dedicata. [Adattamento ad altri canali](architettura.md#integrazione-con-altri-canali-di-messaggistica)
+### AI nel gestionale
 
-## Apri il percorso demo di Veloce
+**Chiedi ad Aria** apre la chat interna di Veloce. Il personale può discutere una domanda in **Chat**, consultare fonti autorizzate in **Research**, farsi guidare sulla schermata in **Copilot** e preparare un’operazione in **Agent**. **Analizza con Aria** legge il contesto della sezione aperta, come prenotazioni e caparre in Agenda.
 
-Segui lo stesso caso tra WhatsApp e il pannello Veloce, dalla conferma al Tavolo 15, alla risposta del personale e al report dell’Agenda. La pagina contiene l’animazione verticale per smartphone e i video da schermate originali di WhatsApp Desktop e Safari. [Apri i video e le schermate](demo.md#video-della-conversazione-e-del-gestionale)
+Per un lavoro articolato, l’assistente può assegnare incarichi a specialisti in parallelo, per esempio ricostruire il contesto, confrontare opzioni e verificare rischi. Riunisce i contributi nella risposta. Per modifiche al gestionale, l’operatore conferma e Veloce ricontrolla dati e permessi. Un collaudo controllato ha completato **20 incarichi** con un picco di **tre simultanei**. [Funzioni AI Veloce](funzioni-ai.md) · [Esito del collaudo](risultati.md#chat-interna-e-deleghe)
+
+## Versione per smartphone
+
+L’animazione verticale da 1 minuto e 20 mostra il percorso del cliente sul telefono, dal menù in chat alla conferma del tavolo e al passaggio al personale.
+
+https://github.com/user-attachments/assets/5d960198-cc59-4a50-bbc5-b72e7d4fd611
 
 ## Linguaggi e tecnologie
 
-JavaScript su Node.js per server, comandi e integrazioni. TypeScript, TSX, React e Vite per il pannello. SQL e SQLite per la persistenza, HTML e CSS per le interfacce. [Stack e verifiche nel dettaglio](architettura.md#linguaggi-e-tecnologie)
-
-[Torna al portfolio](https://github.com/gezimyo/portfolio#readme)
+JavaScript su Node.js per il server e le integrazioni. TypeScript, TSX, React e Vite per il pannello. SQL e SQLite per la persistenza, HTML e CSS per le interfacce. [Stack nel dettaglio](architettura.md#linguaggi-e-tecnologie) · [Torna al portfolio](https://github.com/gezimyo/portfolio#readme)

@@ -6,9 +6,17 @@
 
 ## Video della conversazione e del gestionale
 
-- **Su smartphone · 1 min e 20 s.** L’animazione verticale mostra l’esperienza del cliente in WhatsApp, dalla domanda sul menù alla conferma del tavolo. [Apri il video verticale MP4](assets/ristorazione/demo-verticale.mp4?raw=true)
-- **WhatsApp Desktop · 49 s.** Il montaggio usa le schermate originali della chat di prova, con catalogo, carrello, esiti dei pagamenti e risposta dello staff. [Apri il montaggio WhatsApp MP4](assets/ristorazione/whatsapp-desktop.mp4?raw=true)
-- **Pannello Veloce · 30 s.** Le schermate del gestionale in Safari mostrano il Tavolo 15, la presa in carico, il messaggio inviato e il report di Agenda. [Apri il video del gestionale MP4](assets/ristorazione/gestionale-safari.mp4?raw=true)
+**WhatsApp Desktop · 49 s.** Montaggio delle schermate originali della chat di prova, dal catalogo alla risposta dello staff.
+
+https://github.com/user-attachments/assets/d50509e2-6ee2-47bd-941c-7abbefa5663f
+
+**Pannello Veloce · 30 s.** Agenda, presa in carico, risposta e report del servizio nelle schermate del gestionale.
+
+https://github.com/user-attachments/assets/ae2c7d32-b3ff-49d8-a6bb-9d7fe7e77527
+
+**Su smartphone · 1 min e 20 s.** Animazione verticale del percorso cliente in chat.
+
+https://github.com/user-attachments/assets/5d960198-cc59-4a50-bbc5-b72e7d4fd611
 
 [![Agenda di Veloce con la prenotazione WhatsApp confermata per quattro persone al Tavolo 15](assets/ristorazione/agenda-tavolo-15.jpg)](assets/ristorazione/agenda-tavolo-15.jpg?raw=true)
 
