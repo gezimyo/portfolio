@@ -1,0 +1,70 @@
+{
+  "format": "portfolio-veloce.v1",
+  "sourceRevision": "7e81655c3e4cfe7a84c8344afef1a5db5ee6dcd3",
+  "capturedAt": "2026-11-30T07:55:22.701Z",
+  "runtime": "v24.19.0",
+  "scope": "webhook HTTP su loopback, SQLite effimero, trasporti Meta e Stripe simulati",
+  "tests": {
+    "total": 17,
+    "passed": 17,
+    "failed": 0,
+    "skipped": 0
+  },
+  "rejection": {
+    "unsignedStatus": 401,
+    "casesAfterWrongSender": 0
+  },
+  "outcomes": [
+    {
+      "profile": "prodotti",
+      "acceptedDeliveries": 2,
+      "savedRequests": 1,
+      "savedQuotes": 1,
+      "quotationPdf": {
+        "bytes": 2331,
+        "sha256": "e08d013e7a359b0e8a534eca93446427e14c549b08ff8de706c21b9f82ecad75"
+      },
+      "totalCents": 920,
+      "checkoutsWithoutConsent": 0,
+      "checkoutsAfterRepeatedConsent": 1,
+      "capturesBeforeSettlement": 0,
+      "capturesAfterSettlement": 1,
+      "depositCents": 200,
+      "remainingCents": 720
+    },
+    {
+      "profile": "servizi",
+      "acceptedDeliveries": 2,
+      "savedRequests": 1,
+      "savedQuotes": 1,
+      "quotationPdf": {
+        "bytes": 2429,
+        "sha256": "afc1c9150441efd22ef18048d7fda4f657a3e96ab13a7575eca51300c1defb62"
+      },
+      "totalCents": 14640,
+      "checkoutsWithoutConsent": 0,
+      "checkoutsAfterRepeatedConsent": 1,
+      "capturesBeforeSettlement": 0,
+      "capturesAfterSettlement": 1,
+      "depositCents": 2000,
+      "remainingCents": 12640
+    },
+    {
+      "profile": "misto",
+      "acceptedDeliveries": 2,
+      "savedRequests": 1,
+      "savedQuotes": 1,
+      "quotationPdf": {
+        "bytes": 2441,
+        "sha256": "51e811deafd22c476df9b3648b0897e82bc8c805ca5450b2815fce761fcf1c94"
+      },
+      "totalCents": 6800,
+      "checkoutsWithoutConsent": 0,
+      "checkoutsAfterRepeatedConsent": 1,
+      "capturesBeforeSettlement": 0,
+      "capturesAfterSettlement": 1,
+      "depositCents": 2000,
+      "remainingCents": 4800
+    }
+  ]
+}

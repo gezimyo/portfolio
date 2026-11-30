@@ -1,0 +1,2 @@
+examples/incassi.csv -text whitespace=cr-at-eol
+examples/incassi.docx binary

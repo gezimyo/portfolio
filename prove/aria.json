@@ -1,0 +1,78 @@
+{
+  "format": "portfolio-aria.v1",
+  "sourceRevision": "18dec5e2a32793bb23990e6a36d7c38ff89ae57f",
+  "capturedAt": "2026-11-30T07:49:34.814Z",
+  "runtime": "v24.19.0",
+  "scope": "provider deterministico, attore e dati sintetici, journal SQLite locale, archivio di test",
+  "tests": {
+    "total": 30,
+    "passed": 30,
+    "failed": 0,
+    "skipped": 0
+  },
+  "input": {
+    "path": "incassi.csv",
+    "sha256": "db6b2154acf8ad0c7e6d173f8971f9e4ca3fa59295097559d67d6529930221d8"
+  },
+  "output": {
+    "path": "incassi.docx",
+    "sha256": "fa4ccb98b12ceba2199d281ce9ffe9893c4de8ab32b9e3909ee3379f56d69913",
+    "bytes": 3875,
+    "mediaType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+  },
+  "delivery": [
+    {
+      "host": "aria",
+      "result": "completed",
+      "completedDelegations": 1,
+      "file": {
+        "sha256": "fa4ccb98b12ceba2199d281ce9ffe9893c4de8ab32b9e3909ee3379f56d69913",
+        "bytes": 3875,
+        "mediaType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+      },
+      "afterReopen": {
+        "sha256": "fa4ccb98b12ceba2199d281ce9ffe9893c4de8ab32b9e3909ee3379f56d69913",
+        "additionalCalls": {
+          "provider": 0,
+          "renderer": 0,
+          "storageWrites": 0
+        }
+      },
+      "rejection": {
+        "crossTenant": "work_missing",
+        "alteredFile": "file_integrity_failed"
+      }
+    },
+    {
+      "host": "customer",
+      "result": "completed",
+      "completedDelegations": 1,
+      "file": {
+        "sha256": "fa4ccb98b12ceba2199d281ce9ffe9893c4de8ab32b9e3909ee3379f56d69913",
+        "bytes": 3875,
+        "mediaType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+      },
+      "afterReopen": {
+        "sha256": "fa4ccb98b12ceba2199d281ce9ffe9893c4de8ab32b9e3909ee3379f56d69913",
+        "additionalCalls": {
+          "provider": 0,
+          "renderer": 0,
+          "storageWrites": 0
+        }
+      },
+      "rejection": {
+        "crossTenant": "work_missing",
+        "alteredFile": "file_integrity_failed"
+      }
+    }
+  ],
+  "approval": {
+    "beforeApproval": 0,
+    "afterRepeatedConfirmation": 1,
+    "afterReopenAndRetry": 1,
+    "rejection": {
+      "wrongSession": "approval_session_mismatch",
+      "changedDigest": "approval_not_pending"
+    }
+  }
+}
