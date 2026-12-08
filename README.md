@@ -6,7 +6,7 @@ Disponibile per ruoli e collaborazioni da remoto nello sviluppo software.
 
 Motore AI multiagente integrabile nei software aziendali. Coordina specialisti e strumenti per produrre analisi, documenti e operazioni verificabili.
 
-[Apri Aria Intelligence Core](aria-intelligence-core/README.md) · [Demo](https://staging-aria.aria-software.com/) · [Schermate](aria-intelligence-core/schermate.md) · [Prove e download](aria-intelligence-core/risultati.md)
+[Apri Aria Intelligence Core](aria-intelligence-core/README.md) · [Demo](aria-intelligence-core/demo.md) · [Schermate](aria-intelligence-core/schermate.md) · [Prove e download](aria-intelligence-core/risultati.md)
 
 ## Veloce
 
