@@ -4,7 +4,7 @@
 
 Schermate di Aria durante prove con dati sintetici. Ogni esempio racconta la richiesta, il risultato o il controllo che si vede nell’interfaccia. Su telefono, tocca una schermata per aprirla alle dimensioni originali.
 
-[Torna al portfolio](https://github.com/gezimyo/portfolio#readme) · [Aria Intelligence Core](README.md) · [Catalogo delle funzioni](funzioni.md) · [Risultati scaricabili](risultati.md) · [Architettura](architettura.md#architettura-del-sistema) · [Apri la demo riservata](https://staging-aria.aria-software.com/aria/?pmi=emec)
+[Torna al portfolio](https://github.com/gezimyo/portfolio#readme) · [Aria Intelligence Core](README.md) · [Catalogo delle funzioni](funzioni.md) · [Risultati scaricabili](risultati.md) · [Architettura](architettura.md#architettura-del-sistema) · [Apri la demo](https://staging-aria.aria-software.com/)
 
 - [Chat e chiarimenti](#chat-aria) · [Web Research e fonti](#web-research-e-fonti) · [Copilot](#copilot-nel-gestionale) · [Agent e specialisti](#agent-e-specialisti)
 - [Sessioni e cronologia](#sessioni-e-cronologia) · [Allegati e immagini](#lettura-di-documenti-e-immagini) · [Analisi dei dati](#analisi-e-visualizzazione-dei-dati) · [File e versioni](#creazione-e-revisione-di-file)

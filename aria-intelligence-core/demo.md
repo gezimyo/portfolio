@@ -6,7 +6,7 @@ Nella chat Aria puoi scrivere una domanda libera e seguire il lavoro fino alla r
 
 ## Accesso alla chat reale
 
-1. [Apri la demo riservata](https://staging-aria.aria-software.com/aria/?pmi=emec) con il tuo accesso all’ambiente di collaudo.
+1. [Apri la demo](https://staging-aria.aria-software.com/).
 2. Seleziona **Parla con Aria** in basso a destra. Per avere più spazio, seleziona **Espandi la chat**.
 3. Scrivi una domanda nel campo **Scrivi ad Aria…**.
 

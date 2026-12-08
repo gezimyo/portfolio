@@ -2,7 +2,7 @@
 
 **Aria è un motore AI multiagente integrabile nei software aziendali.** Chi lavora in un gestionale può chiedere ad Aria di capire un dato, analizzare un fascicolo o preparare un’operazione. Il Core coordina gli specialisti e gli strumenti autorizzati e consegna un risultato che si può verificare e riaprire.
 
-[Torna al portfolio](https://github.com/gezimyo/portfolio#readme) · [Demo](#apri-la-demo-aria) · [Schermate](schermate.md) · [Prove e download](risultati.md) · [Catalogo delle funzioni](funzioni.md) · [Architettura](architettura.md#architettura-del-sistema) · [Integrazione](standalone.md)
+[Torna al portfolio](https://github.com/gezimyo/portfolio#readme) · [Demo](https://staging-aria.aria-software.com/) · [Schermate](schermate.md) · [Prove e download](risultati.md) · [Catalogo delle funzioni](funzioni.md) · [Architettura](architettura.md#architettura-del-sistema) · [Integrazione](standalone.md)
 
 ## Cosa sa fare Aria
 
@@ -29,7 +29,7 @@ Il Core si integra in software per produzione, acquisti, logistica, vendite, ass
 
 ## Apri la demo Aria
 
-[Apri la demo riservata](https://staging-aria.aria-software.com/aria/?pmi=emec), accedi all’ambiente di collaudo e seleziona **Parla con Aria** in basso a destra. [Guida alla demo e scenari da provare](demo.md)
+[Apri la demo](https://staging-aria.aria-software.com/) e seleziona **Parla con Aria** in basso a destra. [Guida alla demo e scenari da provare](demo.md)
 
 ## Linguaggi e tecnologie
 
