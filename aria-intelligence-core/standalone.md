@@ -57,6 +57,12 @@ Il piano compone una release del Core, un adapter per il software cliente, confi
 
 Nel modello *customer-owned* il cliente mantiene identità, dati, storage, rete, credenziali del provider e costi dell’installazione. Il fornitore mantiene il prodotto Core, i contratti e la compatibilità delle release. Il connettore traduce le operazioni tra i due sistemi. Per richieste di scrittura espone effetti e ricevute che permettono la verifica sul sistema proprietario.
 
+## Installazione interna e controllo dei dati
+
+L’azienda può installare Aria Intelligence Core **on-premises**, all’interno della propria infrastruttura. Il software ospitante controlla identità, accessi e permessi. Il modello può essere servito da un server di inferenza locale e collegato ad Aria con un adattatore conforme al contratto del Core. [Esempio di server di inferenza in modalità locale](https://docs.ollama.com/faq#how-do-i-disable-ollamas-cloud-features)
+
+Per un profilo interamente locale, l’azienda **mantiene inferenza, fonti, archivi e strumenti nella propria rete** e blocca le connessioni verso i servizi esterni. Il collaudo nell’ambiente del cliente verifica il percorso di richieste, allegati e risultati con il modello e i connettori scelti.
+
 ## Come si propone un’integrazione
 
 1. **Si parte dai processi.** Il cliente indica gli utenti, i dati e le attività che vuole rendere assistite. Si identificano fonte autorevole, permessi, versioni e risultati attesi di ogni operazione.

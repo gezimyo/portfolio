@@ -4,7 +4,7 @@ Aria è un **motore AI multiagente integrabile nei software aziendali**. Prende 
 
 [Torna al portfolio](https://github.com/gezimyo/portfolio#readme) · [Aria Intelligence Core](README.md) · [Architettura del Core](architettura.md#architettura-del-sistema) · [Schermate](schermate.md) · [Prove per capacità](risultati.md#prove-per-capacità) · [Risultati scaricabili](risultati.md) · [Dove si applica](standalone.md#dove-si-applica) · [Demo](demo.md)
 
-- [Modalità di lavoro](#modalità-di-lavoro) · [Provider AI](#provider-ai) · [Specialisti](#coordinamento-e-specialisti)
+- [Modalità di lavoro](#modalità-di-lavoro) · [Provider AI](#provider-ai) · [Installazione interna](#installazione-interna-e-dati-riservati) · [Specialisti](#coordinamento-e-specialisti)
 - [Sessioni e memoria](#sessioni-memoria-e-collaborazione) · [Ricerca](#ricerca-fonti-e-dossier) · [Lettori](#lettura-di-file-e-media) · [Analisi dei dati](#analisi-e-visualizzazione)
 - [Documenti e file](#creazione-revisione-e-consegna) · [Immagini, video e voce](#immagini-video-e-voce) · [Codice e sandbox Linux](#codice-e-sandbox-linux)
 - [Azioni e automazioni](#azioni-e-automazioni) · [Posta e tempo](#posta-notifiche-e-promemoria) · [Controllo del lavoro](#controllo-del-lavoro-e-delle-autorizzazioni) · [Potenzialità](#potenzialità-di-integrazione)
@@ -21,9 +21,15 @@ Aria è un **motore AI multiagente integrabile nei software aziendali**. Prende 
 
 ## Provider AI
 
-Aria dispone di adapter per **OpenAI, Anthropic, Google e Mistral**. Chi integra il Core può scegliere quale collegare ai profili abilitati, con account e configurazione per l’installazione. Il provider rende disponibile il modello. L’adapter traduce richieste e risposte nel contratto comune di Aria. Gli agenti possono condividere il provider e avere incarichi, risorse e strumenti diversi.
+**I provider AI sono intercambiabili.** L’azienda può scegliere e sostituire il provider usato da ciascun profilo tramite il contratto comune del Core. Sono disponibili adapter per **OpenAI, Anthropic, Google e Mistral**. Altri provider si possono collegare implementando lo stesso contratto con un adattatore. Gli agenti possono condividere il provider e avere incarichi, risorse e strumenti diversi.
+
+Lo stesso contratto permette di collegare **modelli a pesi aperti**, anche eseguiti su un server interno. L’adattatore traduce richieste, strumenti e risposte. Il collaudo con il modello scelto verifica le funzionalità richieste dall’azienda.
 
 Il lavoro conserva il riferimento al provider a cui è stato assegnato. La chat può indicare quale servizio riceverà l’allegato quando serve un consenso. Ricerca, sandbox, renderer e connettori aziendali hanno contratti propri. [Scelta del provider e confini degli strumenti](architettura.md#provider-ai-e-strumenti)
+
+## Installazione interna e dati riservati
+
+Il Core può essere integrato nel gestionale e installato sui server dell’azienda, con accesso riservato alla rete interna. Con modello, archivi e strumenti locali, **richieste, allegati e risultati possono rimanere nel perimetro aziendale**. [Configurazione e controllo dei dati](standalone.md#installazione-interna-e-controllo-dei-dati)
 
 ## Coordinamento e specialisti
 
