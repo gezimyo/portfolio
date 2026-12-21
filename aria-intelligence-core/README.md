@@ -29,7 +29,7 @@ Il Core si integra in software per produzione, acquisti, logistica, vendite, ass
 
 ## Apri la demo Aria
 
-[Apri la demo](https://staging-aria.aria-software.com/)
+[Apri la demo](https://staging-aria.aria-software.com/?source=portfolio)
 
 ## Linguaggi e tecnologie
 
