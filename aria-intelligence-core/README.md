@@ -33,6 +33,8 @@ Il Core si integra in software per produzione, acquisti, logistica, vendite, ass
 
 [Apri la demo](https://staging-aria.aria-software.com/?source=portfolio)
 
+Demos è il gestionale dimostrativo in cui Aria è già integrata. La scaletta contiene domande da copiare, risultati attesi e prove da aprire per approfondire. [Segui la scaletta](demo.md)
+
 ## Linguaggi e tecnologie
 
 JavaScript su Node.js per il motore, TypeScript e React per la chat, SQL per i dati, Python per build e verifiche, HTML e CSS per le interfacce. [Stack e formati nel dettaglio](architettura.md#linguaggi-e-tecnologie)
