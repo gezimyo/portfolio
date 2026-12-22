@@ -105,17 +105,19 @@ Il risultato atteso è **11.520 €**. Quando la sessione mette a disposizione l
 
 ### 9. Azioni · esamina una proposta prima di confermare
 
-In una visita nuova, apri **Offerte e preventivi**, seleziona **Prepara offerta** e poi **Conferma offerta** per ottenere l’offerta sintetica **OF-DEMO-024**. Vai in **Ordini clienti**, seleziona **Prepara acquisizione** e poi **Acquisisci ordine**.
+In **Oggi**, scegli **Avvia da una richiesta di prova**. Demos prepara l’offerta sintetica **OF-DEMO-024**. Vai in **Ordini clienti**, seleziona **Prepara acquisizione** e poi **Acquisisci ordine**.
 
-Dalla scheda registrata **ORD-DEMO-024**, scegli **Scarica riepilogo PDF** e allega il file alla chat. Se Aria mostra la scheda delle fonti, controlla il nome del PDF selezionato e conferma l’uso del file.
+Con la scheda dell’ordine **ORD-DEMO-024** aperta, usa **Parla con Aria**.
 
 ```text
-Usa il PDF originale che ho allegato per preparare l’invio dell’ordine
-ORD-DEMO-024 a collaudo@demos.example.test e la registrazione nel CRM.
-Fammi vedere l’anteprima e chiedimi conferma prima di eseguire.
+Dalla scheda Ordini clienti già aperta, prepara l’azione del gestionale
+per inviare il riepilogo PDF già registrato dell’ordine ORD-DEMO-024
+a collaudo@demos.example.test e registrare la stessa attività nel CRM.
+Mostrami la richiesta di conferma in Agenti senza approvarla.
+Usa il documento del gestionale.
 ```
 
-Fermati all’anteprima e verifica l’ordine, l’indirizzo sintetico, il PDF e i dati proposti per l’attività CRM. La prova registrata mostra l’esecuzione con permessi di collaudo, l’email nella casella sintetica e una sola registrazione CRM anche dopo una conferma ripetuta. [Anteprima e conferma](schermate.md#anteprima-e-conferma) · [Email e ricevute](architettura.md#da-un-ordine-alla-ricevuta) · [Regole di automazione](schermate.md#regole-di-un-flusso)
+La proposta resta **In attesa**. Seleziona **Controlla in Agenti** per esaminare la decisione. Controlla il destinatario sintetico, il riepilogo PDF dell’ordine e l’attività CRM. Con **Scarica riepilogo PDF** sul gestionale puoi aprire l’originale. [Anteprima e conferma](schermate.md#anteprima-e-conferma) · [Email e ricevute](architettura.md#da-un-ordine-alla-ricevuta) · [Regole di automazione](schermate.md#regole-di-un-flusso)
 
 ### 10. Controllo del lavoro · verifica avanzamento ed esiti
 
