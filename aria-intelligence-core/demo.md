@@ -81,7 +81,7 @@ Con gli stessi dati puoi chiedere un grafico a barre, un Word modificabile, tre 
 
 ### 7. Voce e media · ascolta, detta o analizza una clip
 
-Su una risposta completata seleziona **Leggi risposta** e prova i comandi del player. Se il browser ha accesso al microfono, detta «Riassumi in una frase il dato appena verificato» e controlla il testo nel compositore.
+Apri una risposta testuale, per esempio il riepilogo della tappa 2. Seleziona **Leggi risposta** e prova i comandi del player. Se il browser ha accesso al microfono, detta «Riassumi in una frase il dato appena verificato» e controlla il testo nel compositore.
 
 Per una prova di lettura multimediale, usa una breve clip di esempio dove puoi verificare di persona una frase e un cambio visibile.
 
@@ -101,7 +101,7 @@ a 480 euro l’uno. Se hai accesso all’esecuzione isolata, esegui
 il calcolo e consegna lo script e il risultato JSON.
 ```
 
-Il risultato atteso è **11.520 €**. Se il lavoro ha usato la sandbox Linux, apri il passaggio di esecuzione nel Percorso del lavoro e confronta il risultato con il JSON. Il caso Atlas include uno script e un risultato originale da confrontare. [Ricevuta Linux](schermate.md#ricevuta-di-esecuzione) · [File del caso Atlas](risultati.md#analisi-atlas-con-word-e-sandbox)
+Il risultato atteso è **11.520 €**. Quando la sessione mette a disposizione la sandbox Linux, apri il passaggio di esecuzione nel Percorso del lavoro e confronta il risultato con il JSON consegnato. Per vedere un’esecuzione di collaudo con ricevuta e ripetere il calcolo in autonomia, usa lo script e il risultato originale del caso Atlas. [Ricevuta Linux](schermate.md#ricevuta-di-esecuzione) · [File del caso Atlas](risultati.md#analisi-atlas-con-word-e-sandbox)
 
 ### 9. Azioni · esamina una proposta prima di confermare
 
