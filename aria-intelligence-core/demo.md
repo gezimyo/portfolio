@@ -12,7 +12,7 @@ Demos è un gestionale con Aria Intelligence Core integrato. Puoi provare la cha
 
 ## Casi da provare
 
-Per un primo giro, parti da Copilot e dalla conversazione di seguito. Usa **Nuova chat** per iniziare gli altri casi. Se raggiungi un limite della demo o un servizio è indisponibile, apri la prova collegata alla tappa.
+Per un primo giro, parti da Copilot e dalla conversazione di seguito. Usa **Nuova chat** per iniziare gli altri casi. Se un servizio è indisponibile, apri la prova collegata alla tappa.
 
 ### 1. Copilot · trova un dato nel gestionale
 
@@ -75,7 +75,7 @@ rimanenti. Nel laboratorio Atlas ci sono 42 campioni ricevuti e
 36 verificati. Calcola i rimanenti e metti i valori in una sola riga.
 ```
 
-Scarica il CSV e controlla **42, 36 e 6**. Riapri il turno dall’Archivio e apri di nuovo il file. Per esplorare formule e versioni, chiedi un Excel con la formula dei rimanenti e poi fai correggere il numero dei verificati a **37**. La nuova versione deve mostrare **5 rimanenti**. [Excel con formule e versioni](schermate.md#excel-con-formule-e-versioni)
+Seleziona **Scarica** sul CSV e salva il file se il browser apre la finestra di salvataggio. Aprilo e controlla **42, 36 e 6**. Riapri il turno dall’Archivio e apri di nuovo il file. Per esplorare formule e versioni, chiedi un Excel con la formula dei rimanenti e poi fai correggere il numero dei verificati a **37**. La nuova versione deve mostrare **5 rimanenti**. [Excel con formule e versioni](schermate.md#excel-con-formule-e-versioni)
 
 Con gli stessi dati puoi chiedere un grafico a barre, un Word modificabile, tre slide PowerPoint o un riepilogo PDF. Apri il file consegnato per controllare i valori. [Grafici e diagrammi](schermate.md#grafici-e-diagrammi) · [Word, Excel, PowerPoint, PDF e ZIP](schermate.md#creazione-e-revisione-di-file)
 
@@ -105,16 +105,17 @@ Il risultato atteso è **11.520 €**. Se il lavoro ha usato la sandbox Linux, a
 
 ### 9. Azioni · esamina una proposta prima di confermare
 
-Apri **Ordini clienti** e cerca **ORD-DEMO-024**.
+In una visita nuova, apri **Offerte e preventivi**, seleziona **Prepara offerta** e poi **Conferma offerta** per ottenere l’offerta sintetica **OF-DEMO-024**. Vai in **Ordini clienti**, seleziona **Prepara acquisizione** e poi **Acquisisci ordine**.
+
+Dalla scheda registrata **ORD-DEMO-024**, scegli **Scarica riepilogo PDF** e allega il file alla chat. Se Aria mostra la scheda delle fonti, controlla il nome del PDF selezionato e conferma l’uso del file.
 
 ```text
-Prepara una proposta per inviare il PDF originale dell’ordine
-ORD-DEMO-024 a collaudo@demos.example.test e aggiungere un’attività CRM
-per lo stesso ordine. Mostrami destinatario, allegato e attività e
-chiedimi conferma prima di eseguire.
+Usa il PDF originale che ho allegato per preparare l’invio dell’ordine
+ORD-DEMO-024 a collaudo@demos.example.test e la registrazione nel CRM.
+Fammi vedere l’anteprima e chiedimi conferma prima di eseguire.
 ```
 
-Dove il profilo espone la proposta, fermati all’anteprima e verifica ordine, indirizzo, PDF e attività CRM. La prova registrata mostra l’esecuzione con permessi di collaudo, l’email nella casella sintetica e una sola registrazione CRM anche dopo una conferma ripetuta. [Anteprima e conferma](schermate.md#anteprima-e-conferma) · [Email e ricevute](architettura.md#da-un-ordine-alla-ricevuta) · [Regole di automazione](schermate.md#regole-di-un-flusso)
+Fermati all’anteprima e verifica l’ordine, l’indirizzo sintetico, il PDF e i dati proposti per l’attività CRM. La prova registrata mostra l’esecuzione con permessi di collaudo, l’email nella casella sintetica e una sola registrazione CRM anche dopo una conferma ripetuta. [Anteprima e conferma](schermate.md#anteprima-e-conferma) · [Email e ricevute](architettura.md#da-un-ordine-alla-ricevuta) · [Regole di automazione](schermate.md#regole-di-un-flusso)
 
 ### 10. Controllo del lavoro · verifica avanzamento ed esiti
 
